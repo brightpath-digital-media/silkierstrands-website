@@ -2792,6 +2792,22 @@ export function getEditorPicks(): Product[] {
 // COMPARISONS (6 - one per category)
 // ============================================================
 export const comparisons: Comparison[] = [
+  // ── Weekly additions 2026-11-30 ──
+  {
+    id: "ghd-helios-vs-shark-hyperair-hair-dryer",
+    title: "ghd Helios Professional Hair Dryer vs. Shark HyperAIR Fast-Drying Hair Dryer",
+    subtitle: "A professional brushless-motor dryer with manual temperature and power control versus an ionic dryer with auto presets and a 2-in-1 attachment",
+    category: "Hair Dryers",
+    categorySlug: "hair-dryers",
+    product1Id: "ghd-helios-hair-dryer",
+    product2Id: "shark-hyperair-hd113",
+    winnerId: "ghd-helios-hair-dryer",
+    winnerReason: "ghd Helios is the conditional pick for shoppers who want variable temperature and power settings plus a cool shot button for styling control, especially for thick, long hair. Shark HyperAIR is the better fit for shoppers who prefer auto presets and a single attachment that works as both concentrator and diffuser, and who are comfortable with less manual customization.",
+    verdict: "Both are ionic blow dryers, so the choice comes down to how much control you want. ghd Helios is cataloged as a professional 1875W brushless-motor dryer with Aeroprecis technology, 75mph airflow, variable temperature and power settings and a cool shot button; its record notes it is not dual voltage. Shark HyperAIR is cataloged as an ionic dryer with an IQ 2-in-1 concentrator and diffuser attachment, extendable diffuser prongs and auto presets; its record notes the auto presets limit customization and that it offers fewer color options. Check each listing for current specifications, attachments and voltage before ordering, and keep any heat tool away from water.",
+    publishDate: "2026-11-30",
+    slug: "ghd-helios-vs-shark-hyperair-hair-dryer",
+    hairTypes: ["thick", "all"],
+  },
   // ── Weekly additions 2026-11-23 ──
   {
     id: "sheamoisture-manuka-honey-vs-amika-soulfood-mask",
