@@ -597,6 +597,64 @@ At $50 with a 4.6-star rating from nearly 8,000 reviews, this is exceptional val
 // ALL PRODUCTS
 // ============================================================
 export const allProducts: Product[] = [
+  {
+    id: "olaplex-no8-bond-intense-moisture-mask",
+    name: "Olaplex No. 8 Bond Intense Moisture Mask",
+    brand: "Olaplex",
+    asin: "B092DNPHC9",
+    price: 0,
+    priceDisplay: "Price varies by retailer",
+    affiliateAvailable: true,
+    rating: 0,
+    reviewCount: 0,
+    category: "Hair Masks & Treatments",
+    categorySlug: "hair-masks",
+    imageUrl: "https://ensleybeautysupply.com/cdn/shop/files/th_20_ffbe0ed1-66e0-4156-98e2-cc16753bcbc5.jpg?v=1719516447",
+    amazonImageUrl: "https://ensleybeautysupply.com/cdn/shop/files/th_20_ffbe0ed1-66e0-4156-98e2-cc16753bcbc5.jpg?v=1719516447",
+    hairTypes: ["dry","color-treated","damaged","frizzy"],
+    shortDescription: "A concentrated bond-building mask designed to replenish moisture and smoothness in dry, chemically treated hair without a heavy after-feel.",
+    fullReview: `Olaplex No. 8 Bond Intense Moisture Mask is positioned as an at-home extension of the brand's patented bond-building chemistry, built around a blend of avocado oil, rice bran oil, ceramides, and hyaluronic acid rather than a single moisturizing agent. For readers with dry, color-treated hair, that formulation approach matters because color services and repeated bleaching can simultaneously strip lipids and weaken internal hair bonds, so a mask that tries to address both is a reasonable fit for the texture and chemical-service profile this mask targets.
+
+The mask is designed to be used in place of a weekly conditioner rather than every wash, which suits color-treated strands that can become limp or overly soft from frequent heavy conditioning. Because the formula leans on dimethicone and several conditioning esters rather than a strictly lightweight gel texture, fine or thin hair may find it heavier than a daily conditioner, so patch-testing application amount and frequency is worth doing before committing to a full-size jar.
+
+As with any mask marketed toward damaged or chemically treated hair, it is not a substitute for protecting hair from further thermal or chemical stress, and readers managing significant breakage or scalp concerns should consult a stylist or dermatologist rather than relying on a single product to resolve structural damage.`,
+    pros: ["Formulated with avocado oil, rice bran oil, ceramides, and hyaluronic acid for a multi-ingredient moisture approach","Designed as a once-weekly, in-shower treatment rather than a daily conditioner, which suits a repair-focused routine","Positioned by the brand specifically for color-treated and chemically processed hair types"],
+    cons: ["Contains dimethicone and several conditioning esters, which may feel heavier on fine or thin strands","No independent long-term clinical data was available to confirm duration of visible results between uses"],
+    bestFor: "Readers with dry, color-treated, or chemically processed hair who want a once-weekly reparative mask layered into an existing bond-focused routine.",
+    editorPick: true,
+    publishDate: "2026-12-01",
+    slug: "olaplex-no8-bond-intense-moisture-mask-review",
+    citations: [{"claim":"Infused with patented OLAPLEX Bond Building technology, this highly concentrated reparative mask adds shine, smoothness & body while providing intense moisture to treat damaged hair.","url":"https://www.saloncentric.com/olaplex-no-8-bonder.html","title":"Olaplex Intense Bond Moisture Mask No.8 - SalonCentric"},{"claim":"The mask is formulated with nourishing avocado oil, rice bran oil, and hemp seed oil, and hydrates with hyaluronic acid and squalane for moisture retention.","url":"https://darbeauty.com/en-us/products/olaplex-no-8-bond-intense-moisture-mask","title":"Olaplex No.8 Bond Intense Moisture Mask - Dar Beauty"},{"claim":"The formula's key ingredients include limnanthes alba seed oil, ceramide AP, and ceramide NP, which are associated with supporting the skin and hair barrier and hydration.","url":"https://whatsinmyjar.com/product/olaplex-no-8-bond-intense-moisture-mask","title":"Review: Olaplex - No.8 Bond Intense Moisture Mask - What's In My Jar"}],
+  },
+  {
+    id: "briogeo-dont-despair-repair-deep-conditioning-mask",
+    name: "Don't Despair, Repair! Deep Conditioning Mask",
+    brand: "Briogeo",
+    asin: "B00J4R760C",
+    price: 0,
+    priceDisplay: "Price varies by retailer",
+    affiliateAvailable: true,
+    rating: 0,
+    reviewCount: 0,
+    category: "Hair Masks & Treatments",
+    categorySlug: "hair-masks",
+    imageUrl: "https://www.briogeohair.com/cdn/shop/files/dont-despair-repair-deep-conditioning-mask.jpg",
+    amazonImageUrl: "https://www.briogeohair.com/cdn/shop/files/dont-despair-repair-deep-conditioning-mask.jpg",
+    hairTypes: ["dry","color-treated","damaged","frizzy"],
+    shortDescription: "A silicone-free deep conditioning mask built on rosehip and argan oils, B-vitamins, and biotin, marketed as safe for color-treated and chemically treated hair.",
+    fullReview: `Briogeo's Don't Despair, Repair! Deep Conditioning Mask takes a 6-free approach, meaning the formula is built without sulfates, silicones, phthalates, parabens, DEA, or artificial dyes, which can appeal to readers who want a lighter-feeling mask that still targets dryness and brittleness in processed hair. The brand's stated nutrient blend layers rosehip and argan oils with sweet almond oil, panthenol, and biotin, aiming at both surface softness and a less weighed-down finish than silicone-heavy masks can produce.
+
+For dry, color-treated hair specifically, the brand explicitly lists the mask as safe for color-treated, keratin-treated, chemically-treated, and relaxed hair, which is a useful data point for readers worried about a treatment stripping color or interacting poorly with a keratin service. Because the formula does not rely on heavy conditioning silicones, those with coarser or very dry, brittle ends may need to combine it with a leave-in oil or serum on the driest sections for enough slip during detangling.
+
+As with any at-home mask, it is designed for cosmetic conditioning rather than to reverse structural hair damage, chemical hair loss, or scalp conditions, and readers with persistent breakage, thinning, or scalp irritation should talk with a stylist or dermatologist rather than treating a mask as a medical fix.`,
+    pros: ["6-free formula free of sulfates, silicones, phthalates, parabens, DEA, and artificial dyes","Brand specifically lists the mask as safe for color-treated, keratin-treated, and chemically treated hair","Built around rosehip and argan oils plus B-vitamins and biotin for a multi-ingredient conditioning approach"],
+    cons: ["Silicone-free formulas can leave less detangling slip for very coarse or severely dry ends compared with silicone-based masks","Independent, brand-neutral testing data on long-term shine or breakage outcomes was not available to verify the brand's internal study claims"],
+    bestFor: "Readers with dry, color-treated, or keratin-treated hair who prefer a silicone-free, naturally derived deep conditioning mask over a heavier bond-repair treatment.",
+    editorPick: false,
+    publishDate: "2026-12-01",
+    slug: "briogeo-dont-despair-repair-deep-conditioning-mask-review",
+    citations: [{"claim":"Formulated with Briogeo's unique NOVA Complex, this mask delivers an optimal blend of transformative nutrients from B-vitamins, rosehip and argan oils, algae, and biotin to replenish damaged hair to a shiny, healthy-looking, and lustrous state.","url":"https://www.briogeohair.com/products/dont-despair-repair-deep-conditioning-mask","title":"Don't Despair, Repair! Deep Conditioning Mask - Briogeo"},{"claim":"The mask is listed as safe for color treated, keratin treated, chemically-treated, and relaxed hair.","url":"https://www.briogeohair.com/products/dont-despair-repair-deep-conditioning-mask","title":"Don't Despair, Repair! Deep Conditioning Mask - Briogeo"},{"claim":"The mask is formulated as a 98% naturally derived, 6-free formula without sulfates, silicones, phthalates, parabens, DEA, or artificial dyes.","url":"https://www.briogeohair.com/products/dont-despair-repair-deep-conditioning-mask","title":"Don't Despair, Repair! Deep Conditioning Mask - Briogeo"},{"claim":"Formulated with rosehip oil, B-vitamins, and algae extract, this antioxidant-rich formula restores essential moisture and hydration to dry, brittle, colored, or over-processed hair.","url":"https://shop.briogeohair.com/products/dont-despair-repair-deep-conditioning-mask-2-oz","title":"Deep Conditioning Mask, 2 oz - Briogeo"}],
+  },
   // ── Weekly additions 2026-09-07 ──
   {
     id: "olaplex-no4-bond-maintenance-shampoo",
@@ -2792,6 +2850,22 @@ export function getEditorPicks(): Product[] {
 // COMPARISONS (6 - one per category)
 // ============================================================
 export const comparisons: Comparison[] = [
+  {
+    id: "olaplex-no8-vs-briogeo-dont-despair-repair-mask",
+    title: "Olaplex No. 8 Bond Intense Moisture Mask vs. Briogeo Don't Despair, Repair! Deep Conditioning Mask",
+    subtitle: "Comparing a bond-building moisture mask against a silicone-free botanical mask for dry, color-treated hair",
+    category: "Hair Masks & Treatments",
+    categorySlug: "hair-masks",
+    product1Id: "olaplex-no8-bond-intense-moisture-mask",
+    product2Id: "briogeo-dont-despair-repair-deep-conditioning-mask",
+    winnerId: "olaplex-no8-bond-intense-moisture-mask",
+    winnerReason: "Olaplex No. 8 pairs its patented bond-building chemistry with ceramides, hyaluronic acid, and oils in one formula, giving it an edge for color-treated hair that needs both structural repair and surface moisture in a single weekly step.",
+    verdict: "Both masks are designed with dry, chemically treated hair in mind, but they solve slightly different problems. Olaplex No. 8 leans on bond-building technology plus ceramides and hyaluronic acid, making it a better fit for readers whose color-treated hair feels structurally weak or prone to breakage, not just dry on the surface. Briogeo's Don't Despair, Repair! mask is a strong choice for readers who prioritize a silicone-free, naturally derived formula and want a mask explicitly positioned as safe for keratin-treated or relaxed hair. Readers with finer, color-treated hair that bogs down easily may prefer Briogeo's lighter botanical approach, while those managing visibly weakened or breakage-prone color-treated strands may get more targeted value from Olaplex's bond-focused formulation.",
+    publishDate: "2026-12-01",
+    slug: "olaplex-no8-vs-briogeo-dont-despair-repair-mask",
+    hairTypes: ["dry","color-treated","damaged","frizzy"],
+    citations: [{"claim":"Infused with patented OLAPLEX Bond Building technology, this highly concentrated reparative mask adds shine, smoothness & body while providing intense moisture to treat damaged hair.","url":"https://www.saloncentric.com/olaplex-no-8-bonder.html","title":"Olaplex Intense Bond Moisture Mask No.8 - SalonCentric"},{"claim":"The mask is listed as safe for color treated, keratin treated, chemically-treated, and relaxed hair, and is formulated as a 98% naturally derived, 6-free formula without sulfates or silicones.","url":"https://www.briogeohair.com/products/dont-despair-repair-deep-conditioning-mask","title":"Don't Despair, Repair! Deep Conditioning Mask - Briogeo"}],
+  },
   // ── Weekly additions 2026-11-30 ──
   {
     id: "ghd-helios-vs-shark-hyperair-hair-dryer",
