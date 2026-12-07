@@ -2792,6 +2792,22 @@ export function getEditorPicks(): Product[] {
 // COMPARISONS (6 - one per category)
 // ============================================================
 export const comparisons: Comparison[] = [
+  // ── Weekly additions 2026-12-07 ──
+  {
+    id: "nume-classic-curling-wand-vs-beachwaver-s1-curling-iron",
+    title: "NuMe Classic Curling Wand vs. Beachwaver S1.25 Rotating Curling Iron",
+    subtitle: "A clipless tourmaline ceramic wand with a heat glove versus a self-rotating 1.25-inch ceramic curling iron",
+    category: "Curling Irons & Wands",
+    categorySlug: "curling-irons",
+    product1Id: "nume-classic-curling-wand",
+    product2Id: "beachwaver-s1-curling-iron",
+    winnerId: "beachwaver-s1-curling-iron",
+    winnerReason: "Beachwaver S1.25 is the conditional pick for shoppers new to curling who want a self-rotating barrel to reduce the technique barrier and loose, relaxed waves on medium-to-long hair. NuMe Classic is the better fit for shoppers who are comfortable with a clipless wand and want to shape beachy waves and defined curls by hand.",
+    verdict: "The choice comes down to how much of the curling you want to do yourself. NuMe Classic is cataloged as a tourmaline ceramic wand with a clipless design, a tapered barrel for varied curl sizes and an included heat glove; its record notes a learning curve for the clipless technique, a risk of burning fingers without the glove, and that it is not ideal for beginners. Beachwaver S1.25 is cataloged as a self-rotating 1.25-inch ceramic-barrel curling iron with dual voltage and a 30-minute auto shut-off; its record notes that the rotating mechanism can tangle very long hair and that there is a learning curve for the rotation direction. Check each listing for current specifications and voltage before ordering, use the heat glove or other heat protection as directed, and keep any heat tool away from water.",
+    publishDate: "2026-12-07",
+    slug: "nume-classic-curling-wand-vs-beachwaver-s1-curling-iron",
+    hairTypes: ["normal", "fine", "medium"],
+  },
   // ── Weekly additions 2026-11-30 ──
   {
     id: "ghd-helios-vs-shark-hyperair-hair-dryer",
