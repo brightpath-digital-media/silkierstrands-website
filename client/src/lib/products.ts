@@ -2792,6 +2792,22 @@ export function getEditorPicks(): Product[] {
 // COMPARISONS (6 - one per category)
 // ============================================================
 export const comparisons: Comparison[] = [
+  // ── Weekly additions 2026-12-14 ──
+  {
+    id: "bio-ionic-powerlight-pro-vs-parlux-385-power-light-hair-dryer",
+    title: "BIO IONIC Powerlight Pro Hair Dryer vs. Parlux 385 Power Light Ionic and Ceramic Hair Dryer",
+    subtitle: "A lightweight ionic dryer with gold plate technology versus an Italian-made 2150W professional dryer with ionic and ceramic technology",
+    category: "Hair Dryers",
+    categorySlug: "hair-dryers",
+    product1Id: "bio-ionic-goldpro-dryer",
+    product2Id: "parlux-385-powerlight",
+    winnerId: "bio-ionic-goldpro-dryer",
+    winnerReason: "BIO IONIC Powerlight Pro is the conditional pick for shoppers who want a lighter dryer for extended styling sessions on thick or fine hair and who value ionic conditioning technology. Parlux 385 Power Light is the better fit for shoppers who want a salon-style workhorse with a 2150W motor built for continuous professional use and who do not mind a heavier dryer.",
+    verdict: "The choice comes down to weight versus workhorse build. BIO IONIC Powerlight Pro is cataloged as a professional ionic dryer with moisturizing ionic technology, gold plate technology, and a lightweight design; its record notes that it is less widely known than some major brands and has no intelligent heat control. Parlux 385 Power Light is cataloged as an Italian-made professional dryer with 2150W of power, ionic and ceramic technology, and a motor designed for continuous professional use; its record notes that it is heavier than consumer dryers and also has no intelligent heat control. Check each listing for current specifications, voltage, and included attachments before ordering, keep any heat tool away from water, and use the lowest heat setting that works for your hair.",
+    publishDate: "2026-12-14",
+    slug: "bio-ionic-powerlight-pro-vs-parlux-385-power-light-hair-dryer",
+    hairTypes: ["all", "thick", "fine"],
+  },
   // ── Weekly additions 2026-12-07 ──
   {
     id: "nume-classic-curling-wand-vs-beachwaver-s1-curling-iron",
