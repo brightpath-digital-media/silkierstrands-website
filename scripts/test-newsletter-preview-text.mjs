@@ -1,0 +1,43 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { previewTextFrom } from "./prepare-weekly-newsletter.mjs";
+
+test("short excerpt is returned unchanged", () => {
+  const excerpt = "A short teaser that needs no truncation.";
+  assert.equal(previewTextFrom(excerpt), excerpt);
+});
+
+test("long excerpt is cut on a word boundary within 160 characters with an ellipsis", () => {
+  const excerpt = Array.from({ length: 40 }, (_, index) => `word${index}`).join(" ");
+  const preview = previewTextFrom(excerpt);
+  assert.ok(preview.length <= 160, `expected <= 160 chars, got ${preview.length}`);
+  assert.ok(preview.endsWith("…"));
+  assert.ok(preview.length < excerpt.length);
+  const words = preview.slice(0, -1).split(" ");
+  assert.ok(words.length > 0);
+  for (const word of words) assert.match(word, /^word\d+$/);
+  assert.equal(preview.slice(0, -1), excerpt.slice(0, preview.length - 1));
+  assert.equal(excerpt[preview.length - 1], " ", "cut must land between words");
+});
+
+test("model number S1.25 is kept whole when it fits", () => {
+  const prefix = Array.from({ length: 24 }, () => "alpha").join(" ");
+  const excerpt = `${prefix} longer S1.25 and the rest of this long sentence continues past the limit for sure.`;
+  assert.ok(excerpt.length > 160);
+  const preview = previewTextFrom(excerpt);
+  assert.ok(preview.length <= 160);
+  assert.equal(preview.length, 157);
+  assert.ok(preview.endsWith(" longer S1.25…"), `expected whole S1.25, got: ${preview}`);
+  assert.doesNotMatch(preview, /S1\.?…$/);
+});
+
+test("model number S1.25 is dropped whole when it does not fit", () => {
+  const prefix = Array.from({ length: 25 }, () => "alpha").join(" ");
+  const excerpt = `${prefix} beta S1.25 and more words after the model name.`;
+  assert.ok(excerpt.length > 160);
+  const preview = previewTextFrom(excerpt);
+  assert.ok(preview.length <= 160);
+  assert.ok(preview.endsWith(" beta…"), `expected S1.25 to be dropped, got: ${preview}`);
+  assert.doesNotMatch(preview, /S1/);
+  assert.doesNotMatch(preview, /\.25/);
+});

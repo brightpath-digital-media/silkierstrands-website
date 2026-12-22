@@ -67,6 +67,30 @@ function plainText(value) {
   return String(value).replace(/\s+/g, " ").trim();
 }
 
+export const PREVIEW_TEXT_MAX_LENGTH = 160;
+const PREVIEW_TEXT_ELLIPSIS = "…";
+
+/**
+ * Build newsletter preview text capped at maxLength characters (including the
+ * ellipsis). Cuts only between whitespace-separated tokens so words, numbers,
+ * and model names such as "S1.25" are kept whole or dropped whole.
+ */
+export function previewTextFrom(excerpt, maxLength = PREVIEW_TEXT_MAX_LENGTH) {
+  const text = String(excerpt ?? "");
+  if (text.length <= maxLength) return text;
+  if (maxLength <= 0) return "";
+  if (maxLength <= PREVIEW_TEXT_ELLIPSIS.length) return PREVIEW_TEXT_ELLIPSIS.slice(0, maxLength);
+
+  const budget = maxLength - PREVIEW_TEXT_ELLIPSIS.length;
+  let kept = "";
+  for (const token of text.split(/\s+/).filter(Boolean)) {
+    const candidate = kept ? `${kept} ${token}` : token;
+    if (candidate.length > budget) break;
+    kept = candidate;
+  }
+  return `${kept}${PREVIEW_TEXT_ELLIPSIS}`;
+}
+
 function newsletterDate() {
   const candidate = process.env.NEWSLETTER_NOW ?? new Date().toISOString().slice(0, 10);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(candidate)) fail("DATE", "NEWSLETTER_NOW must use YYYY-MM-DD.");
@@ -335,7 +359,7 @@ async function main() {
 
   const metadata = {
     suggestedSubject: article.kind === "comparison" ? `Head to head: ${article.title}` : `New this week: ${article.title}`,
-    previewText: article.excerpt.slice(0, 160),
+    previewText: previewTextFrom(article.excerpt),
     fromName: config.fromName,
     fromAddress: config.fromAddress,
     listName: config.listName,
@@ -365,7 +389,9 @@ async function main() {
   await writeResult({ status: "prepared", article, htmlPath: path.relative(root, htmlPath), metaPath: path.relative(root, metaPath), ...metadata });
 }
 
-main().catch((error) => {
-  console.error(`NEWSLETTER_PREP_FAILED: ${error.message}`);
-  process.exitCode = 1;
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(`NEWSLETTER_PREP_FAILED: ${error.message}`);
+    process.exitCode = 1;
+  });
+}
