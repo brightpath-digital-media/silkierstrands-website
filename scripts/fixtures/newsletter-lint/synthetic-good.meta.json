@@ -1,0 +1,14 @@
+{
+  "suggestedSubject": "Head to head: Synthetic Dryer A vs. Synthetic Dryer B",
+  "previewText": "This synthetic comparison is a hand-written fixture used only to test the newsletter lint. Dryer Alpha is cataloged as a lightweight option…",
+  "fromName": "SilkierStrands",
+  "fromAddress": "hello@silkierstrands.com",
+  "listName": "SilkierStrands newsletter list",
+  "articleUrl": "https://silkierstrands.com/comparison/synthetic-dryer-a-vs-synthetic-dryer-b",
+  "publishedDate": "2026-01-05",
+  "articleTitle": "Synthetic Dryer A vs. Synthetic Dryer B",
+  "articleSource": "synthetic fixture (not from client/src/lib/products.ts)",
+  "recordType": "comparison",
+  "stagedAt": "2026-01-05T00:00:00.000Z",
+  "note": "SYNTHETIC FIXTURE: hand-written, not a real staged newsletter."
+}
