@@ -45,6 +45,11 @@ const HAIR_TYPE_FEATURED_COMPARISON: Record<string, { slug: string; title: strin
     title: "Philip Kingsley Elasticizer vs. Christophe Robin Regenerating Mask",
     subtitle: "Pre-shampoo treatment vs. luxury mask for curly hair.",
   },
+  normal: {
+    slug: "moroccanoil-treatment-vs-olaplex-no7-bonding-oil",
+    title: "Moroccanoil Treatment vs. Olaplex No. 7 Bonding Oil",
+    subtitle: "Two iconic finishing oils — which is worth it for normal hair?",
+  },
   "color-treated": {
     slug: "joico-color-balance-vs-matrix-biolage-hydrasource",
     title: "Joico Color Balance Purple vs. Matrix Biolage HydraSource",
