@@ -534,7 +534,7 @@ const weeklyProducts = [
       hairTypes: ["dry", "thick", "color-treated"],
       shortDescription: "Fiber-restoring luxury mask for very dry, over-processed hair with ceramide and protein complex.",
       fullReview: `Kérastase Résistance Masque Thérapiste is the brand's most intensive repair treatment — designed specifically for very dry, over-processed hair that has been significantly damaged by bleaching, chemical processing, or excessive heat. The ceramide and protein complex works to rebuild the hair's internal structure while the lipid complex restores the surface.\n\nAccording to the product description, the mask has a rich, creamy texture, and the ceramide and protein complex is described as rebuilding the hair's internal structure while the lipid complex restores the surface. It is positioned for severely damaged, bleached, or over-processed hair.\n\nAt $65 for 6.8 oz, it's a significant investment, but for those with genuinely damaged hair who need serious repair, Masque Thérapiste is positioned as a repair option.`,
-      pros: ["Ceramide and protein complex rebuilds hair structure", "Exceptional for severely damaged hair", "Rich, luxurious texture", "Noticeable results after 3 treatments"],
+      pros: ["Ceramide and protein complex rebuilds hair structure", "Exceptional for severely damaged hair", "Rich, luxurious texture"],
       cons: ["Very expensive", "Too heavy for fine or healthy hair", "Requires regular use for best results"],
       bestFor: "Severely damaged, bleached, or over-processed hair",
       editorPick: false, publishDate: TODAY, slug: "kerastase-resistance-masque-therapiste-review",

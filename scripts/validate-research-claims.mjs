@@ -19,6 +19,7 @@ const SIMPLE_PATTERNS = [
   { label: "we test", regex: /\bwe\s+test\b/gi },
   { label: "after testing", regex: /\bafter\s+testing\b/gi },
   { label: "in our testing", regex: /\bin\s+our\s+testing\b/gi },
+  { label: "owner feedback", regex: /\bowner\s+feedback\b/gi },
 ];
 
 const NEGATABLE_PATTERNS = [

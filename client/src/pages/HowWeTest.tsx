@@ -1,9 +1,9 @@
 // SilkierStrands.com — Research Method Page (/how-we-test)
 // E-E-A-T methodology transparency page linked from every review.
-// Reviews are research-based: published specs, ingredient lists, and owner feedback.
+// Reviews are research-based: published specs and ingredient information.
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { CheckCircle, ClipboardList, FlaskConical, Star, Users } from "lucide-react";
+import { CheckCircle, ClipboardList, FlaskConical, Star } from "lucide-react";
 import SiteLayout from "@/components/SiteLayout";
 import { updateDocumentMeta, injectStructuredData } from "@/lib/seo";
 
@@ -11,14 +11,14 @@ export default function HowWeTest() {
   useEffect(() => {
     updateDocumentMeta({
       title: "How We Research Hair Products | SilkierStrands",
-      description: "Learn how SilkierStrands researches hair products using published specs, ingredient lists, and owner feedback across hair types. Research-based, not hands-on testing.",
+      description: "Learn how SilkierStrands researches hair products using published specs and ingredient information across hair types. Research-based, not hands-on testing.",
       canonical: "https://silkierstrands.com/how-we-test",
     });
     injectStructuredData({
       "@context": "https://schema.org",
       "@type": "Article",
       headline: "How We Research Hair Products",
-      description: "Learn how SilkierStrands researches hair products using published specifications, ingredient lists, and owner feedback across hair types.",
+      description: "Learn how SilkierStrands researches hair products using published specifications and ingredient information across hair types.",
       author: {
         "@type": "Organization",
         name: "SilkierStrands Editorial Team",
@@ -53,7 +53,7 @@ export default function HowWeTest() {
         <hr className="editorial-rule w-16 mb-8" />
 
         <p className="font-body text-lg leading-relaxed mb-8" style={{ color: "#2C2C2C" }}>
-          Every review on SilkierStrands is research-based, not hands-on testing. We do not claim to test, try, or buy products ourselves. Instead, we compare published specifications, ingredient lists, and owner feedback to help you understand what a product is designed to do and who it may suit.
+          Every review on SilkierStrands is research-based, not hands-on testing. We do not claim to test, try, or buy products ourselves. Instead, we compare published specifications and ingredient information to help you understand what a product is designed to do and who it may suit.
         </p>
 
         {/* Research Process */}
@@ -84,21 +84,11 @@ export default function HowWeTest() {
             </div>
 
             <div className="flex gap-4 p-5 rounded-sm" style={{ backgroundColor: "#FFF8F0", border: "1px solid #E8DDD0" }}>
-              <Users size={24} style={{ color: "#D4822A", flexShrink: 0, marginTop: "2px" }} />
-              <div>
-                <h3 className="font-body font-semibold mb-2" style={{ color: "#2C2C2C" }}>Owner Feedback</h3>
-                <p className="font-body text-sm leading-relaxed" style={{ color: "#6C6C6C" }}>
-                  We consider publicly posted owner feedback to understand common experiences across hair types. We treat it as anecdotal and weighted accordingly, and we do not invent review counts, star averages, or customer consensus.
-                </p>
-              </div>
-            </div>
-
-            <div className="flex gap-4 p-5 rounded-sm" style={{ backgroundColor: "#FFF8F0", border: "1px solid #E8DDD0" }}>
               <Star size={24} style={{ color: "#D4822A", flexShrink: 0, marginTop: "2px" }} />
               <div>
                 <h3 className="font-body font-semibold mb-2" style={{ color: "#2C2C2C" }}>Head-to-Head Comparisons Use the Same Criteria</h3>
                 <p className="font-body text-sm leading-relaxed" style={{ color: "#6C6C6C" }}>
-                  For our comparison articles, we weigh both products' published specifications, ingredient lists, and owner feedback against the same criteria. The winner is our editorial judgment on suitability for the target hair type and overall value — not a hands-on trial, and not price alone.
+                  For our comparison articles, we weigh both products' published specifications and ingredient information against the same criteria. The winner is our editorial judgment on suitability for the target hair type and overall value — not a hands-on trial, and not price alone.
                 </p>
               </div>
             </div>

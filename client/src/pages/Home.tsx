@@ -217,7 +217,7 @@ export default function Home() {
             <hr className="editorial-rule w-16 mb-6 animate-fade-in-up-delay-2" />
             <p className="font-body text-lg leading-relaxed mb-8 animate-fade-in-up-delay-2"
               style={{ color: "#6C6C6C", maxWidth: "420px" }}>
-              Research-based reviews built from published specifications, ingredient lists, and owner feedback — not hands-on testing. Honest comparisons and recommendations for every hair type.
+              Research-based reviews built from published specifications and ingredient information — not hands-on testing. Honest comparisons and recommendations for every hair type.
             </p>
             <div className="flex flex-wrap gap-3 animate-fade-in-up-delay-3">
               <Link href="/reviews">

@@ -28,7 +28,7 @@ export default function About() {
           </p>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            Our reviews are research-based, not hands-on testing. We work from published specifications, ingredient lists, and owner feedback to give you a clear, honest assessment of products from drugstore staples to salon-grade formulas. Our reviews cover shampoos and conditioners, deep conditioning masks, hair serums and oils, and styling tools including hair dryers, flat irons, and curling irons.
+            Our reviews are research-based, not hands-on testing. We work from published specifications and ingredient information to give you a clear, honest assessment of products from drugstore staples to salon-grade formulas. Our reviews cover shampoos and conditioners, deep conditioning masks, hair serums and oils, and styling tools including hair dryers, flat irons, and curling irons.
           </p>
 
           <blockquote className="pull-quote my-8">
@@ -40,11 +40,11 @@ export default function About() {
           </h2>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            Every review compares published specifications, ingredient lists, and owner feedback. We weigh criteria including formulation, stated performance, value for money, and suitability for the target hair type. Our ratings are editorial judgments drawn from that research, not from first-hand use.
+            Every review compares published specifications and ingredient information. We weigh criteria including formulation, stated performance, value for money, and suitability for the target hair type. Our ratings are editorial judgments drawn from that research, not from first-hand use.
           </p>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            For head-to-head comparisons, we weigh both products' published specs, ingredient lists, and owner feedback against the same criteria. Our winner recommendations are based on suitability for the target hair type and overall value - not on price alone.
+            For head-to-head comparisons, we weigh both products' published specs and ingredient information against the same criteria. Our winner recommendations are based on suitability for the target hair type and overall value - not on price alone.
           </p>
 
           <h2 className="font-display font-bold mt-8 mb-4" style={{ fontSize: "1.6rem", color: "#2C2C2C" }}>

@@ -1,7 +1,7 @@
 // SilkierStrands.com — Editorial Attribution
 // All reviews and comparisons are attributed to the SilkierStrands Editorial
 // Team (an Organization), not to named individual reviewers.
-// Reviews are research-based: published specs, ingredient lists, owner feedback.
+// Reviews are research-based: published specs and ingredient information.
 
 export interface Author {
   id: string;
@@ -19,7 +19,7 @@ const EDITORIAL_TEAM: Author = {
   slug: "editorial-team",
   name: "SilkierStrands Editorial Team",
   role: "Editorial Team",
-  bio: "The SilkierStrands Editorial Team publishes research-based hair product reviews and comparisons drawn from published specifications, ingredient lists, and owner feedback. Our reviews are not hands-on testing.",
+  bio: "The SilkierStrands Editorial Team publishes research-based hair product reviews and comparisons drawn from published specifications and ingredient information. Our reviews are not hands-on testing.",
   shortBio: "Research-based hair product reviews from the SilkierStrands Editorial Team.",
   url: "https://silkierstrands.com/about",
   imageUrl: "",

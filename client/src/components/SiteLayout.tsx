@@ -237,7 +237,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
                 SilkierStrands
               </span>
               <p className="font-body text-sm mt-3 leading-relaxed" style={{ color: "#B8A99A" }}>
-                Research-based hair product reviews and recommendations for women, drawn from published specifications, ingredient lists, and owner feedback.
+                Research-based hair product reviews and recommendations for women, drawn from published specifications and ingredient information.
               </p>
               <p className="font-body text-xs mt-4" style={{ color: "#8C8C8C" }}>
                 SilkierStrands is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.

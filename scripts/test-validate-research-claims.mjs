@@ -12,6 +12,8 @@ const prohibited = [
   ["Our hands-on testing covers every hair type.", "hands-on testing"],
   ["Reviewed by Renata Cole.", "Renata Cole"],
   ["Written by Jamie Lin.", "Jamie Lin"],
+  ["We weigh owner feedback against our criteria.", "owner feedback"],
+  ["Owner Feedback informs every rating.", "owner feedback"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {

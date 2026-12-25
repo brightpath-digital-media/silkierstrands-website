@@ -249,7 +249,7 @@ const serumProducts: Product[] = [
     shortDescription: "The original argan oil treatment that transformed hair care. Conditions, styles, and finishes.",
     fullReview: `Moroccanoil Treatment Original is the product that single-handedly popularized argan oil in hair care, and more than a decade later, it remains the benchmark against which all other hair oils are measured. The formula is deceptively simple - argan oil, antioxidants, and proteins - but the results are consistently extraordinary.
 
-According to the published ingredient list, the formula is described as argan oil with antioxidants and proteins. The product description presents it as a multi-use treatment for damp hair before blow-drying and as a finishing treatment on dry hair to smooth flyaways and add gloss.
+The published ingredient list names argan oil along with antioxidants and proteins. The product description presents it as a multi-use treatment for damp hair before blow-drying and as a finishing treatment on dry hair, positioned to smooth flyaways and add gloss.
 
 At $46 for 3.4 oz, it's a luxury purchase, but the formula is highly concentrated - a little goes a very long way. The iconic amber bottle and signature scent have become synonymous with healthy, beautiful hair. This is a top overall pick for hair oils.`,
     pros: ["The original and still the best argan oil treatment", "Works on all hair types", "Reduces drying time significantly", "Highly concentrated - lasts a long time"],
@@ -305,7 +305,7 @@ At $50, it's a luxury purchase, but the professional-grade formula justifies the
     shortDescription: "Drugstore argan oil treatment that delivers salon-quality shine at an accessible price.",
     fullReview: `OGX Argan Oil of Morocco is the drugstore answer to Moroccanoil, and while it doesn't quite match the original's performance, it comes remarkably close at a fraction of the price. The formula combines argan oil with silk proteins and vitamin E to deliver shine, smoothness, and frizz control.
 
-According to the product description, the formula combines argan oil with silk proteins and vitamin E for shine, smoothness, and frizz control, and is described as absorbing quickly without a greasy residue. The scent is described as warm and pleasant, though lighter than Moroccanoil's signature fragrance.
+According to the product description, the formula combines argan oil with silk proteins and vitamin E for shine, smoothness, and frizz control, and is described as absorbing quickly without a greasy residue. The scent is described as warm and pleasant; the editors assess it as lighter than Moroccanoil's signature fragrance.
 
 At $13 for a pack of two, the value is exceptional. This is a top budget pick for hair oils and a recommendation for anyone who wants to try an argan oil treatment without committing to a luxury price point.`,
     pros: ["Exceptional value - two bottles for $13", "Absorbs quickly without greasiness", "Genuine shine improvement", "Widely available"],
@@ -452,7 +452,7 @@ At $199, it's a significant investment but $50 less than the ghd Platinum+. For 
     shortDescription: "Straightening brush that combines a brush and flat iron for natural-looking results.",
     fullReview: `The TYMO Ring Straightener Brush is one of the most popular hair tools on Amazon for good reason - it delivers smooth, natural-looking straightening results that look less processed than traditional flat irons. The brush format makes it faster and easier to use than a conventional flat iron, particularly for those new to heat styling.
 
-Based on the maker's specifications, the tool has a 20-second heat-up time and dual voltage for travel, with a 4.4-star rating from 82,000+ reviews. The brush format is presented as an alternative to a conventional flat iron for smooth, natural-looking straightening.
+Based on the maker's specifications, the tool has a 20-second heat-up time and dual voltage for travel; the listing shows a 4.4-star rating from 82,000+ reviews. The brush format is presented as an alternative to a conventional flat iron for smooth, natural-looking straightening.
 
 At $40, it's exceptional value. The main limitation is that it won't achieve the same pin-straight results as a traditional flat iron on very curly or coarse hair. But for wavy to mildly curly hair, it's one of the most satisfying tools available.`,
     pros: ["Natural-looking results - less processed appearance", "Faster and easier than traditional flat irons", "20-second heat-up time", "Dual voltage for travel", "Exceptional value"],
@@ -534,7 +534,7 @@ At $50, it offers better value than the T3 or ghd while delivering a unique bene
     shortDescription: "Affordable ceramic flat iron with argan oil and keratin-infused plates for shinier, smoother straightening on medium to long hair.",
     fullReview: `Remington Shine Therapy 2 inch Hair Straightener is the kind of value tool that deserves more attention in the flat-iron category. It pairs wide ceramic plates with argan oil, keratin, and micro-conditioner infusion to create smoother glide and a shinier finish than a basic low-cost straightener.
 
-The 2-inch version fills a practical gap for shoppers with medium, long, thick, or wavy hair who want faster passes through larger sections. Based on the maker's specifications, the broader plates are less precise at roots than a 1-inch iron, but they are designed to be more efficient for smoothing length and reducing styling time.
+The 2-inch version fills a practical gap for shoppers with medium, long, thick, or wavy hair who want faster passes through larger sections. Based on the maker's specifications, the broader plates are designed to be more efficient for smoothing length and reducing styling time, though the editors assess them as less precise at roots than a 1-inch iron.
 
 The strongest argument for Remington Shine Therapy is the balance of affordability and real performance. Independent editorial testing from Wirecutter praised the Shine Therapy platform for speedy straightening across multiple hair textures, and Amazon-facing search results show strong review volume above the 1,000-review threshold. The 450°F maximum temperature gives enough power for coarse or resistant hair, while lower settings make it usable on normal and color-treated strands.
 
@@ -761,7 +761,7 @@ The public Amazon title exactly matches the Rose Gold, one-inch ceramic rotating
     hairTypes: ["dry", "damaged", "color-treated", "curly"],
     shortDescription: "15x award-winning weekly deep conditioning mask that balances protein and moisture to strengthen dry, damaged, or color-treated hair — vegan and cruelty-free.",
     fullReview: `Briogeo Don't Despair, Repair! Deep Conditioning Mask is one of the most decorated hair masks in the clean beauty category — a 15-time award winner that has built its reputation on a simple but difficult balance: delivering meaningful protein reinforcement without tipping hair into stiffness or brittleness. The formula pairs rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a single weekly treatment.
-According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a weekly treatment.
+According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin, a combination the editors assess as addressing moisture loss and structural weakness in a weekly treatment.
 At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 97% naturally derived, vegan, and cruelty-free formula makes it one of the few high-performance masks that also satisfies clean-beauty ingredient standards. For dry, damaged, or color-treated hair that needs both protein and moisture, this is a frequently recommended mask.`,
     pros: [
       "Balances protein and moisture — strengthens without stiffness",
@@ -1277,7 +1277,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       shortDescription: "Professional 1875W brushless-motor dryer with Aeroprecis technology, 75mph airflow and ionic frizz control.",
       fullReview: `The ghd Helios is the hair dryer equivalent of the brand's legendary Platinum+ flat iron — a professional tool that prioritizes hair health alongside performance. Its 1875W brushless motor delivers 75mph airflow with ghd's patented Aeroprecis technology, while ionic technology helps reduce frizz and flyaways.
   
-  Based on the maker's specifications, the dryer offers variable temperature and power settings and a cool shot button, with a balanced, lightweight design. The product is listed as not dual voltage.
+  Based on the maker's specifications, the dryer offers variable temperature and power settings and a cool shot button, with a lightweight design. The product is listed as not dual voltage.
   
   At $279, it's a premium-priced dryer, but for those who blow-dry daily and prioritize hair health, the investment is justified. The ghd Helios is the professional's choice.`,
       pros: ["1875W brushless motor with 75mph airflow","Aeroprecis technology and ionic frizz control","Excellent for thick, long hair","Professional ergonomic design"],
@@ -1584,7 +1584,7 @@ At $279, it's a significant investment, but for those who style their hair daily
     shortDescription: "Budget-friendly spiral wand for tight, defined curls with ceramic coating.",
     fullReview: `The Remington Pro Spiral Curling Wand is the best budget option for those who want tight, defined curls rather than loose waves. The spiral barrel creates uniform, bouncy curls that hold exceptionally well throughout the day — a feat that many more expensive wands struggle to match.
 
-Based on the maker's specifications, the ceramic coating provides even heat distribution, the multiple heat settings from 290°F to 410°F accommodate different hair types, and the 30-second heat-up time is described as fast for a budget tool.
+Based on the maker's specifications, the ceramic coating provides even heat distribution, the multiple heat settings from 290°F to 410°F accommodate different hair types, and the heat-up time is 30 seconds; the editors assess that heat-up time as fast for a budget tool.
 
 At $25, it's exceptional value. The build quality is adequate rather than premium, but for occasional use or as a travel tool, it's hard to beat.`,
     pros: ["Creates tight, defined curls that hold well","Excellent value at $25","30-second heat-up time","Multiple heat settings"],
@@ -1693,9 +1693,9 @@ It is a premium purchase, but the concentrated formula means a bottle can last f
     amazonImageUrl: "https://m.media-amazon.com/images/I/31c4HCVvaeL._SL500_.jpg",
     hairTypes: ["dry","thick","coarse","curly"],
     shortDescription: "Sea buckthorn oil-infused nourishing mask for dry, thirsty hair of all types.",
-    fullReview: `Amika Soulfood Nourishing Mask is one of the most beloved hair masks in the professional beauty space. According to the product description, the star ingredient is sea buckthorn oil — a nutrient-dense oil packed with omega fatty acids, vitamins, and antioxidants that deeply nourish and restore dry hair.
+    fullReview: `Amika Soulfood Nourishing Mask is one of the most beloved hair masks in the professional beauty space. According to the product description, the star ingredient is sea buckthorn oil — a nutrient-dense oil packed with omega fatty acids, vitamins, and antioxidants — described as deeply nourishing and restoring for dry hair.
 
-According to the product description, the mask is positioned for dry, thick, coarse, and curly hair, and the scent is a signature Amika blend — bright, fruity, and unmistakable.
+According to the product description, the mask is positioned for dry, thick, coarse, and curly hair, and the scent is a signature Amika blend — bright and fruity.
 
 At $30 for 8.5 oz, it's excellent value for the results delivered. This is a top recommendation for curly and coarse hair types that need serious moisture without protein overload.`,
     pros: ["Sea buckthorn oil delivers exceptional moisture","Excellent for curly and coarse hair","Signature Amika scent","Great value for the results"],
@@ -1943,7 +1943,7 @@ At $26, it's excellent value for a professional-quality serum. Amika Nourish and
 According to the product description, the mask has a rich, creamy texture, and the ceramide and protein complex is described as rebuilding the hair's internal structure while the lipid complex restores the surface.
 
 At $65 for 6.8 oz, it's a significant investment, but for those with genuinely damaged hair who need serious repair, Masque Thérapiste delivers results that justify the cost.`,
-    pros: ["Ceramide and protein complex rebuilds hair structure","Exceptional for severely damaged hair","Rich, luxurious texture","Noticeable results after 3 treatments"],
+    pros: ["Ceramide and protein complex rebuilds hair structure","Exceptional for severely damaged hair","Rich, luxurious texture"],
     cons: ["Very expensive","Too heavy for fine or healthy hair","Requires regular use for best results"],
     bestFor: "Severely damaged, bleached, or over-processed hair",
     editorPick: false,
@@ -2021,7 +2021,7 @@ At $60, it's excellent value for a professional-grade tool. The BaBylissPRO Ultr
     shortDescription: "Italian-made professional dryer with 2150W power and exceptional durability.",
     fullReview: `Parlux 385 PowerLight is a professional salon dryer that has been trusted by stylists worldwide for decades. Made in Italy, it combines 2150W of power with ionic and ceramic technology to deliver fast, smooth drying results with exceptional durability.
 
-Based on the maker's specifications, the dryer has a motor designed for continuous professional use, and the ionic technology generates abundant negative ions for frizz-free results. The tool is positioned for thick, long hair and professional use.
+Based on the maker's specifications, the dryer has a motor designed for continuous professional use, and the ionic technology generates abundant negative ions. The tool is positioned for thick, long hair and professional use.
 
 At $199, it's a significant investment, but for those who blow-dry daily and want a dryer that will last for years, the Parlux 385 is an excellent choice. It's the professional's workhorse.`,
     pros: ["Italian-made professional quality","2150W for fast drying","Exceptional durability for daily use","Abundant ionic output"],
@@ -2047,7 +2047,7 @@ At $199, it's a significant investment, but for those who blow-dry daily and wan
     amazonImageUrl: "https://m.media-amazon.com/images/I/31yamlvgqlL._SL500_.jpg",
     hairTypes: ["fine","normal","color-treated"],
     shortDescription: "6-oil blend that primes, protects, and perfects hair with a weightless, invisible finish.",
-    fullReview: `Bumble and bumble Hairdresser's Invisible Oil has become one of the most iconic hair oils in the professional beauty space. According to the published ingredient list, the blend of six weightless oils - coconut, argan, maize, sweet almond, safflower, and sunflower - creates a formula that nourishes without any visible residue or weight.
+    fullReview: `Bumble and bumble Hairdresser's Invisible Oil has become one of the most iconic hair oils in the professional beauty space. The published ingredient list names six oils: coconut, argan, maize, sweet almond, safflower, and sunflower.
 
 According to the product description, the formula is described as weightless and invisible on fine hair, with heat protection up to 450°F for pre-styling use.
 
@@ -2076,7 +2076,7 @@ At $42 for 3.4 oz, it's a premium purchase, but the formula's versatility and th
     shortDescription: "Ultra-luxury regenerating mask with rare prickly pear oil for severely dry or damaged hair.",
     fullReview: `Christophe Robin Regenerating Mask is a luxury hair mask positioned for severely dry or damaged hair. The rare prickly pear oil - one of the most expensive botanical oils available - is rich in vitamin E and essential fatty acids.
 
-According to the product description, the mask is positioned for thick, color-treated, or bleached hair, and the scent is a sophisticated floral.
+According to the product description, the mask is positioned for thick, color-treated, or bleached hair, and the scent is floral.
 
 At $68 for 8.4 oz, it's a premium purchase. But for those with severely damaged hair who want the absolute best, Christophe Robin is presented as a luxury option.`,
     pros: ["Rare prickly pear oil delivers exceptional results","Genuinely regenerates severely damaged hair","Sophisticated, long-lasting scent","Luxury packaging and experience"],
@@ -2271,9 +2271,9 @@ At $18 for 20 oz, the value is exceptional — this is one of the most generousl
     shortDescription: "Pomegranate and honey coil sculpting custard specifically formulated for type 4 hair — hydrates, controls frizz, and adds brilliant shine.",
     fullReview: `Mielle Organics Pomegranate & Honey Curl Cream is a coil-sculpting custard designed specifically for type 4 hair — the tightest, most shrinkage-prone curl pattern that many mainstream products fail to address adequately. The formula combines pomegranate extract, honey, and sweet almond oil to hydrate coils, control frizz, and add a brilliant shine that makes tightly coiled hair look its best.
 
-According to the product description, the custard texture is thicker than most curl creams, and the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair.
+According to the product description, the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair, and the editors assess the custard texture as thicker than most curl creams.
 
-At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention, and the results are noticeably better than generic curl creams that aren't formulated with tighter curl patterns in mind. With over 6,600 reviews averaging 4.5 stars and strong retail visibility, it's a trusted staple in the natural hair community.`,
+At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. With over 6,600 reviews averaging 4.5 stars and strong retail visibility, it's a trusted staple in the natural hair community.`,
     pros: [
       "Specifically formulated for type 4 (4A–4C) hair",
       "Pomegranate and honey provide genuine moisture retention",
@@ -2350,7 +2350,6 @@ According to the product description, the formula is presented as absorbing inst
 At $38 for 1.7 oz, it's a luxury product, but the formula is highly concentrated—you only need a small amount per use. For thick, coarse, or dry hair that needs serious smoothing and shine, Moroccanoil Treatment remains the gold standard.`,
     pros: [
       "Instantly boosts shine and smoothness",
-      "Noticeably reduces blow-drying time",
       "Intoxicating signature scent",
       "Highly concentrated formula lasts a long time"
     ],
@@ -2382,7 +2381,7 @@ At $38 for 1.7 oz, it's a luxury product, but the formula is highly concentrated
     shortDescription: "4-minute leave-in peptide mask that reverses damage at the molecular level — the only treatment that reconnects broken keratin chains in bleached, chemically processed, and heat-damaged hair.",
     fullReview: `K18 Leave-In Molecular Repair Hair Mask is presented as a scientifically advanced hair treatment. Unlike conventional masks that coat the hair shaft with conditioning agents, K18 uses a patented bio-mimetic peptide that penetrates the cortex and reconnects broken keratin chains — the same structural proteins that bleach, heat, and chemical processing destroy over time.
 
-According to the product description, the application method is unconventional: shampoo, skip conditioner, apply a pea-sized amount to towel-dried hair, and leave in without rinsing. The product is positioned for bleached, chemically processed, or heat-damaged hair.
+According to the product description, the application method is: shampoo, skip conditioner, apply a pea-sized amount to towel-dried hair, and leave in without rinsing. The product is positioned for bleached, chemically processed, or heat-damaged hair.
 
 At $75 for 1.7 oz, K18 is expensive by any measure. But the formula is extraordinarily concentrated — a pea-sized amount treats all but the longest, thickest hair — and the results address damage that no conventional conditioner can touch. For anyone who bleaches, relaxes, or heat-styles frequently, K18 is the most effective repair treatment available at any price.`,
     pros: [
@@ -3709,7 +3708,7 @@ export const comparisons: Comparison[] = [
     product1Id: "remington-shine-therapy-flat-iron",
     product2Id: "remington-s9500-pearl-pro",
     winnerId: "remington-shine-therapy-flat-iron",
-    winnerReason: "Remington Shine Therapy wins for most long, thick, or frizz-prone hair because its 2-inch plates cover more surface area and the argan oil and keratin-infused ceramic plates deliver a noticeably smoother, shinier finish. Pearl Pro remains a good choice for shoppers who want a narrower, more maneuverable iron.",
+    winnerReason: "Remington Shine Therapy wins for most long, thick, or frizz-prone hair because its 2-inch plates cover more surface area. Pearl Pro remains a good choice for shoppers who want a narrower, more maneuverable iron.",
     verdict: "Choose Remington Shine Therapy if your priority is fast smoothing, shine, and better efficiency on medium-to-long hair. Choose Remington Pearl Pro if you style shorter layers, need more root precision, or prefer a slimmer iron for travel. For the broadest SilkierStrands audience, Shine Therapy is the better current buy.",
     publishDate: "2026-06-08",
     slug: "remington-shine-therapy-vs-remington-pearl-pro",

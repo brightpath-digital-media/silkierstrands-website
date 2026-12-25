@@ -249,7 +249,7 @@ export default function HairTypePage() {
                   Best {hairType.name} Products Right Now
                 </h2>
                 <p className="font-body text-sm mt-1" style={{ color: "#6C6C6C" }}>
-                  Ranked by our editors from published specs, ingredient lists, and owner feedback — our three research-backed picks.
+                  Ranked by our editors from published specs and ingredient information — our three research-backed picks.
                 </p>
               </div>
               <Link href={`/reviews?hairType=${hairType.id}`}>

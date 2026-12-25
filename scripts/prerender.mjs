@@ -151,7 +151,7 @@ const categories = [
   {
     slug: "shampoo-conditioner",
     name: "Shampoo & Conditioner",
-    description: "Research-based reviews of shampoos and conditioners for every hair type, built from published specs, ingredient lists, and owner feedback.",
+    description: "Research-based reviews of shampoos and conditioners for every hair type, built from published specs and ingredient information.",
   },
   {
     slug: "hair-masks",
@@ -166,7 +166,7 @@ const categories = [
   {
     slug: "hair-dryers",
     name: "Hair Dryers",
-    description: "From budget-friendly to professional-grade, we review the blow dryers that deliver salon results at home.",
+    description: "From budget-friendly to professional-grade, we review blow dryers based on their published specifications and product details.",
   },
   {
     slug: "flat-irons",
@@ -506,7 +506,7 @@ let count = 0;
 // ─── 4. /about ───────────────────────────────────────────────────────────────
 {
   const title = "About SilkierStrands | Expert Hair Reviews";
-  const description = "SilkierStrands publishes research-based, unbiased hair product reviews for women. Learn about our research methodology using published specs, ingredient lists, and owner feedback.";
+  const description = "SilkierStrands publishes research-based, unbiased hair product reviews for women. Learn about our research methodology using published specs and ingredient information.";
   writeRoute("/about", buildHtml({
     title,
     description,
@@ -544,7 +544,7 @@ let count = 0;
 // ─── 6. /how-we-test ────────────────────────────────────────────────────────
 {
   const title = "How We Research Hair Products | SilkierStrands";
-  const description = "How SilkierStrands researches hair products using published specs, ingredient lists, and owner feedback. Research-based reviews, not hands-on testing.";
+  const description = "How SilkierStrands researches hair products using published specs and ingredient information. Research-based reviews, not hands-on testing.";
   writeRoute("/how-we-test", buildHtml({
     title,
     description,
