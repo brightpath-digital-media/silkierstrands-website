@@ -43,7 +43,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for fine hair",
     metaTitle: "Best Hair Products for Fine Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for fine hair. Lightweight shampoos, volumizing treatments, and styling tools that add body without weighing down fine strands.",
+      "Research-based hair products for fine hair. Lightweight shampoos, volumizing treatments, and styling tools that add body without weighing down fine strands.",
     accentColor: "#D4822A",
     icon: "🌾",
     heroImageUrl:
@@ -72,7 +72,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for thick hair",
     metaTitle: "Best Hair Products for Thick Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for thick hair. Moisturizing shampoos, deep conditioners, and powerful styling tools that tame and smooth thick, voluminous strands.",
+      "Research-based hair products for thick hair. Moisturizing shampoos, deep conditioners, and powerful styling tools that tame and smooth thick, voluminous strands.",
     accentColor: "#8B1A2F",
     icon: "🌿",
     heroImageUrl:
@@ -101,7 +101,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for curly hair",
     metaTitle: "Best Hair Products for Curly Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for curly hair. Moisturizing shampoos, curl-defining treatments, and diffuser-friendly styling tools for beautiful, frizz-free curls.",
+      "Research-based hair products for curly hair. Moisturizing shampoos, curl-defining treatments, and diffuser-friendly styling tools for beautiful, frizz-free curls.",
     accentColor: "#6B4C8A",
     icon: "🌀",
     heroImageUrl:
@@ -130,7 +130,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for coarse hair",
     metaTitle: "Best Hair Products for Coarse Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for coarse hair. Intensive moisturizing formulas, smoothing treatments, and powerful styling tools that tame and soften coarse strands.",
+      "Research-based hair products for coarse hair. Intensive moisturizing formulas, smoothing treatments, and powerful styling tools that tame and soften coarse strands.",
     accentColor: "#5C4033",
     icon: "🪨",
     heroImageUrl:
@@ -159,7 +159,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for dry hair",
     metaTitle: "Best Hair Products for Dry Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for dry hair. Deeply hydrating shampoos, intensive masks, and nourishing oils that restore moisture, shine, and softness to dry strands.",
+      "Research-based hair products for dry hair. Deeply hydrating shampoos, intensive masks, and nourishing oils that restore moisture, shine, and softness to dry strands.",
     accentColor: "#C0874A",
     icon: "💧",
     heroImageUrl:
@@ -188,7 +188,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for normal hair",
     metaTitle: "Best Hair Products for Normal Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for normal hair. Balanced shampoos, light conditioners, and versatile styling tools that maintain healthy, beautiful hair every day.",
+      "Research-based hair products for normal hair. Balanced shampoos, light conditioners, and versatile styling tools that maintain healthy, beautiful hair every day.",
     accentColor: "#4A7C59",
     icon: "✨",
     heroImageUrl:
@@ -217,7 +217,7 @@ export const hairTypes: HairType[] = [
     heroKeyword: "best hair products for color-treated hair",
     metaTitle: "Best Hair Products for Color-Treated Hair 2025 | SilkierStrands",
     metaDescription:
-      "Expert-tested hair products for color-treated hair. Sulfate-free shampoos, bond-building treatments, and gentle styling tools that protect vibrancy and repair chemical damage.",
+      "Research-based hair products for color-treated hair. Sulfate-free shampoos, bond-building treatments, and gentle styling tools that protect vibrancy and repair chemical damage.",
     accentColor: "#C0392B",
     icon: "🎨",
     heroImageUrl:

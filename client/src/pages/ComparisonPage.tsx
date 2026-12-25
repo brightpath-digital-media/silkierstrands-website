@@ -6,7 +6,6 @@ import { Trophy, CheckCircle, XCircle, Sparkles, ArrowRight } from "lucide-react
 import SiteLayout from "@/components/SiteLayout";
 import { comparisons, getProductById, amazonLink } from "@/lib/products";
 import { updateDocumentMeta, injectStructuredData } from "@/lib/seo";
-import { getAuthorForComparison } from "@/lib/authors";
 import { QUIZ_RESULT_KEY } from "@/pages/HairQuiz";
 import { ProductComparisonTable, VerifiedAmazonCta, FreshCatalogPrice, catalogIsFresh } from "@/components/ProductCommerce";
 import { commerceComparisonFaqSchema, commerceItemListSchema } from "@/lib/commerceSeo";
@@ -181,8 +180,6 @@ export default function ComparisonPage() {
   const product1 = comparison ? getProductById(comparison.product1Id) : undefined;
   const product2 = comparison ? getProductById(comparison.product2Id) : undefined;
 
-  const compAuthor = comparison ? getAuthorForComparison(comparison.slug) : null;
-
   useEffect(() => {
     if (comparison) {
       const titleSource = product1 && product2
@@ -202,8 +199,7 @@ export default function ComparisonPage() {
         ogType: "article",
       });
 
-      // Inject Article schema with named Person author
-      const resolvedAuthor = getAuthorForComparison(comparison.slug);
+      // Inject Article schema attributed to the editorial organization
       const articleSchema = {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -212,10 +208,9 @@ export default function ComparisonPage() {
         datePublished: comparison.publishDate,
         dateModified: comparison.publishDate,
         author: {
-          "@type": "Person",
-          name: resolvedAuthor.name,
-          jobTitle: resolvedAuthor.role,
-          url: resolvedAuthor.url,
+          "@type": "Organization",
+          name: "SilkierStrands Editorial Team",
+          url: "https://silkierstrands.com/about",
         },
         publisher: {
           "@type": "Organization",
@@ -233,7 +228,7 @@ export default function ComparisonPage() {
         ],
       }, "comparison-breadcrumb-schema");
       if (product1 && product2) {
-        injectStructuredData(commerceItemListSchema([product1, product2], resolvedAuthor), "comparison-itemlist-schema");
+        injectStructuredData(commerceItemListSchema([product1, product2]), "comparison-itemlist-schema");
         injectStructuredData(commerceComparisonFaqSchema(comparison.title, comparison.winnerId === product1.id ? product1 : product2), "comparison-faq-schema");
       }
     }
@@ -271,27 +266,17 @@ export default function ComparisonPage() {
           {comparison.title}
         </h1>
         <p className="font-body text-lg mb-6" style={{ color: "#6C6C6C" }}>{comparison.subtitle}</p>
-        {/* Author byline + last-updated date — named pen-name author */}
+        {/* Organization byline + last-updated date */}
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-6">
           <span className="font-body text-xs" style={{ color: "#6C6C6C" }}>
-            By{" "}
-            {compAuthor ? (
-              <Link href={`/author/${compAuthor.slug}`}>
-                <strong className="underline cursor-pointer" style={{ color: "#2C2C2C" }}>{compAuthor.name}</strong>
-              </Link>
-            ) : (
-              <strong style={{ color: "#2C2C2C" }}>SilkierStrands Editorial Team</strong>
-            )}
-            {compAuthor && (
-              <span style={{ color: "#B8A99A" }}>, {compAuthor.role}</span>
-            )}
+            By <strong style={{ color: "#2C2C2C" }}>SilkierStrands Editorial Team</strong>
           </span>
           <span style={{ color: "#E8DDD0" }}>|</span>
           <time dateTime={comparison.publishDate} className="font-body text-xs" style={{ color: "#6C6C6C" }}>
             Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
           </time>
           <span style={{ color: "#E8DDD0" }}>|</span>
-          <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we test</span></Link>
+          <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
         </div>
         <hr className="editorial-rule w-16 mb-10" />
 
@@ -388,7 +373,7 @@ export default function ComparisonPage() {
             Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
           </time>{" "}
           · Prices subject to change. Amazon affiliate links - we earn a commission at no extra cost to you. ·{" "}
-          <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we test</span></Link>
+          <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
         </p>
         <div className="fixed inset-x-0 bottom-0 z-40 p-3 md:hidden" style={{ background: "rgba(255,252,248,0.97)", borderTop: "1px solid #E8DDD0" }}>
           <VerifiedAmazonCta product={winner} label="View picks on Amazon" className="w-full" />

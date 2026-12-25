@@ -201,6 +201,8 @@ function requestObject({ houseStyle, siteProfile, notebook, topic, index }) {
         "Use the supplied published index to avoid duplicated IDs, slugs, titles, and product records. Use existing IDs when a comparison references a published product.",
         "Every factual claim derived from web search must have a citation object with url and title in the record citations array.",
         "Never cite a marketplace or retailer product listing (amazon.*, walmart.com, target.com, ebay.*, sleekshop.com and similar) as a source; cite the brand, an ingredient database, a publication, or a study instead. Marketplace links are affiliate destinations, not references.",
+        "Forbid any first-hand testing claim: never say or imply that we test, tested, tried, used, bought, or reviewed a product in person, and never invent testing periods, measurements, or results. Reviews are research-based only.",
+        "Forbid any named reviewer or byline: never attribute content to an individual person, pen name, or persona. Attribute all content to the SilkierStrands Editorial Team (an organization), or omit personal attribution.",
         "Return exactly this JSON schema:",
         JSON.stringify(CONTENT_BATCH_SCHEMA),
         "Published article index and internal-link targets:",

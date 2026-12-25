@@ -8,7 +8,7 @@ const TAG = "silkierstrands-20";
 
 type ProductLike = Pick<Product, "name" | "brand" | "shortDescription" | "imageUrl" | "asin" | "price" | "priceDisplay" | "publishDate" | "bestFor"> & { availability?: string };
 
-export function editorialProductSchema(product: ProductLike, author?: { name: string; role?: string; url?: string }) {
+export function editorialProductSchema(product: ProductLike) {
   const image = getRenderableProductImage(product);
   const schema: Record<string, unknown> = {
     "@type": "Product",
@@ -17,7 +17,7 @@ export function editorialProductSchema(product: ProductLike, author?: { name: st
     brand: { "@type": "Brand", name: product.brand },
     review: {
       "@type": "Review",
-      author: author ? { "@type": "Person", name: author.name, jobTitle: author.role, url: author.url } : { "@type": "Organization", name: `${SITE} Editorial Team`, url: ORIGIN },
+      author: { "@type": "Organization", name: `${SITE} Editorial Team`, url: `${ORIGIN}/about` },
       publisher: { "@type": "Organization", name: SITE, url: ORIGIN },
       datePublished: product.publishDate,
       reviewBody: product.shortDescription,
@@ -50,14 +50,14 @@ export function commerceFaqSchema(product: ProductLike, pageUrl: string) {
   };
 }
 
-export function commerceItemListSchema(products: ProductLike[], author?: { name: string; role?: string; url?: string }) {
+export function commerceItemListSchema(products: ProductLike[]) {
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
     itemListElement: products.map((product, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      item: editorialProductSchema(product, author),
+      item: editorialProductSchema(product),
     })),
   };
 }

@@ -665,7 +665,7 @@ export default function HairQuiz() {
                 <span style={{ color: "#D4822A" }}>Hair Type</span>
               </h1>
               <p className="font-body text-lg mb-10 leading-relaxed" style={{ color: "rgba(253,246,238,0.8)" }}>
-                Answer 8 quick questions and we'll identify your hair type and recommend the exact products your hair needs — curated from our expert-tested catalog.
+                Answer 8 quick questions and we'll identify your hair type and recommend the exact products your hair needs — curated from our research-based catalog.
               </p>
               <div className="flex flex-wrap justify-center gap-6 mb-10">
                 {[
@@ -912,7 +912,7 @@ export default function HairQuiz() {
                   Your Recommended Products
                 </h2>
                 <p className="font-body text-sm mt-2" style={{ color: "#9A7A8A" }}>
-                  Expert-tested picks matched to your specific hair needs
+                  Research-based picks matched to your specific hair needs
                 </p>
               </div>
 

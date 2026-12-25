@@ -25,8 +25,6 @@ const routes = [
   ...allProducts.map((product) => `/review/${product.slug}`),
   ...comparisons.map((comparison) => `/comparison/${comparison.slug}`),
   ...hairTypes.map((hairType) => `/hair-type/${hairType.slug}`),
-  "/author/renata-cole",
-  "/author/jamie-lin",
 ];
 
 const uniqueRoutes = [...new Set(routes)];
