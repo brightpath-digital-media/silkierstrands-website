@@ -9,7 +9,6 @@ import { allProducts, amazonLink, getProductsByCategory, getComparisonsForProduc
 import { updateDocumentMeta, buildReviewSchema, injectStructuredData } from "@/lib/seo";
 import { FreshCatalogPrice, VerifiedAmazonCta, catalogIsFresh } from "@/components/ProductCommerce";
 import { commerceFaqSchema, commerceItemListSchema, editorialProductSchema } from "@/lib/commerceSeo";
-import { getAuthorForProduct } from "@/lib/authors";
 import UserReviewSection from "@/components/UserReviewSection";
 import { USER_REVIEWS_ENABLED, computeAggregateRating } from "@/lib/userReviews";
 import ProductCard from "@/components/ProductCard";
@@ -121,9 +120,6 @@ export default function ProductReview() {
     if (product) trackRecentlyViewed(product.slug);
   }, [product]);
 
-  // Resolve named author for this product
-  const author = product ? getAuthorForProduct(product.slug) : null;
-
   useEffect(() => {
     if (product) {
       // Priority 5: long-tail title targeting hair-type + product + concern
@@ -145,33 +141,24 @@ export default function ProductReview() {
         ogType: "article",
       });
 
-      const resolvedAuthor = getAuthorForProduct(product.slug);
-
-      // Product/Review schema uses editorial review data. It deliberately omits
-      // AggregateRating unless the approved-user-review feature provides it.
+      // Product/Review schema uses editorial review data attributed to the
+      // organization. It deliberately omits AggregateRating unless the
+      // approved-user-review feature provides it.
       const productSchema = {
         "@context": "https://schema.org",
-        ...editorialProductSchema(product, resolvedAuthor),
+        ...editorialProductSchema(product),
       };
 
-      const reviewSchema = {
-        ...buildReviewSchema({
-          productName: product.name,
-          reviewBody: product.fullReview.substring(0, 500),
-          datePublished: product.publishDate,
-        }),
-        author: {
-          "@type": "Person",
-          name: resolvedAuthor.name,
-          jobTitle: resolvedAuthor.role,
-          url: resolvedAuthor.url,
-        },
-      };
+      const reviewSchema = buildReviewSchema({
+        productName: product.name,
+        reviewBody: product.fullReview.substring(0, 500),
+        datePublished: product.publishDate,
+      });
 
       injectStructuredData({
         "@context": "https://schema.org", "@type": "Article", headline: `${product.name} Review`,
         description: desc, datePublished: product.publishDate, dateModified: product.publishDate,
-        author: { "@type": "Person", name: resolvedAuthor.name, url: resolvedAuthor.url },
+        author: { "@type": "Organization", name: "SilkierStrands Editorial Team", url: "https://silkierstrands.com/about" },
         publisher: { "@type": "Organization", name: "SilkierStrands", url: "https://silkierstrands.com" },
         mainEntityOfPage: `https://silkierstrands.com/review/${product.slug}`,
       }, "article-schema");
@@ -184,7 +171,7 @@ export default function ProductReview() {
       }, "breadcrumb-schema");
       injectStructuredData(productSchema, "product-schema");
       injectStructuredData(reviewSchema, "review-schema");
-      injectStructuredData(commerceItemListSchema([product], resolvedAuthor), "product-itemlist-schema");
+      injectStructuredData(commerceItemListSchema([product]), "product-itemlist-schema");
       injectStructuredData(commerceFaqSchema(product, `https://silkierstrands.com/review/${product.slug}`), "product-faq-schema");
 
       // AggregateRating: only injected when feature flag is ON and ≥3 genuine reviews exist.
@@ -291,27 +278,17 @@ export default function ProductReview() {
             <h1 className="font-display font-bold mb-4 leading-tight" style={{ fontSize: "clamp(1.8rem, 3vw, 2.5rem)", color: "#2C2C2C" }}>
               {product.name}
             </h1>
-            {/* Author byline + last-updated date — named pen-name author */}
+            {/* Organization byline + last-updated date */}
             <div className="flex flex-wrap items-center gap-x-4 gap-y-1 mb-4">
               <span className="font-body text-xs" style={{ color: "#6C6C6C" }}>
-                By{" "}
-                {author ? (
-                  <Link href={`/author/${author.slug}`}>
-                    <strong className="underline cursor-pointer" style={{ color: "#2C2C2C" }}>{author.name}</strong>
-                  </Link>
-                ) : (
-                  <strong style={{ color: "#2C2C2C" }}>SilkierStrands Editorial Team</strong>
-                )}
-                {author && (
-                  <span style={{ color: "#B8A99A" }}>, {author.role}</span>
-                )}
+                By <strong style={{ color: "#2C2C2C" }}>SilkierStrands Editorial Team</strong>
               </span>
               <span style={{ color: "#E8DDD0" }}>|</span>
               <time dateTime={product.publishDate} className="font-body text-xs" style={{ color: "#6C6C6C" }}>
                 Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
               </time>
               <span style={{ color: "#E8DDD0" }}>|</span>
-              <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we test</span></Link>
+              <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
             </div>
             <hr className="editorial-rule w-16 mb-6" />
 
@@ -356,12 +333,7 @@ export default function ProductReview() {
                   &ldquo;{product.editorNote}&rdquo;
                 </blockquote>
                 <p className="font-body text-xs mt-2" style={{ color: "#B8A99A" }}>
-                  —{" "}
-                  {author ? (
-                    <Link href={`/author/${author.slug}`}>
-                      <span className="underline cursor-pointer">{author.name}</span>
-                    </Link>
-                  ) : "SilkierStrands Editorial Team"}
+                  — SilkierStrands Editorial Team
                 </p>
               </div>
             ) : (
@@ -382,18 +354,13 @@ export default function ProductReview() {
             </div>
 
             <p className="font-body text-xs mt-4" style={{ color: "#B8A99A" }}>
-              Reviewed by{" "}
-              {author ? (
-                <Link href={`/author/${author.slug}`}>
-                  <span className="underline cursor-pointer">{author.name}</span>
-                </Link>
-              ) : "SilkierStrands Editorial Team"}
+              Reviewed by SilkierStrands Editorial Team
               {" "}·{" "}
               <time dateTime={product.publishDate}>
                 Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
               </time>{" "}
               · Prices and availability subject to change. ·{" "}
-              <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we test</span></Link>
+              <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
             </p>
           </div>
         </div>
