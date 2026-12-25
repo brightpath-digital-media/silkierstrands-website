@@ -187,7 +187,7 @@ At $38 for 9 oz, it's an investment, but the concentrated formula means you use 
 
 According to the product description, the silicone-free formula combines a caviar complex and elastin protein and is positioned for fine hair that needs both moisture and volume; the listed pros note that the silicone-free design means no buildup.
 
-The conditioner is particularly noteworthy - it's lightweight enough for fine hair but delivers meaningful moisture. At $30 for a large 33.8 oz bottle, the value is excellent. This is a top pick for fine hair that needs both moisture and body.`
+The conditioner is particularly noteworthy - it's lightweight enough for fine hair but delivers meaningful moisture. At $30 for a large 33.8 oz bottle, the value is excellent. This is a top pick for fine hair that needs both moisture and body.`,
     pros: ["Silicone-free - no buildup", "Caviar complex strengthens hair", "Excellent value for the size", "Works well for fine hair needing volume"],
     cons: ["Scent is divisive", "Not ideal for very thick or coarse hair"],
     bestFor: "Fine hair needing strength and moisture; silicone-sensitive scalps",
@@ -219,7 +219,7 @@ const hairMaskProducts: Product[] = [
 
 According to the product description, the lightweight 10-in-1 formula combines moisturizing, strengthening, detangling, color-protecting, and heat-protecting properties for a wide range of hair types.
 
-The 17.5 oz size offers excellent value at $30, and the formula is versatile enough to work on a wide range of hair types. This is a top recommendation for those who want a single mask that addresses multiple concerns without breaking the bank.`
+The 17.5 oz size offers excellent value at $30, and the formula is versatile enough to work on a wide range of hair types. This is a top recommendation for those who want a single mask that addresses multiple concerns without breaking the bank.`,
     pros: ["Addresses 10 hair concerns simultaneously", "Works on multiple hair types", "Excellent value for the size", "Color-protecting and heat-protecting properties"],
     cons: ["Jack of all trades - not as specialized as single-purpose masks", "Scent is strong and may not suit everyone", "Not bond-building"],
     bestFor: "Multiple hair concerns; color-treated hair; everyday maintenance",
@@ -251,7 +251,7 @@ const serumProducts: Product[] = [
 
 According to the published ingredient list, the formula is described as argan oil with antioxidants and proteins. The product description presents it as a multi-use treatment for damp hair before blow-drying and as a finishing treatment on dry hair to smooth flyaways and add gloss.
 
-At $46 for 3.4 oz, it's a luxury purchase, but the formula is highly concentrated - a little goes a very long way. The iconic amber bottle and signature scent have become synonymous with healthy, beautiful hair. This is a top overall pick for hair oils.`
+At $46 for 3.4 oz, it's a luxury purchase, but the formula is highly concentrated - a little goes a very long way. The iconic amber bottle and signature scent have become synonymous with healthy, beautiful hair. This is a top overall pick for hair oils.`,
     pros: ["The original and still the best argan oil treatment", "Works on all hair types", "Reduces drying time significantly", "Highly concentrated - lasts a long time"],
     cons: ["Premium price", "Can cause buildup if overused", "Scent is strong (though beloved by most)"],
     bestFor: "All hair types; frizz control; shine; heat protection",
@@ -279,7 +279,7 @@ At $46 for 3.4 oz, it's a luxury purchase, but the formula is highly concentrate
 
 According to the product description, the linseed oil formula provides heat protection and is positioned for thick, coarse hair.
 
-At $50, it's a luxury purchase, but the professional-grade formula justifies the price for those who prioritize exceptional results. The scent is light and sophisticated. This is a top pick for those who want the most polished, professional-looking finish.`
+At $50, it's a luxury purchase, but the professional-grade formula justifies the price for those who prioritize exceptional results. The scent is light and sophisticated. This is a top pick for those who want the most polished, professional-looking finish.`,
     pros: ["Professional-grade shine and smoothness", "Excellent heat protection", "Light, sophisticated scent", "Works exceptionally on thick, coarse hair"],
     cons: ["Most expensive option reviewed", "Can be too heavy for fine hair", "Less widely available than drugstore alternatives"],
     bestFor: "Thick, coarse hair; professional finishing; heat protection",
@@ -307,7 +307,7 @@ At $50, it's a luxury purchase, but the professional-grade formula justifies the
 
 According to the product description, the formula combines argan oil with silk proteins and vitamin E for shine, smoothness, and frizz control, and is described as absorbing quickly without a greasy residue. The scent is described as warm and pleasant, though lighter than Moroccanoil's signature fragrance.
 
-At $13 for a pack of two, the value is exceptional. This is a top budget pick for hair oils and a recommendation for anyone who wants to try an argan oil treatment without committing to a luxury price point.`
+At $13 for a pack of two, the value is exceptional. This is a top budget pick for hair oils and a recommendation for anyone who wants to try an argan oil treatment without committing to a luxury price point.`,
     pros: ["Exceptional value - two bottles for $13", "Absorbs quickly without greasiness", "Genuine shine improvement", "Widely available"],
     cons: ["Not as concentrated as luxury alternatives", "Formula contains more filler ingredients", "Results don't last as long as premium options"],
     bestFor: "Budget-conscious shoppers; everyday shine and frizz control",
@@ -393,7 +393,7 @@ At $42, it's a solid choice for anyone who wants a reliable, no-frills dryer tha
 
 Based on the maker's specifications, the 2000W motor combines with far-infrared heat technology and six heat and speed combinations for customization. The product is positioned for thick or long hair.
 
-At $80, it's well-priced for a professional-grade tool. The build quality is exceptional and designed to withstand daily professional use. This is a top pick for those with thick or long hair who need serious power.`
+At $80, it's well-priced for a professional-grade tool. The build quality is exceptional and designed to withstand daily professional use. This is a top pick for those with thick or long hair who need serious power.`,
     pros: ["Far-infrared heat dries from inside out", "2000W professional power", "Excellent for thick, long hair", "Professional build quality"],
     cons: ["Heavier than consumer dryers", "No intelligent heat control", "Basic attachments"],
     bestFor: "Thick, long hair; professional users; those wanting maximum power",
@@ -510,7 +510,7 @@ At $30, it's an outstanding value. The build quality is adequate rather than exc
 
 According to the product description, the pearl ceramic plates are infused with micro-conditioners that release during styling to add moisture and shine.
 
-At $50, it offers better value than the T3 or ghd while delivering a unique benefit that justifies the step up from budget options. This is a top mid-range pick for those who want more than a basic flat iron without the premium price.`
+At $50, it offers better value than the T3 or ghd while delivering a unique benefit that justifies the step up from budget options. This is a top mid-range pick for those who want more than a basic flat iron without the premium price.`,
     pros: ["Pearl ceramic plates with micro-conditioners", "Reduces static effectively", "Good mid-range value", "Positioned for dry, medium-thickness hair"],
     cons: ["Not as powerful as professional options", "Micro-conditioner benefit diminishes over time", "Basic design"],
     bestFor: "Dry, medium-thickness hair; mid-range budget; everyday use",
@@ -581,7 +581,7 @@ const curlingIronProducts: Product[] = [
 
 Based on the maker's specifications, the tool has an anti-scald design and tangle-free technology, plus dual voltage for travel.
 
-At $50 with a 4.6-star rating from nearly 8,000 reviews, this is exceptional value. It won't match the Dyson Airwrap's innovation or hair health benefits, but for those who want beautiful curls without the learning curve or the premium price, this is a top recommendation.`
+At $50 with a 4.6-star rating from nearly 8,000 reviews, this is exceptional value. It won't match the Dyson Airwrap's innovation or hair health benefits, but for those who want beautiful curls without the learning curve or the premium price, this is a top recommendation.`,
     pros: ["Automatic rotation eliminates technique barrier", "Consistent, beautiful curls", "Anti-scald and tangle-free design", "Exceptional value at $50"],
     cons: ["Not as gentle as Dyson Airwrap", "Less versatile than multi-stylers", "Automatic mechanism can occasionally tangle fine hair"],
     bestFor: "Long to medium hair; curling beginners; those wanting consistent results",
@@ -762,7 +762,7 @@ The public Amazon title exactly matches the Rose Gold, one-inch ceramic rotating
     shortDescription: "15x award-winning weekly deep conditioning mask that balances protein and moisture to strengthen dry, damaged, or color-treated hair — vegan and cruelty-free.",
     fullReview: `Briogeo Don't Despair, Repair! Deep Conditioning Mask is one of the most decorated hair masks in the clean beauty category — a 15-time award winner that has built its reputation on a simple but difficult balance: delivering meaningful protein reinforcement without tipping hair into stiffness or brittleness. The formula pairs rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a single weekly treatment.
 According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a weekly treatment.
-At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 97% naturally derived, vegan, and cruelty-free formula makes it one of the few high-performance masks that also satisfies clean-beauty ingredient standards. For dry, damaged, or color-treated hair that needs both protein and moisture, this is a frequently recommended mask.`
+At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 97% naturally derived, vegan, and cruelty-free formula makes it one of the few high-performance masks that also satisfies clean-beauty ingredient standards. For dry, damaged, or color-treated hair that needs both protein and moisture, this is a frequently recommended mask.`,
     pros: [
       "Balances protein and moisture — strengthens without stiffness",
       "15x award-winning formula with rosehip oil and algae extract",
@@ -796,7 +796,7 @@ At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 9
     shortDescription: "Heat-activated anti-frizz spray for wavy and curly hair that smooths, defines, and humidity-proofs curls for 3–4 shampoos — backed by 110,000+ Amazon ratings.",
     fullReview: `COLOR WOW Dream Coat for Curly Hair adapts the brand's viral humidity-proofing technology specifically for wavy and curly textures. Unlike the original Dream Coat — which is designed for blow-dried smooth styles — this curl-specific formula is built to enhance natural curl patterns while sealing out the humidity that causes frizz and definition loss. The result is a lightweight, build-up-free spray that activates with heat and lasts through 3–4 shampoos.
 According to the product description, the spray is activated with heat after saturating damp hair section by section and diffusing or air-drying. The formula is described as lightweight and build-up-free, with the brand stating that the anti-humidity effect lasts through 3–4 shampoos.
-At $26 for 6.7 oz, it's mid-range pricing with outsized performance. With over 110,000 Amazon ratings, it's one of the most validated curl products on the market. For wavy and curly hair types fighting humidity-driven frizz, this is positioned as a single-product option.`
+At $26 for 6.7 oz, it's mid-range pricing with outsized performance. With over 110,000 Amazon ratings, it's one of the most validated curl products on the market. For wavy and curly hair types fighting humidity-driven frizz, this is positioned as a single-product option.`,
     pros: [
       "Heat-activated humidity proofing lasts 3–4 shampoos",
       "Defines curls without crunch or build-up",
@@ -926,7 +926,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   According to the product description, the formula absorbs quickly and leaves no residue. For use, a few drops applied to damp hair before blow-drying is the suggested application.
   
-  At $25, it's well-priced for a professional-quality hair oil. Amika Water Sign is a top recommendation for those who want the benefits of a hair oil without the heaviness — particularly those with fine or color-treated hair.`
+  At $25, it's well-priced for a professional-quality hair oil. Amika Water Sign is a top recommendation for those who want the benefits of a hair oil without the heaviness — particularly those with fine or color-treated hair.`,
       pros: ["Hyaluronic acid for deep hydration without weight", "Lightweight formula ideal for fine hair", "Reduces frizz and adds shine", "Absorbs quickly with no residue"],
       cons: ["May not be intensive enough for very dry or coarse hair", "Smaller bottle for the price", "Not a deep conditioning treatment"],
       bestFor: "Fine to medium hair; color-treated hair; those wanting lightweight hydration and shine",
@@ -978,7 +978,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   According to the product description, the formula is described as rinsing out cleanly without heavy residue, and the treatment is positioned for dry, over-processed hair.
   
-  At under $10, it's one of the best value hair masks available. Arvazallia Argan Oil Hair Mask is a top recommendation for those who want the benefits of a deep conditioning treatment without spending more than necessary.`
+  At under $10, it's one of the best value hair masks available. Arvazallia Argan Oil Hair Mask is a top recommendation for those who want the benefits of a deep conditioning treatment without spending more than necessary.`,
       pros: ["Exceptional value at under $10", "Argan oil for deep hydration and shine", "Rinses out cleanly without residue", "Visible results after single use"],
       cons: ["Not a bond-building treatment", "Results are less dramatic than premium alternatives", "Smaller size"],
       bestFor: "Dry, damaged hair; budget shoppers; those wanting a simple, effective deep conditioner",
@@ -1096,7 +1096,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   Based on the maker's specifications, the Airwrap uses the Coanda effect to attract and wrap hair around the barrel using air rather than extreme heat, and it includes multiple attachments: curling barrels, smoothing brushes, and a round volumizing brush.
   
-  At $600, it's the most expensive tool in this catalog. The learning curve is real - it takes practice to master the wrapping technique. But for those who want the most innovative, damage-reducing styling experience available, the Airwrap is in a category of its own.`
+  At $600, it's the most expensive tool in this catalog. The learning curve is real - it takes practice to master the wrapping technique. But for those who want the most innovative, damage-reducing styling experience available, the Airwrap is in a category of its own.`,
       pros: ["Revolutionary Coanda effect technology", "Dramatically less heat damage", "Multiple attachments for versatile styling", "Natural-looking curls and waves"],
       cons: ["Very expensive", "Significant learning curve", "Not ideal for very thick or very fine hair", "Results can be inconsistent initially"],
       bestFor: "Medium-thickness hair; those prioritizing hair health; versatile styling",
@@ -1124,7 +1124,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   Based on the maker's specifications, the tool combines drying and styling in one step, with updated ionic technology and a barrel design intended for volume and wave definition.
   
-  At $60, it's slightly more expensive than the original but worth the upgrade for the improved ionic technology and more versatile styling capability. This is a top recommendation for those who want both volume and wave definition from a single tool.`
+  At $60, it's slightly more expensive than the original but worth the upgrade for the improved ionic technology and more versatile styling capability. This is a top recommendation for those who want both volume and wave definition from a single tool.`,
       pros: ["Improved ionic technology over original", "Creates volume and waves simultaneously", "Time-saving one-step styling", "Good for medium-length hair"],
       cons: ["Less effective on very long or very thick hair", "Not a replacement for a dedicated curling iron", "Results can be inconsistent on very fine hair"],
       bestFor: "Medium-length, medium-thickness hair; volume and wave styling; time-conscious users",
@@ -1177,7 +1177,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   According to the product description, the formula combines Australian tea tree oil, peppermint, and lavender, and is positioned for oily scalps and product buildup.
   
-  At $30 for 16.9 oz, it sits at a mid-range price point that is fully justified by the quality of the formula and the sheer volume of positive reviews. The energizing fragrance is long-lasting and sophisticated. This is a top recommendation for anyone dealing with an oily scalp, product buildup, or simply wanting a more invigorating cleansing experience.`
+  At $30 for 16.9 oz, it sits at a mid-range price point that is fully justified by the quality of the formula and the sheer volume of positive reviews. The energizing fragrance is long-lasting and sophisticated. This is a top recommendation for anyone dealing with an oily scalp, product buildup, or simply wanting a more invigorating cleansing experience.`,
       pros: [
         "Over 61,000 Amazon reviews at 4.6 stars — proven track record",
         "Tea tree oil provides natural antimicrobial scalp benefits",
@@ -1279,7 +1279,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   Based on the maker's specifications, the dryer offers variable temperature and power settings and a cool shot button, with a balanced, lightweight design. The product is listed as not dual voltage.
   
-  At $279, it's a premium-priced dryer, but for those who blow-dry daily and prioritize hair health, the investment is justified. The ghd Helios is the professional's choice.`
+  At $279, it's a premium-priced dryer, but for those who blow-dry daily and prioritize hair health, the investment is justified. The ghd Helios is the professional's choice.`,
       pros: ["1875W brushless motor with 75mph airflow","Aeroprecis technology and ionic frizz control","Excellent for thick, long hair","Professional ergonomic design"],
       cons: ["Most expensive dryer reviewed","Not dual voltage"],
       bestFor: "Thick, long hair; daily blow-dry users; those prioritizing hair health",
@@ -1360,7 +1360,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   According to the product description, the mask is described as working fast, and leaving it on too long can result in a purple tint; a starting point of 3 minutes, adjusting based on results, is suggested.
   
-  At $18 for 16.9 oz, it's exceptional value for an extremely effective toning treatment. This is a top recommendation for blonde and gray hair that needs serious brassiness correction.`
+  At $18 for 16.9 oz, it's exceptional value for an extremely effective toning treatment. This is a top recommendation for blonde and gray hair that needs serious brassiness correction.`,
       pros: ["Most powerful toning mask reviewed","Exceptional value for the size","Dramatic results in 3–5 minutes","Works on severely brassy hair"],
       cons: ["Can over-tone if left on too long","Strong purple staining if misused","Not suitable for non-blonde hair"],
       bestFor: "Severely brassy blonde or gray hair; those needing intensive toning",
@@ -1490,7 +1490,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   Based on the maker's specifications, the dryer has a 2000W motor and tourmaline technology, and the motor is described as quiet.
   
-  At $88, it represents excellent value for a professional-grade tool. The build quality feels premium, and the tourmaline plates deliver consistent ionic output. This is a top mid-range pick for thick or coarse hair that needs serious power.`
+  At $88, it represents excellent value for a professional-grade tool. The build quality feels premium, and the tourmaline plates deliver consistent ionic output. This is a top mid-range pick for thick or coarse hair that needs serious power.`,
       pros: ["2000W motor - powerful enough for thick hair", "Notably quiet operation", "Tourmaline technology reduces frizz", "Professional build quality"],
       cons: ["Heavier than consumer dryers", "Limited attachment options", "Not as technologically advanced as Dyson or Shark"],
       bestFor: "Thick, coarse hair; those who value quiet operation; professional results",
@@ -1519,7 +1519,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
 
 According to the product description, the formula combines raw honey, jojoba oil, and olive oil to deliver moisture, slip for detangling, and frizz control for Type 3C through 4C hair.
 
-At $18.48 for 12 oz, the value is excellent for a professional-quality deep conditioning treatment. The formula is free from sulfates, parabens, and silicones, making it ideal for those following the Curly Girl Method or any clean beauty routine. This is a top recommendation for natural hair that needs intensive moisture and detangling support without harsh chemicals.`
+At $18.48 for 12 oz, the value is excellent for a professional-quality deep conditioning treatment. The formula is free from sulfates, parabens, and silicones, making it ideal for those following the Curly Girl Method or any clean beauty routine. This is a top recommendation for natural hair that needs intensive moisture and detangling support without harsh chemicals.`,
     pros: [
       "popular option with 7,100+ reviews at 4.6 stars",
       "Raw honey provides humectant moisture for lasting hydration",
@@ -1697,7 +1697,7 @@ It is a premium purchase, but the concentrated formula means a bottle can last f
 
 According to the product description, the mask is positioned for dry, thick, coarse, and curly hair, and the scent is a signature Amika blend — bright, fruity, and unmistakable.
 
-At $30 for 8.5 oz, it's excellent value for the results delivered. This is a top recommendation for curly and coarse hair types that need serious moisture without protein overload.`
+At $30 for 8.5 oz, it's excellent value for the results delivered. This is a top recommendation for curly and coarse hair types that need serious moisture without protein overload.`,
     pros: ["Sea buckthorn oil delivers exceptional moisture","Excellent for curly and coarse hair","Signature Amika scent","Great value for the results"],
     cons: ["Strong scent may not suit everyone","Can be too heavy for fine hair","Requires 10+ minutes for best results"],
     bestFor: "Dry, curly, coarse, or thick hair needing deep moisture",
@@ -1780,7 +1780,7 @@ At $22, it's excellent value for a professional-grade formula. For those who wan
 
 Based on the maker's specifications, the titanium barrel is described as heating quickly and maintaining consistent temperature, and the wand includes a cool tip.
 
-At $35, it's excellent value for a titanium wand. The Kristin Ess Curling Wand is a top recommendation for those who want versatile, natural-looking waves at a budget-friendly price.`
+At $35, it's excellent value for a titanium wand. The Kristin Ess Curling Wand is a top recommendation for those who want versatile, natural-looking waves at a budget-friendly price.`,
     pros: ["Titanium barrel for consistent heat","Versatile 1.25\" size for waves and curls","Cool tip for safer use","Excellent value for titanium"],
     cons: ["Clipless design requires some technique","Not ideal for very tight curls","No heat glove included"],
     bestFor: "Natural-looking waves and curls; fine to medium hair; budget shoppers",
@@ -1834,7 +1834,7 @@ At $249, it's a significant investment, but for those who regularly use multiple
 
 Based on the maker's specifications, the plates heat up in 30 seconds, and the 11 heat settings from 265°F to 450°F provide customization.
 
-At $50, it's excellent value for a mid-range flat iron. The Remington Pearl Pro is a top recommendation for those who want better-than-budget performance without the premium price.`
+At $50, it's excellent value for a mid-range flat iron. The Remington Pearl Pro is a top recommendation for those who want better-than-budget performance without the premium price.`,
     pros: ["Pearl-infused plates for smooth glide","More ions than standard ceramic","Quick 30-second heat-up","11 heat settings for customization"],
     cons: ["Not as durable as professional options","Pearl infusion wears over time","Basic design"],
     bestFor: "Everyday straightening; fine to normal hair; mid-range budget",
@@ -1861,7 +1861,7 @@ At $50, it's excellent value for a mid-range flat iron. The Remington Pearl Pro 
 
 Based on the maker's specifications, the dryer combines powerful airflow with abundant ionic output, and the lightweight design is intended for comfortable extended use.
 
-At $147, it's competitively priced for a professional dryer. The BIO IONIC Powerlight Pro is a top recommendation for those who want professional-grade drying performance with exceptional shine results.`
+At $147, it's competitively priced for a professional dryer. The BIO IONIC Powerlight Pro is a top recommendation for those who want professional-grade drying performance with exceptional shine results.`,
     pros: ["Gold plate technology for faster drying","Exceptional shine results","Lightweight design","Abundant ionic output"],
     cons: ["Premium price","Less widely known than major brands","No intelligent heat control"],
     bestFor: "Those prioritizing speed; thick hair; those wanting exceptional shine",
@@ -1888,7 +1888,7 @@ At $147, it's competitively priced for a professional dryer. The BIO IONIC Power
 
 According to the product description, the formula uses bis-aminopropyl diglycol dimaleate technology — the same bond-building chemistry used in professional Olaplex treatments — and is applied weekly as a pre-shampoo treatment.
 
-At $30 for 3.3 oz, it's a reasonable investment for a scientifically positioned treatment. Olaplex No. 3 is a top recommendation for anyone with chemically processed, heat-damaged, or breakage-prone hair.`
+At $30 for 3.3 oz, it's a reasonable investment for a scientifically positioned treatment. Olaplex No. 3 is a top recommendation for anyone with chemically processed, heat-damaged, or breakage-prone hair.`,
     pros: ["Scientifically proven bond-building technology","45,000+ reviews validate efficacy","Progressive improvement with regular use","Works on all damaged hair types"],
     cons: ["Requires regular use for best results","Not a conditioner — use in addition to regular routine","Small bottle for the price"],
     bestFor: "Chemically processed, heat-damaged, or breakage-prone hair",
@@ -1915,7 +1915,7 @@ At $30 for 3.3 oz, it's a reasonable investment for a scientifically positioned 
 
 According to the product description, the lightweight serum is positioned for all hair types and can be applied to damp hair before blow-drying or to dry hair as a finishing product. The signature Amika scent is listed as a feature.
 
-At $26, it's excellent value for a professional-quality serum. Amika Nourish and Shine is a top recommendation for those who want a versatile serum that works on all hair types.`
+At $26, it's excellent value for a professional-quality serum. Amika Nourish and Shine is a top recommendation for those who want a versatile serum that works on all hair types.`,
     pros: ["Works on all hair types","Sea buckthorn oil for genuine nourishment","Versatile — works on damp or dry hair","Excellent value for professional quality"],
     cons: ["Strong signature scent","Not as intensive as dedicated oils for very dry hair","Small bottle"],
     bestFor: "All hair types; those wanting versatile shine and frizz control",
@@ -1969,7 +1969,7 @@ At $65 for 6.8 oz, it's a significant investment, but for those with genuinely d
 
 Based on the maker's specifications, the barrel heats quickly and maintains consistent temperature, and the multiple heat settings from 280°F to 430°F accommodate different hair types.
 
-At $35, it's exceptional value for a professional-grade curling iron. HOT TOOLS Pro Artist Nano Ceramic is a top recommendation for those who want reliable, polished curls at a budget-friendly price.`
+At $35, it's exceptional value for a professional-grade curling iron. HOT TOOLS Pro Artist Nano Ceramic is a top recommendation for those who want reliable, polished curls at a budget-friendly price.`,
     pros: ["Nano ceramic barrel for even heat distribution", "Negative ion technology for frizz reduction", "Multiple heat settings for all hair types", "Professional-grade results at budget price"],
     cons: ["Clip can leave marks on some hair types", "Not ideal for loose, beachy waves", "Basic design"],
     bestFor: "Classic curls; medium to thick hair; those wanting professional results on a budget",
@@ -1996,7 +1996,7 @@ At $35, it's exceptional value for a professional-grade curling iron. HOT TOOLS 
 
 Based on the maker's specifications, the titanium plates heat up to 450°F in under 30 seconds and maintain consistent temperature, and the nano titanium technology generates far-infrared heat.
 
-At $60, it's excellent value for a professional-grade tool. The BaBylissPRO Ultra-Thin is a top recommendation for those who want precision styling capability at a mid-range price.`
+At $60, it's excellent value for a professional-grade tool. The BaBylissPRO Ultra-Thin is a top recommendation for those who want precision styling capability at a mid-range price.`,
     pros: ["Ultra-thin plates for precision styling","Nano titanium for far-infrared heat","Heats to 450°F in under 30 seconds","Creates both straight and curled styles"],
     cons: ["Ultra-thin plates can be tricky on very thick sections","No automatic shut-off","Basic design"],
     bestFor: "Precision styling; fine to medium hair; those wanting versatility",
@@ -2078,7 +2078,7 @@ At $42 for 3.4 oz, it's a premium purchase, but the formula's versatility and th
 
 According to the product description, the mask is positioned for thick, color-treated, or bleached hair, and the scent is a sophisticated floral.
 
-At $68 for 8.4 oz, it's a premium purchase. But for those with severely damaged hair who want the absolute best, Christophe Robin is presented as a luxury option.`
+At $68 for 8.4 oz, it's a premium purchase. But for those with severely damaged hair who want the absolute best, Christophe Robin is presented as a luxury option.`,
     pros: ["Rare prickly pear oil delivers exceptional results","Genuinely regenerates severely damaged hair","Sophisticated, long-lasting scent","Luxury packaging and experience"],
     cons: ["Very expensive","Overkill for mildly dry hair","Strong scent may not suit everyone"],
     bestFor: "Severely dry, damaged, or bleached hair; those wanting the absolute best",
@@ -2132,7 +2132,7 @@ At $46 for 4.2 oz, it's a luxury purchase, but the concentrated formula means a 
 
 According to the product description, the aloe vera-based formula is described as providing hydration, with a generous lather and a fresh, clean scent.
 
-At $18, it's excellent value for a professional formula. Matrix Biolage HydraSource is a top recommendation for those who want professional-quality hydration without the professional price tag.`
+At $18, it's excellent value for a professional formula. Matrix Biolage HydraSource is a top recommendation for those who want professional-quality hydration without the professional price tag.`,
     pros: ["Aloe vera formula provides genuine hydration","Refreshing, clean scent","Generous lather","Excellent value for professional quality"],
     cons: ["Not sulfate-free","May not be enough for severely dry hair","Scent fades quickly"],
     bestFor: "Normal to dry hair; those wanting professional quality at a drugstore price",
@@ -2159,7 +2159,7 @@ At $18, it's excellent value for a professional formula. Matrix Biolage HydraSou
 
 According to the product description, the purple pigments are described as neutralizing yellow and brassy tones in blonde, highlighted, and gray hair. A 3–5 minute application time is noted to avoid over-toning.
 
-At $20, it's excellent value for a professional toning shampoo. The formula is gentle enough for regular use (2–3 times per week) and doesn't dry out hair like some purple shampoos. This is a top pick for maintaining blonde and highlighted hair at home.`
+At $20, it's excellent value for a professional toning shampoo. The formula is gentle enough for regular use (2–3 times per week) and doesn't dry out hair like some purple shampoos. This is a top pick for maintaining blonde and highlighted hair at home.`,
     pros: ["Highly effective at neutralizing brassiness","Gentle enough for regular use","Excellent value for professional quality","Works on blonde, highlighted, and gray hair"],
     cons: ["Can over-tone if left on too long","Purple staining if used on very porous hair","Not suitable for non-blonde hair"],
     bestFor: "Blonde, highlighted, or gray hair with brassiness; color maintenance between salon visits",
@@ -2461,7 +2461,7 @@ The best use case is weekly scalp care, protective styles, curls, coils, and dry
 
 According to the product description, the shampoo lathers well despite being sulfate-free, and the conditioner is described as adding moisture without weighing down fine strands.
 
-At $40 for a 16 oz set (32 oz total), the value is reasonable for a clinically tested formula. The natural earthy scent is pleasant and not overpowering. PURA D'OR is a top recommendation for men and women experiencing hair thinning who want a clinically tested, sulfate-free solution at a mid-range price point.`
+At $40 for a 16 oz set (32 oz total), the value is reasonable for a clinically tested formula. The natural earthy scent is pleasant and not overpowering. PURA D'OR is a top recommendation for men and women experiencing hair thinning who want a clinically tested, sulfate-free solution at a mid-range price point.`,
     pros: [
       "Clinically tested formula with 17 DHT-blocking botanical extracts",
       "well-regarded product in Hair Regrowth Conditioners with 67,000+ reviews",
@@ -2573,7 +2573,7 @@ At $32 for 3 oz, it's a premium price for a heat protectant, but the dual functi
 
 The formula's performance claims are backed by third-party lab testing: 118% more shine, 70% less frizz, and heat protection up to 450°F. The product description also presents the oil as suitable for fine to medium hair and weightless, with no greasiness or heaviness.
 
-At $22 for 2 oz, the value is excellent for a professional-quality oil. The citrus and sweet violet scent is fresh and pleasant without being overpowering. With over 11,500 Amazon reviews averaging 4.6 stars and strong retail visibility, it has earned its reputation as the go-to oil for fine hair. This is a top recommendation for anyone who has given up on hair oils because they felt too heavy.`
+At $22 for 2 oz, the value is excellent for a professional-quality oil. The citrus and sweet violet scent is fresh and pleasant without being overpowering. With over 11,500 Amazon reviews averaging 4.6 stars and strong retail visibility, it has earned its reputation as the go-to oil for fine hair. This is a top recommendation for anyone who has given up on hair oils because they felt too heavy.`,
     pros: [
       "Truly weightless — invisible on fine and thin hair",
       "Clinically proven: 118% more shine, 70% less frizz",
@@ -2610,7 +2610,7 @@ At $22 for 2 oz, the value is excellent for a professional-quality oil. The citr
     fullReview: `SheaMoisture Manuka Honey & Mafura Oil Intensive Hydration Hair Masque is one of the most beloved deep conditioning treatments in the natural hair community — a rich, honey-infused formula that delivers exceptional moisture and definition at a fraction of the price of luxury alternatives.
 The formula centers on Manuka honey, a powerful humectant that draws moisture into the hair shaft and locks it in, combined with Mafura oil from the Trichilia emetica tree, which is rich in fatty acids that deeply nourish and soften coarse, dry strands. The result is a masque that feels genuinely luxurious despite its accessible price point.
 According to the product description, the masque is positioned for dry, curly, coily, and coarse hair, and the formula centers on Manuka honey and Mafura oil.
-At under $14 for 12 oz, the value is extraordinary. This is a top recommendation for natural, curly, and coily hair types that need intensive moisture without spending luxury prices.`
+At under $14 for 12 oz, the value is extraordinary. This is a top recommendation for natural, curly, and coily hair types that need intensive moisture without spending luxury prices.`,
     pros: [
       "Manuka honey provides superior humectant moisture retention",
       "Mafura oil deeply nourishes coarse and dry strands",
