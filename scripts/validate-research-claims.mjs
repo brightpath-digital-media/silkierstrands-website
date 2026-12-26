@@ -40,7 +40,7 @@ const NEGATABLE_PATTERNS = [
   { label: "third-party lab testing", regex: /\bthird[-\s]party\s+(?:lab|laboratory)(?:[-\s]+(?:testing|tested|tests|results))?\b/gi },
   { label: "dermatologist tested", regex: /\bdermatologist[\s-]+tested\b/gi },
   { label: "percentage of users", regex: /\b(?:percentages?[\s-]+of[\s-]+users(?:\s+results)?|\d+(?:\.\d+)?\s*(?:%|percent)\s+of\s+(?:users|participants|customers|respondents)|\d+\s+(?:out of|in)\s+\d+\s+(?:users|participants|customers|respondents))\b/gi },
-  { label: "review count", regex: /\b\d[\d,]*(?:\.\d+)?\s*\+?\s*(?:amazon\s+|customer\s+)?(?:reviews?|ratings?)\b|(?<![\w/-])\d[\d,]*\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
+  { label: "review count", regex: /\b\d[\d,]*(?:\.\d+)?\s*\+?\s*(?:amazon\s+|customer\s+)?(?:reviews|ratings)\b|(?<![\w/-])\d[\d,]*\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
   { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b/gi },
   { label: "owner reviews", regex: /\bowner\s+reviews?\b/gi },
   { label: "owner reports", regex: /\bowner\s+reports?\b/gi },
