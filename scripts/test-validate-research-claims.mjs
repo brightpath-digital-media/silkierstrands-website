@@ -14,6 +14,20 @@ const prohibited = [
   ["Written by Jamie Lin.", "Jamie Lin"],
   ["We weigh owner feedback against our criteria.", "owner feedback"],
   ["Owner Feedback informs every rating.", "owner feedback"],
+  ["A clinically tested formula for thinning hair.", "clinically tested"],
+  ["Clinically proven shine in one use.", "clinically proven"],
+  ["Clinically studied botanicals support density.", "clinically studied"],
+  ["Scientifically proven bond-building technology.", "scientifically proven"],
+  ["Backed by third-party lab testing.", "third-party lab testing"],
+  ["Dermatologist tested and gentle.", "dermatologist tested"],
+  ["93% of users saw less frizz.", "percentage of users"],
+  ["Percentage-of-users results show improvement.", "percentage of users"],
+  ["Over 45,000+ reviews validate efficacy.", "review count"],
+  ["Rated 4.6 stars by shoppers.", "star rating"],
+  ["Owner reviews praise the texture.", "owner reviews"],
+  ["Owner reports show smoother hair.", "owner reports"],
+  ["Owner experiences are positive.", "owner experiences"],
+  ["The product is not cheap, and it is clinically proven.", "clinically proven"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -36,6 +50,10 @@ const allowed = [
   "Our reviews are research-based and never hands-on testing.",
   "Research-based methods, without hands-on testing, using published specs.",
   "We compare published specifications and ingredient lists.",
+  "Do not use clinically tested, clinically proven, or scientifically proven claims.",
+  "Never publish third-party lab testing, dermatologist tested, percentage-of-users results, or review counts such as 45,000+ reviews.",
+  "Forbid owner reviews, owner reports, and owner experiences.",
+  "We do not make dermatologist tested claims.",
 ];
 
 for (const text of allowed) {

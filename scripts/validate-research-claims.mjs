@@ -12,6 +12,12 @@ import { join, resolve, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const NEGATION_WINDOW_WORDS = 4;
+const RULE_LIST_WINDOW_WORDS = 30;
+
+const NEGATOR_REGEX = /\b(?:not|no|never|without|isn['’]t|aren['’]t|don['’]t|doesn['’]t|nor|forbid|forbids|forbidden|prohibit|prohibits|prohibited|ban|bans|banned|avoid|avoids|disallow|disallows)\b/gi;
+const RULE_NEGATOR_REGEX = /^(?:forbid|forbids|forbidden|prohibit|prohibits|prohibited|ban|bans|banned|avoid|avoids|disallow|disallows)$/i;
+const RULE_LIST_VERB_REGEX = /^(?:claim|claims|use|uses|make|makes|publish|publishes|display|displays|include|includes|repeat|repeats|state|states|say|says|write|writes|invent|invents|present|presents|feature|features|report|reports|suggest|suggests|imply|implies|mention|mentions|add|adds|accept|accepts|allow|allows|permit|permits|assert|asserts|promise|promises|guarantee|guarantees)$/i;
+const AFFIRMATIVE_CLAUSE_REGEX = /\b(?:is|are|was|were|be|been|being|has|have|had|delivers?|provides?|offers?|gives?|shows?|works?|feels?|seems?|makes?|leaves?)\b/i;
 
 const SIMPLE_PATTERNS = [
   { label: "we've tested", regex: /\bwe['’]ve\s+tested\b/gi },
@@ -24,6 +30,21 @@ const SIMPLE_PATTERNS = [
 
 const NEGATABLE_PATTERNS = [
   { label: "hands-on testing", regex: /\bhands[- ]on\s+testing\b/gi },
+  { label: "clinically tested", regex: /\bclinically[\s-]+tested\b/gi },
+  { label: "clinically proven", regex: /\bclinically[\s-]+proven\b/gi },
+  { label: "clinically studied", regex: /\bclinically[\s-]+studied\b/gi },
+  { label: "clinically validated", regex: /\bclinically[\s-]+validated\b/gi },
+  { label: "scientifically proven", regex: /\bscientifically[\s-]+proven\b/gi },
+  { label: "scientifically validated", regex: /\bscientifically[\s-]+validated\b/gi },
+  { label: "scientifically advanced", regex: /\bscientifically[\s-]+advanced\b/gi },
+  { label: "third-party lab testing", regex: /\bthird[-\s]party\s+(?:lab|laboratory)(?:[-\s]+(?:testing|tested|tests|results))?\b/gi },
+  { label: "dermatologist tested", regex: /\bdermatologist[\s-]+tested\b/gi },
+  { label: "percentage of users", regex: /\b(?:percentages?[\s-]+of[\s-]+users(?:\s+results)?|\d+(?:\.\d+)?\s*(?:%|percent)\s+of\s+(?:users|participants|customers|respondents)|\d+\s+(?:out of|in)\s+\d+\s+(?:users|participants|customers|respondents))\b/gi },
+  { label: "review count", regex: /\b\d[\d,]*(?:\.\d+)?\s*\+?\s*(?:amazon\s+|customer\s+)?(?:reviews?|ratings?)\b|(?<![\w/-])\d[\d,]*\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
+  { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b/gi },
+  { label: "owner reviews", regex: /\bowner\s+reviews?\b/gi },
+  { label: "owner reports", regex: /\bowner\s+reports?\b/gi },
+  { label: "owner experiences", regex: /\bowner\s+experiences?\b/gi },
 ];
 
 const NAME_PATTERNS = [
@@ -32,15 +53,32 @@ const NAME_PATTERNS = [
 ];
 
 function isNegated(text, index) {
-  const prefix = text.slice(Math.max(0, index - 80), index);
-  const negators = /\b(?:not|no|never|without|isn['’]t|aren['’]t|don['’]t|doesn['’]t|nor)\b/i;
-  if (!negators.test(prefix)) return false;
-  // Allow at most a few bridging words between the negator and the phrase.
-  const bridge = new RegExp(
-    `\\b(?:not|no|never|without|isn['’]t|aren['’]t|don['’]t|doesn['’]t|nor)\\b(?:\\s+[\\p{L}\\p{N}'’\\/-]+){0,${NEGATION_WINDOW_WORDS}}\\s*$`,
-    "iu"
-  );
-  return bridge.test(prefix);
+  const prefix = text.slice(Math.max(0, index - 240), index);
+  let lastNegator = null;
+  let match;
+  NEGATOR_REGEX.lastIndex = 0;
+  while ((match = NEGATOR_REGEX.exec(prefix)) !== null) {
+    lastNegator = match;
+  }
+  if (!lastNegator) return false;
+
+  const between = prefix.slice(lastNegator.index + lastNegator[0].length);
+  // Do not read a negation across sentence or clause boundaries or a contrast conjunction.
+  if (/[.!?;]/.test(between)) return false;
+  if (/\b(?:but|however|yet|though|although)\b/i.test(between)) return false;
+
+  const words = between.match(/[\p{L}\p{N}'’\/-]+/gu) || [];
+  // A rule or prompt that lists forbidden phrases (forbid/prohibit/ban/avoid, or
+  // "do not claim/use/publish ...") may bridge a longer comma-separated list.
+  const ruleList =
+    RULE_NEGATOR_REGEX.test(lastNegator[0]) ||
+    (words.length > 0 && RULE_LIST_VERB_REGEX.test(words[0]));
+  if (ruleList) return words.length <= RULE_LIST_WINDOW_WORDS;
+  if (words.length > NEGATION_WINDOW_WORDS) return false;
+  // Reject an independent affirmative clause that follows the negation
+  // (e.g. "not cheap, and it is clinically proven").
+  if (AFFIRMATIVE_CLAUSE_REGEX.test(between)) return false;
+  return true;
 }
 
 function excerptAt(text, index, length) {

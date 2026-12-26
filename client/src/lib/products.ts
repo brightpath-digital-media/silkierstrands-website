@@ -452,7 +452,7 @@ At $199, it's a significant investment but $50 less than the ghd Platinum+. For 
     shortDescription: "Straightening brush that combines a brush and flat iron for natural-looking results.",
     fullReview: `The TYMO Ring Straightener Brush is one of the most popular hair tools on Amazon for good reason - it delivers smooth, natural-looking straightening results that look less processed than traditional flat irons. The brush format makes it faster and easier to use than a conventional flat iron, particularly for those new to heat styling.
 
-Based on the maker's specifications, the tool has a 20-second heat-up time and dual voltage for travel; the listing shows a 4.4-star rating from 82,000+ reviews. The brush format is presented as an alternative to a conventional flat iron for smooth, natural-looking straightening.
+Based on the maker's specifications, the tool has a 20-second heat-up time and dual voltage for travel. The brush format is presented as an alternative to a conventional flat iron for smooth, natural-looking straightening.
 
 At $40, it's exceptional value. The main limitation is that it won't achieve the same pin-straight results as a traditional flat iron on very curly or coarse hair. But for wavy to mildly curly hair, it's one of the most satisfying tools available.`,
     pros: ["Natural-looking results - less processed appearance", "Faster and easier than traditional flat irons", "20-second heat-up time", "Dual voltage for travel", "Exceptional value"],
@@ -536,7 +536,7 @@ At $50, it offers better value than the T3 or ghd while delivering a unique bene
 
 The 2-inch version fills a practical gap for shoppers with medium, long, thick, or wavy hair who want faster passes through larger sections. Based on the maker's specifications, the broader plates are designed to be more efficient for smoothing length and reducing styling time, though the editors assess them as less precise at roots than a 1-inch iron.
 
-The strongest argument for Remington Shine Therapy is the balance of affordability and real performance. Independent editorial testing from Wirecutter praised the Shine Therapy platform for speedy straightening across multiple hair textures, and Amazon-facing search results show strong review volume above the 1,000-review threshold. The 450°F maximum temperature gives enough power for coarse or resistant hair, while lower settings make it usable on normal and color-treated strands.
+The strongest argument for Remington Shine Therapy is the balance of affordability and real performance. Independent editorial testing from Wirecutter praised the Shine Therapy platform for speedy straightening across multiple hair textures. The 450°F maximum temperature gives enough power for coarse or resistant hair, while lower settings make it usable on normal and color-treated strands.
 
 This is not a luxury tool: the housing feels lighter than premium irons, and the conditioning infusion is not a substitute for heat protectant. But for shoppers who want visible shine, quick smoothing, and a low price point, it is one of the most compelling flat irons to add to the SilkierStrands catalog.`,
     pros: [
@@ -581,12 +581,12 @@ const curlingIronProducts: Product[] = [
 
 Based on the maker's specifications, the tool has an anti-scald design and tangle-free technology, plus dual voltage for travel.
 
-At $50 with a 4.6-star rating from nearly 8,000 reviews, this is exceptional value. It won't match the Dyson Airwrap's innovation or hair health benefits, but for those who want beautiful curls without the learning curve or the premium price, this is a top recommendation.`,
+At $50, this is exceptional value. It won't match the Dyson Airwrap's innovation or hair health benefits, but for those who want beautiful curls without the learning curve or the premium price, this is a top recommendation.`,
     pros: ["Automatic rotation eliminates technique barrier", "Consistent, beautiful curls", "Anti-scald and tangle-free design", "Exceptional value at $50"],
     cons: ["Not as gentle as Dyson Airwrap", "Less versatile than multi-stylers", "Automatic mechanism can occasionally tangle fine hair"],
     bestFor: "Long to medium hair; curling beginners; those wanting consistent results",
     editorPick: true,
-    editorNote: "At $50, the TYMO CurlPro Plus is presented as a budget automatic curler with consistent, natural-looking curls. It is a strong value pick in the curling iron category based on its published design and 4.6-star rating from nearly 8,000 reviews.",
+    editorNote: "At $50, the TYMO CurlPro Plus is presented as a budget automatic curler with consistent, natural-looking curls. It is a strong value pick in the curling iron category based on its published design.",
     publishDate: "2025-02-26",
     slug: "tymo-curlpro-plus-review",
     hairTypes: ["normal", "thick", "fine"],
@@ -793,14 +793,14 @@ At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 9
     imageUrl: "https://m.media-amazon.com/images/I/61P2orXBZgL._SL1500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/61P2orXBZgL._SL1500_.jpg",
     hairTypes: ["curly", "wavy", "frizzy"],
-    shortDescription: "Heat-activated anti-frizz spray for wavy and curly hair that smooths, defines, and humidity-proofs curls for 3–4 shampoos — backed by 110,000+ Amazon ratings.",
+    shortDescription: "Heat-activated anti-frizz spray for wavy and curly hair that smooths, defines, and humidity-proofs curls for 3–4 shampoos.",
     fullReview: `COLOR WOW Dream Coat for Curly Hair adapts the brand's viral humidity-proofing technology specifically for wavy and curly textures. Unlike the original Dream Coat — which is designed for blow-dried smooth styles — this curl-specific formula is built to enhance natural curl patterns while sealing out the humidity that causes frizz and definition loss. The result is a lightweight, build-up-free spray that activates with heat and lasts through 3–4 shampoos.
 According to the product description, the spray is activated with heat after saturating damp hair section by section and diffusing or air-drying. The formula is described as lightweight and build-up-free, with the brand stating that the anti-humidity effect lasts through 3–4 shampoos.
-At $26 for 6.7 oz, it's mid-range pricing with outsized performance. With over 110,000 Amazon ratings, it's one of the most validated curl products on the market. For wavy and curly hair types fighting humidity-driven frizz, this is positioned as a single-product option.`,
+At $26 for 6.7 oz, it's mid-range pricing with outsized performance. For wavy and curly hair types fighting humidity-driven frizz, this is positioned as a single-product option.`,
     pros: [
       "Heat-activated humidity proofing lasts 3–4 shampoos",
       "Defines curls without crunch or build-up",
-      "110,000+ Amazon ratings — one of the most validated curl products available",
+      "Described as lightweight and build-up-free",
       "Lightweight formula works on wavy through curly textures",
     ],
     cons: [
@@ -861,12 +861,12 @@ At $46 for 1.7 oz, it's a luxury purchase. The dropper bottle is precise and the
     imageUrl: "https://m.media-amazon.com/images/I/61oEXxRNtEL._SL1500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/61oEXxRNtEL._SL1500_.jpg",
     hairTypes: ["thinning", "fine", "all"],
-    shortDescription: "Plant-based daily scalp serum with clinically studied phyto-actives that visibly reduces shedding and supports thicker, fuller-looking hair in as soon as 90 days.",
-    fullReview: `VEGAMOUR GRO Hair Serum is the product that brought plant-based hair-density care into the mainstream. The lightweight, water-based serum uses a blend of clinically studied phyto-actives — including red clover, mung bean, and curcumin — to target the appearance of thinning and reduce shedding at the root. Unlike oil-based scalp treatments, it absorbs in seconds with zero grease, making it practical for daily use on all hair types.
+    shortDescription: "Plant-based daily scalp serum with phyto-actives — positioned for early-stage thinning and shedding.",
+    fullReview: `VEGAMOUR GRO Hair Serum is the product that brought plant-based hair-density care into the mainstream. The lightweight, water-based serum uses a blend of phyto-actives — including red clover, mung bean, and curcumin — to target the appearance of thinning and reduce shedding at the root. Unlike oil-based scalp treatments, it absorbs in seconds with zero grease, making it practical for daily use on all hair types.
 According to the product description, application is one dropper along the part line and areas of concern, massaged in on damp or dry hair. The product is positioned for early-stage thinning and shedding and requires consistent daily use; results are described as taking about 90 days.
-At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's subscribe-and-save pricing softens it. The vegan, cruelty-free, hormone-free formula makes it one of the few density serums suitable for those avoiding minoxidil. For early-stage thinning and shedding, it's the plant-based serum with the strongest clinical and consumer evidence behind it.`,
+At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's subscribe-and-save pricing softens it. The vegan, cruelty-free, hormone-free formula makes it one of the few density serums suitable for those avoiding minoxidil. For early-stage thinning and shedding, it's presented as a plant-based daily scalp serum.`,
     pros: [
-      "Clinically studied phyto-actives (red clover, mung bean, curcumin)",
+      "Phyto-actives including red clover, mung bean, and curcumin",
       "Lightweight water-based formula — no grease, works on all hair types",
       "Daily scalp serum format for early-stage thinning and shedding",
       "Vegan, cruelty-free, and hormone-free — a minoxidil alternative",
@@ -1034,7 +1034,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
   
   In use, the Wavytalk is best for people who want practical everyday performance without spending salon-tool money. It will not match the refinement or durability of premium dryers like Dyson or ghd, but it delivers the right feature set for the price: multiple heat and speed settings, cool shot, overheat protection, and enough power for medium to thick hair.
   
-  The main caveat is that the compact housing and attachment set feel more consumer-grade than professional. Still, with Amazon-facing search results showing a 4.5-star rating profile across thousands of reviewers, it is one of the most compelling value additions in the dryer category this week.`,
+  The main caveat is that the compact housing and attachment set feel more consumer-grade than professional. Still, it is one of the most compelling value additions in the dryer category this week.`,
       pros: [
         "1875W motor with ionic smoothing for faster, less frizzy blowouts",
         "Includes diffuser, concentrator, comb, and detangling brush attachments",
@@ -1173,13 +1173,13 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       amazonImageUrl: "https://m.media-amazon.com/images/I/31AsQn8q0hL._SL500_.jpg",
       hairTypes: ["oily", "normal", "all"],
       shortDescription: "popular option scalp-refreshing shampoo with Australian tea tree oil, peppermint, and lavender for a deep, invigorating cleanse.",
-      fullReview: `Paul Mitchell Tea Tree Special Shampoo is one of the most iconic scalp-care shampoos on the market — a formula that has been invigorating scalps for decades and now carries over 61,000 Amazon reviews averaging 4.6 stars. The combination of Australian tea tree oil, peppermint, and lavender creates a signature tingle that signals a genuinely deep, refreshing cleanse.
+      fullReview: `Paul Mitchell Tea Tree Special Shampoo is one of the most iconic scalp-care shampoos on the market — a formula that has been invigorating scalps for decades. The combination of Australian tea tree oil, peppermint, and lavender creates a signature tingle that signals a genuinely deep, refreshing cleanse.
   
   According to the product description, the formula combines Australian tea tree oil, peppermint, and lavender, and is positioned for oily scalps and product buildup.
   
-  At $30 for 16.9 oz, it sits at a mid-range price point that is fully justified by the quality of the formula and the sheer volume of positive reviews. The energizing fragrance is long-lasting and sophisticated. This is a top recommendation for anyone dealing with an oily scalp, product buildup, or simply wanting a more invigorating cleansing experience.`,
+  At $30 for 16.9 oz, it sits at a mid-range price point that is fully justified by the quality of the formula. The energizing fragrance is long-lasting and sophisticated. This is a top recommendation for anyone dealing with an oily scalp, product buildup, or simply wanting a more invigorating cleansing experience.`,
       pros: [
-        "Over 61,000 Amazon reviews at 4.6 stars — proven track record",
+        "Australian tea tree oil, peppermint, and lavender formula",
         "Tea tree oil provides natural antimicrobial scalp benefits",
         "Invigorating peppermint tingle signals deep cleansing",
         "Excellent for oily scalps and product buildup removal",
@@ -1192,7 +1192,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       ],
       bestFor: "Oily scalps; product buildup; those wanting an invigorating, deep-cleansing experience",
       editorPick: true,
-      editorNote: "A highly regarded shampoo in this catalog: Paul Mitchell Tea Tree Special Shampoo combines Australian tea tree oil, peppermint, and lavender for an invigorating, deep-cleansing experience, backed by over 61,000 reviews.",
+      editorNote: "A highly regarded shampoo in this catalog: Paul Mitchell Tea Tree Special Shampoo combines Australian tea tree oil, peppermint, and lavender for an invigorating, deep-cleansing experience.",
       publishDate: "2026-07-20",
       slug: "paul-mitchell-tea-tree-special-shampoo-review",
     },
@@ -1211,13 +1211,13 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       amazonImageUrl: "https://m.media-amazon.com/images/I/31+Y7rEXSrL._SL500_.jpg",
       hairTypes: ["all", "fine", "thick", "color-treated"],
       shortDescription: "popular option heat protectant spray with ceramic minerals that shields hair from heat damage up to 450°F while adding frizz control and shine.",
-      fullReview: `CHI 44 Iron Guard Thermal Protection Spray is the best-selling heat protectant on Amazon for good reason — with over 70,000 reviews averaging 4.5 stars and strong retail visibility, it has earned its reputation as the go-to heat protection spray for all hair types. The ceramic mineral formula creates a protective barrier that shields hair from flat irons, curling irons, and blow dryers up to 450°F.
+      fullReview: `CHI 44 Iron Guard Thermal Protection Spray is a heat protectant spray for all hair types. The ceramic mineral formula creates a protective barrier that shields hair from flat irons, curling irons, and blow dryers up to 450°F.
   
   Based on the maker's specifications, the ceramic mineral formula is described as creating a protective barrier that shields hair from heat styling up to 450°F. The product description states the lightweight spray distributes evenly without residue or heaviness.
   
   At $8 for 8 oz, the value is extraordinary — this is one of the most affordable professional-quality heat protectants available. The 44 Iron Guard system provides layered protection from cleansing to styling, and the ceramic minerals generate negative ions for additional frizz reduction. For anyone who uses heat styling tools regularly, this is an essential product at an unbeatable price.`,
       pros: [
-        "Over 70,000 Amazon reviews at 4.5 stars — most reviewed heat protectant",
+        "Ceramic minerals create a protective barrier against heat styling",
         "Ceramic minerals for layered heat protection up to 450°F",
         "Lightweight formula suitable for fine hair",
         "Exceptional value at $8 for 8 oz",
@@ -1515,13 +1515,13 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
     amazonImageUrl: "https://m.media-amazon.com/images/I/51VS8EfMnDL._SL500_.jpg",
     hairTypes: ["curly", "coily", "dry", "natural"],
     shortDescription: "popular option deep conditioner with raw honey, jojoba, and olive oils for natural, dry, curly Type 3C–4C hair — delivers intense moisture, easy detangling, and frizz control.",
-    fullReview: `tgin Honey Miracle Hair Mask is the go-to deep conditioner for natural hair enthusiasts — an popular option product with over 7,100 reviews averaging 4.6 stars that has become a staple in the natural hair community. The formula combines raw honey, jojoba oil, and olive oil to deliver intense moisture, exceptional slip for detangling, and lasting frizz control for Type 3C through 4C hair.
+    fullReview: `tgin Honey Miracle Hair Mask is the go-to deep conditioner for natural hair enthusiasts — an popular option product that has become a staple in the natural hair community. The formula combines raw honey, jojoba oil, and olive oil to deliver intense moisture, exceptional slip for detangling, and lasting frizz control for Type 3C through 4C hair.
 
 According to the product description, the formula combines raw honey, jojoba oil, and olive oil to deliver moisture, slip for detangling, and frizz control for Type 3C through 4C hair.
 
 At $18.48 for 12 oz, the value is excellent for a professional-quality deep conditioning treatment. The formula is free from sulfates, parabens, and silicones, making it ideal for those following the Curly Girl Method or any clean beauty routine. This is a top recommendation for natural hair that needs intensive moisture and detangling support without harsh chemicals.`,
     pros: [
-      "popular option with 7,100+ reviews at 4.6 stars",
+      "Deep conditioning treatment for natural, dry, curly hair",
       "Raw honey provides humectant moisture for lasting hydration",
       "Exceptional slip for easy detangling on coily hair",
       "Sulfate-free, paraben-free, silicone-free — Curly Girl Method approved",
@@ -1884,12 +1884,12 @@ At $147, it's competitively priced for a professional dryer. The BIO IONIC Power
     amazonImageUrl: "https://m.media-amazon.com/images/I/31yKPzEsBjL._SL500_.jpg",
     hairTypes: ["dry","color-treated","all"],
     shortDescription: "At-home bond-building treatment that reduces breakage and strengthens hair from within.",
-    fullReview: `Olaplex No. 3 Hair Perfector is the most scientifically validated hair treatment available for home use, and its 45,000+ Amazon reviews reflect its genuine efficacy. The bis-aminopropyl diglycol dimaleate technology — the same bond-building chemistry used in professional Olaplex treatments — works to reconnect broken disulfide bonds within the hair structure.
+    fullReview: `Olaplex No. 3 Hair Perfector is an at-home bond-building treatment presented for chemically processed, heat-damaged, or breakage-prone hair. The bis-aminopropyl diglycol dimaleate technology — the same bond-building chemistry used in professional Olaplex treatments — works to reconnect broken disulfide bonds within the hair structure.
 
 According to the product description, the formula uses bis-aminopropyl diglycol dimaleate technology — the same bond-building chemistry used in professional Olaplex treatments — and is applied weekly as a pre-shampoo treatment.
 
-At $30 for 3.3 oz, it's a reasonable investment for a scientifically positioned treatment. Olaplex No. 3 is a top recommendation for anyone with chemically processed, heat-damaged, or breakage-prone hair.`,
-    pros: ["Scientifically proven bond-building technology","45,000+ reviews validate efficacy","Progressive improvement with regular use","Works on all damaged hair types"],
+At $30 for 3.3 oz, it's a reasonable investment for an at-home bond-building treatment. Olaplex No. 3 is a top recommendation for anyone with chemically processed, heat-damaged, or breakage-prone hair.`,
+    pros: ["At-home bond-building treatment for damaged hair","Bis-aminopropyl diglycol dimaleate technology","Progressive improvement with regular use","Works on all damaged hair types"],
     cons: ["Requires regular use for best results","Not a conditioner — use in addition to regular routine","Small bottle for the price"],
     bestFor: "Chemically processed, heat-damaged, or breakage-prone hair",
     editorPick: false,
@@ -2193,7 +2193,7 @@ At $20, it's excellent value for a professional toning shampoo. The formula is g
 
 According to the product description, the spray applies evenly and dries quickly without leaving residue or weighing strands down. It is rated for heat protection up to 450°F, covering standard blow-dryers, flat irons, and curling wands.
 
-The formula is sulfate-free, paraben-free, and free of heavy waxes — a thoughtful choice for color-treated hair that can't afford product buildup. At $25 for 13.5 oz, it's exceptional value for a professional-grade leave-in. With over 18,000 Amazon reviews averaging 4.5 stars, it's one of the most trusted products in its category.
+The formula is sulfate-free, paraben-free, and free of heavy waxes — a thoughtful choice for color-treated hair that can't afford product buildup. At $25 for 13.5 oz, it's exceptional value for a professional-grade leave-in.
 
 The only limitation is that it's not a deep conditioner — if your hair is severely damaged or very dry, you'll want to pair it with a weekly mask. But as an everyday leave-in for all hair types, it's hard to beat.`,
     pros: [
@@ -2235,13 +2235,13 @@ The only limitation is that it's not a deep conditioner — if your hair is seve
 
 According to the product description, the product is positioned for thick, curly, and coily hair types, and the sulfate-free, paraben-free formula is listed as safe for color-treated hair. The listed application is to soaking-wet hair in sections.
 
-At $18 for 20 oz, the value is exceptional — this is one of the most generously sized curl creams at this price point. The sulfate-free, paraben-free formula is safe for color-treated hair, and the coconut-hibiscus scent is warm and pleasant without being overpowering. With over 24,000 Amazon reviews averaging 4.6 stars, it has earned its status as a holy grail product for curly and coily hair types.`,
+At $18 for 20 oz, the value is exceptional — this is one of the most generously sized curl creams at this price point. The sulfate-free, paraben-free formula is safe for color-treated hair, and the coconut-hibiscus scent is warm and pleasant without being overpowering. It is positioned for thick, curly, and coily hair types.`,
     pros: [
       "Defines curls and coils without crunch or stiffness",
       "Coconut oil and silk protein for deep, lasting moisture",
       "Exceptional value — 20 oz at $18",
       "Sulfate-free and paraben-free, safe for color-treated hair",
-      "Over 24,000 reviews with 4.6-star average",
+      "Coconut oil and silk protein provide moisture and definition",
     ],
     cons: [
       "Can be too heavy for fine or wavy hair types",
@@ -2273,13 +2273,13 @@ At $18 for 20 oz, the value is exceptional — this is one of the most generousl
 
 According to the product description, the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair, and the editors assess the custard texture as thicker than most curl creams.
 
-At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. With over 6,600 reviews averaging 4.5 stars and strong retail visibility, it's a trusted staple in the natural hair community.`,
+At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. It is positioned as a staple for type 4 hair in the natural hair community.`,
     pros: [
       "Specifically formulated for type 4 (4A–4C) hair",
       "Pomegranate and honey provide genuine moisture retention",
       "Excellent coil definition and elongation",
       "Affordable at $12.45 for 12 oz",
-      "popular option with 4.5-star average",
+      "Designed for type 4 coil definition and frizz control",
     ],
     cons: [
       "Thick custard consistency requires thorough application",
@@ -2379,7 +2379,7 @@ At $38 for 1.7 oz, it's a luxury product, but the formula is highly concentrated
     amazonImageUrl: "https://m.media-amazon.com/images/I/41dsFtkmj6L._SL500_.jpg",
     hairTypes: ["color-treated", "dry", "fine", "normal", "coarse"],
     shortDescription: "4-minute leave-in peptide mask that reverses damage at the molecular level — the only treatment that reconnects broken keratin chains in bleached, chemically processed, and heat-damaged hair.",
-    fullReview: `K18 Leave-In Molecular Repair Hair Mask is presented as a scientifically advanced hair treatment. Unlike conventional masks that coat the hair shaft with conditioning agents, K18 uses a patented bio-mimetic peptide that penetrates the cortex and reconnects broken keratin chains — the same structural proteins that bleach, heat, and chemical processing destroy over time.
+    fullReview: `K18 Leave-In Molecular Repair Hair Mask is presented as a leave-in molecular repair treatment. Unlike conventional masks that coat the hair shaft with conditioning agents, K18 uses a patented bio-mimetic peptide that penetrates the cortex and reconnects broken keratin chains — the same structural proteins that bleach, heat, and chemical processing destroy over time.
 
 According to the product description, the application method is: shampoo, skip conditioner, apply a pea-sized amount to towel-dried hair, and leave in without rinsing. The product is positioned for bleached, chemically processed, or heat-damaged hair.
 
@@ -2421,11 +2421,11 @@ At $75 for 1.7 oz, K18 is expensive by any measure. But the formula is extraordi
 
 According to the product description, the oil can be used as a pre-wash scalp oil and as a light finishing oil. The mint sensation is described as noticeable, and the product is positioned for dry scalps, curly or coily hair, and protective styles.
 
-At under $10 for 2 oz and with more than 122,000 Amazon ratings, it is one of the strongest value plays in the treatment-oil category. It is not a luxury cosmetic oil like Kérastase Elixir Ultime, and it will not replace a bond-building treatment for severe chemical damage. But for shoppers who want an inexpensive scalp-and-strand oil that can support a healthier-feeling routine, Mielle is a standout.
+At under $10 for 2 oz, it is one of the strongest value plays in the treatment-oil category. It is not a luxury cosmetic oil like Kérastase Elixir Ultime, and it will not replace a bond-building treatment for severe chemical damage. But for shoppers who want an inexpensive scalp-and-strand oil that can support a healthier-feeling routine, Mielle is a standout.
 
 The best use case is weekly scalp care, protective styles, curls, coils, and dry ends that need shine and comfort without a premium price tag. Because the formula is rich, users with fine or oily hair should apply it before washing rather than as a daily leave-in.`,
     pros: [
-      "Outstanding value under $10 with very high review volume",
+      "Outstanding value under $10 for a 2 oz scalp and hair oil",
       "Rosemary, mint, and biotin formula supports scalp comfort and stronger-looking strands",
       "Works as a pre-wash scalp oil or a targeted end-smoothing oil",
       "Particularly useful for curly, coily, dry, and protective-style routines",
@@ -2455,15 +2455,15 @@ The best use case is weekly scalp care, protective styles, curls, coils, and dry
     imageUrl: "https://m.media-amazon.com/images/I/511pPBQQFuL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/511pPBQQFuL._SL500_.jpg",
     hairTypes: ["thinning", "fine", "dry", "color-treated"],
-    shortDescription: "Clinically tested biotin shampoo and conditioner set with 17 DHT blockers and botanical extracts for thicker-looking, fuller hair — well-regarded product in Hair Regrowth Conditioners.",
-    fullReview: `PURA D'OR Gold Label Anti-Thinning Biotin Shampoo & Conditioner is the best-selling hair thinning solution on Amazon, and its 67,000+ reviews at 4.3 stars reflect a genuinely large and satisfied user base. The formula is built around biotin, argan oil, and a proprietary blend of 17 DHT-blocking botanical extracts — including nettle extract, pumpkin seed, and red Korean seaweed — that work together to support a healthier scalp environment and thicker-looking hair.
+    shortDescription: "Biotin shampoo and conditioner set with 17 DHT blockers and botanical extracts for thicker-looking, fuller hair — well-regarded product in Hair Regrowth Conditioners.",
+    fullReview: `PURA D'OR Gold Label Anti-Thinning Biotin Shampoo & Conditioner is positioned for hair thinning concerns. The formula is built around biotin, argan oil, and a proprietary blend of 17 DHT-blocking botanical extracts — including nettle extract, pumpkin seed, and red Korean seaweed — that work together to support a healthier scalp environment and thicker-looking hair.
 
 According to the product description, the shampoo lathers well despite being sulfate-free, and the conditioner is described as adding moisture without weighing down fine strands.
 
-At $40 for a 16 oz set (32 oz total), the value is reasonable for a clinically tested formula. The natural earthy scent is pleasant and not overpowering. PURA D'OR is a top recommendation for men and women experiencing hair thinning who want a clinically tested, sulfate-free solution at a mid-range price point.`,
+At $40 for a 16 oz set (32 oz total), the value is reasonable for a sulfate-free biotin formula. The natural earthy scent is pleasant and not overpowering. PURA D'OR is a top recommendation for men and women experiencing hair thinning who want a sulfate-free biotin solution at a mid-range price point.`,
     pros: [
-      "Clinically tested formula with 17 DHT-blocking botanical extracts",
-      "well-regarded product in Hair Regrowth Conditioners with 67,000+ reviews",
+      "Biotin formula with 17 DHT-blocking botanical extracts",
+      "Well-regarded product in Hair Regrowth Conditioners",
       "Sulfate-free, paraben-free, and free from artificial colors",
       "Works for both men and women experiencing hair thinning",
       "Biotin and argan oil formula adds volume and scalp nourishment",
@@ -2473,7 +2473,7 @@ At $40 for a 16 oz set (32 oz total), the value is reasonable for a clinically t
       "Natural earthy scent may not appeal to everyone",
       "Not a medical treatment — addresses appearance of thinning, not clinical hair loss",
     ],
-    bestFor: "Men and women experiencing hair thinning or density loss; those wanting a clinically tested, sulfate-free biotin shampoo",
+    bestFor: "Men and women experiencing hair thinning or density loss; those wanting a sulfate-free biotin shampoo",
     editorPick: false,
     publishDate: "2026-08-03",
     slug: "pura-dor-anti-thinning-shampoo-review",
@@ -2497,7 +2497,7 @@ At $40 for a 16 oz set (32 oz total), the value is reasonable for a clinically t
 
 According to the product description, the defining cream is presented as a moisturizing base, and the sculpting gel is presented as providing definition and hold without crunch. The citrus jasmine scent is described as fresh and pleasant.
 
-The formula is impressively clean for a drugstore product: free from sulfates, parabens, silicones, alcohol, phthalates, dyes, and gluten. At $18 for a 2-pack (12 oz total), the value is exceptional — this is one of the most affordable clean curl styling systems available. With over 5,000 reviews averaging 4.5 stars and 8,000+ units sold per month, it has earned its growing reputation in the curly hair community.`,
+The formula is impressively clean for a drugstore product: free from sulfates, parabens, silicones, alcohol, phthalates, dyes, and gluten. At $18 for a 2-pack (12 oz total), the value is exceptional — this is one of the most affordable clean curl styling systems available.`,
     pros: [
       "Gel and cream duo delivers both hold and moisture in one system",
       "Clean formula: free from sulfates, parabens, silicones, and alcohol",
@@ -2567,17 +2567,17 @@ At $32 for 3 oz, it's a premium price for a heat protectant, but the dual functi
     imageUrl: "https://m.media-amazon.com/images/I/21dQiVwm6tL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/21dQiVwm6tL._SL500_.jpg",
     hairTypes: ["fine", "normal", "all"],
-    shortDescription: "popular option weightless hair oil for fine to medium hair — clinically proven to increase shine by 118%, reduce frizz by 70%, and protect against heat up to 450°F without weighing hair down.",
+    shortDescription: "popular option weightless hair oil for fine to medium hair — positioned for shine and frizz control without weighing hair down.",
     fullReview: `VERB Ghost Oil is presented as a weightless fine-hair oil that delivers the shine and frizz-control benefits of a traditional hair oil without the heaviness that makes most oils unsuitable for fine or thin hair.
 
-The formula's performance claims are backed by third-party lab testing: 118% more shine, 70% less frizz, and heat protection up to 450°F. The product description also presents the oil as suitable for fine to medium hair and weightless, with no greasiness or heaviness.
+The product description presents the oil as suitable for fine to medium hair and weightless, with no greasiness or heaviness.
 
-At $22 for 2 oz, the value is excellent for a professional-quality oil. The citrus and sweet violet scent is fresh and pleasant without being overpowering. With over 11,500 Amazon reviews averaging 4.6 stars and strong retail visibility, it has earned its reputation as the go-to oil for fine hair. This is a top recommendation for anyone who has given up on hair oils because they felt too heavy.`,
+At $22 for 2 oz, the value is excellent for a professional-quality oil. The citrus and sweet violet scent is fresh and pleasant without being overpowering. This is a top recommendation for anyone who has given up on hair oils because they felt too heavy.`,
     pros: [
       "Truly weightless — invisible on fine and thin hair",
-      "Clinically proven: 118% more shine, 70% less frizz",
+      "Presented for shine and frizz control on fine to medium hair",
       "Heat protection up to 450°F covers all styling tools",
-      "popular option with 11,500+ reviews at 4.6 stars",
+      "Weightless formula for fine to medium hair",
       "Fresh citrus and sweet violet scent",
     ],
     cons: [
@@ -2587,7 +2587,7 @@ At $22 for 2 oz, the value is excellent for a professional-quality oil. The citr
     ],
     bestFor: "Fine, thin, or normal hair; those wanting oil benefits without weight; everyday shine and frizz control",
     editorPick: true,
-    editorNote: "A standout hair oil for fine hair: VERB Ghost Oil is presented as genuinely weightless, adding shine and taming frizz without the heaviness that affects many oils for fine-haired users. At $22 with over 11,500 reviews, it is a widely reviewed option in this category.",
+    editorNote: "A standout hair oil for fine hair: VERB Ghost Oil is presented as genuinely weightless, adding shine and taming frizz without the heaviness that affects many oils for fine-haired users.",
     publishDate: "2026-07-06",
     slug: "verb-ghost-oil-review",
   },
@@ -2642,7 +2642,7 @@ At under $14 for 12 oz, the value is extraordinary. This is a top recommendation
     amazonImageUrl: "https://m.media-amazon.com/images/I/31t7nZ+DwVL._SL500_.jpg",
     hairTypes: ["normal", "thick", "coarse", "color-treated"],
     shortDescription: "Professional-grade curling iron with 24K gold barrel technology that delivers consistent, long-lasting curls with superior heat distribution and durability trusted by salon professionals.",
-    fullReview: `Hot Tools Professional 24K Gold Curling Iron is one of the most trusted professional curling tools on the market — a salon-grade iron that has earned its reputation through decades of consistent performance and over 14,000 Amazon reviews averaging 4.6 stars.
+    fullReview: `Hot Tools Professional 24K Gold Curling Iron is one of the most trusted professional curling tools on the market — a salon-grade iron that has earned its reputation through decades of consistent performance.
 The 24K gold barrel is the defining feature: gold is an exceptional heat conductor that distributes temperature evenly across the entire barrel surface, eliminating hot spots that cause uneven curls or heat damage. The result is consistent, polished curls from root to tip that last significantly longer than those created with ceramic or titanium alternatives.
 Based on the maker's specifications, the heat-up time is under 30 seconds, and the multiple heat settings up to 430°F allow control for different hair types.
 At $45, this is a genuine professional tool at a consumer price. The build quality is exceptional — the barrel feels solid and the swivel cord is long enough for comfortable use. For anyone who wants salon-quality curls at home, this is the benchmark.`,
@@ -2677,11 +2677,11 @@ At $45, this is a genuine professional tool at a consumer price. The build quali
     imageUrl: "https://m.media-amazon.com/images/I/41MUzj8r4RL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/41MUzj8r4RL._SL500_.jpg",
     hairTypes: ["dry", "color-treated", "fine", "normal"],
-    shortDescription: "Sulfate-free moisturizing shampoo with rosemary and juniper for color-treated and dry hair — L'Oreal's best-selling EverPure formula with 19,000+ reviews.",
+    shortDescription: "Sulfate-free moisturizing shampoo with rosemary and juniper for color-treated and dry hair.",
     fullReview: "L'Oreal Paris EverPure Moisture Sulfate-Free Shampoo is one of the best-value sulfate-free shampoos on the market — a gentle, moisturizing formula with rosemary and juniper that delivers effective cleansing and hydration for color-treated and dry hair at a drugstore price. The sulfate-free formula is described as cleansing without stripping color molecules or natural oils. At $10 for 8.5 oz, the value is excellent.",
     pros: [
       "Sulfate-free formula gentle enough for color-treated hair",
-      "19,800+ Amazon reviews at 4.5 stars",
+      "Rosemary and juniper formula for dry, color-treated hair",
       "Exceptional value at $10 for 8.5 oz",
     ],
     cons: [
@@ -2708,19 +2708,19 @@ At $45, this is a genuine professional tool at a consumer price. The build quali
     imageUrl: "https://m.media-amazon.com/images/I/31sWWExhYeL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/31sWWExhYeL._SL500_.jpg",
     hairTypes: ["oily", "all", "fine", "normal"],
-    shortDescription: "Talc-free dry shampoo with sea buckthorn and natural rice starch that absorbs oil, reduces odor, and adds volume with an invisible finish — #2 in Dry Shampoos with 20,000+ reviews.",
+    shortDescription: "Talc-free dry shampoo with sea buckthorn and natural rice starch that absorbs oil, reduces odor, and adds volume with an invisible finish.",
     fullReview: `Amika Perk Up Talc-Free Dry Shampoo is one of the most beloved dry shampoos in the professional beauty space. The formula uses natural rice starch — instead of the standard aluminum starch found in most dry shampoos — to absorb oil and reduce odor while leaving an invisible finish that works on all hair colors without the dreaded white residue.
 
 The star ingredient is sea buckthorn, a nutrient-dense "superfruit" rich in omega-7 fatty acids that promotes scalp elasticity and hydration — an ingredient you simply won't find in drugstore dry shampoos. The result is a dry shampoo that refreshes hair between washes while actually nourishing the scalp, rather than just masking oil.
 
 According to the product description, the dry shampoo is applied at the roots and massaged in to absorb oil between washes. The signature Amika scent — bright pink grapefruit, juicy apricot, and warm vanilla — is described as part of the product experience.
 
-At $29 for 5.3 oz, it's a premium price for a dry shampoo, but the clean formula, invisible finish, and sea buckthorn nourishment justify the investment for those who use dry shampoo regularly. With over 20,000 Amazon reviews averaging 4.3 stars and strong retail visibility, it has earned its reputation as the go-to premium dry shampoo.`,
+At $29 for 5.3 oz, it's a premium price for a dry shampoo, but the clean formula, invisible finish, and sea buckthorn nourishment justify the investment for those who use dry shampoo regularly. It is positioned as a premium dry shampoo for frequent use.`,
     pros: [
       "Talc-free with natural rice starch — no white residue on any hair color",
       "Sea buckthorn nourishes scalp while absorbing oil",
       "Invisible finish works on dark hair without chalky cast",
-      "popular option with 20,000+ reviews at 4.3 stars",
+      "Natural rice starch absorbs oil and reduces odor",
       "Signature grapefruit-apricot-vanilla scent is genuinely delightful",
     ],
     cons: [
@@ -2748,20 +2748,20 @@ At $29 for 5.3 oz, it's a premium price for a dry shampoo, but the clean formula
     imageUrl: "https://m.media-amazon.com/images/I/31O-GWi8pqL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/31O-GWi8pqL._SL500_.jpg",
     hairTypes: ["oily", "all", "normal", "fine"],
-    shortDescription: "The world's #1 dry shampoo brand — an affordable, effective formula that instantly absorbs oil, adds volume, and refreshes hair between washes with a clean citrus scent.",
+    shortDescription: "Affordable dry shampoo formula that instantly absorbs oil, adds volume, and refreshes hair between washes with a clean citrus scent.",
     fullReview: `Batiste Original Dry Shampoo is the product that popularized dry shampoo as a mainstream hair care staple, and more than a decade later, it remains the benchmark for budget-friendly dry shampoo performance. The formula is straightforward — a starch-based powder that absorbs oil and adds texture — but the execution is consistently excellent.
 
 According to the product description, the formula is a starch-based powder that absorbs oil and adds texture, and the citrus scent is described as clean and fresh.
 
 The main trade-off compared to premium alternatives is the white residue: Batiste Original uses a traditional starch formula that can leave a visible white cast on dark hair if not thoroughly massaged in. For light hair, this is a non-issue. For dark hair, the brand offers a dark-toned version (Batiste Dark & Deep) that addresses this concern.
 
-At $8 for 6.76 oz, the value is exceptional — this is one of the most affordable effective dry shampoos available. With over 15,000 Amazon reviews averaging 4.5 stars and strong retail visibility, it has earned its status as the world's #1 dry shampoo brand. For budget-conscious shoppers or those new to dry shampoo, Batiste Original is the obvious starting point.`,
+At $8 for 6.76 oz, the value is exceptional — this is one of the most affordable effective dry shampoos available. It is positioned as a budget-friendly dry shampoo. For budget-conscious shoppers or those new to dry shampoo, Batiste Original is the obvious starting point.`,
     pros: [
       "Exceptional value at $8 for 6.76 oz",
       "Reliably absorbs oil and adds volume",
-      "popular option with 15,000+ reviews at 4.5 stars",
+      "Starch-based powder absorbs oil and adds texture",
       "Clean citrus scent that fades naturally",
-      "The world's #1 dry shampoo brand — proven formula",
+      "Designed to absorb oil and refresh hair between washes",
     ],
     cons: [
       "White residue can be visible on dark hair if not fully massaged in",
@@ -2903,7 +2903,7 @@ export const comparisons: Comparison[] = [
     "product2Id": "tgin-honey-miracle-hair-mask",
     "winnerId": "moroccanoil-intense-hydrating-mask",
     "winnerReason": "For shoppers with medium to thick dry hair who want a short, no-heat routine, Moroccanoil is the more directly source-matched choice because its brand directions call for 5 to 7 minutes with no heat required; this is a fit judgment based on the brands' stated directions, not hands-on testing.",
-    "verdict": "Choose Moroccanoil Intense Hydrating Mask when you have medium to thick dry hair and want a quick routine: the brand says to comb it through towel-dried hair, leave it on for 5 to 7 minutes, rinse, and use it one to two times a week with no heat required. Choose tgin Honey Miracle when you want a honey, jojoba, and olive oil deep conditioner for dry, damaged, or color-treated hair and are willing to set aside more time, because tgin's directions call for 10 to 15 minutes under a dryer with a cap or 35 to 60 minutes without heat. Both ingredient lists include dimethicone and fragrance, so neither is a silicone-free or fragrance-free option. Moroccanoil's smoothness and hydration figures are brand-reported from a lab study it cites, so neither source establishes an independent winner for softness or frizz control; the recommendation follows hair type and routine length rather than a claim of superior results.",
+    "verdict": "Choose Moroccanoil Intense Hydrating Mask when you have medium to thick dry hair and want a quick routine: the brand says to comb it through towel-dried hair, leave it on for 5 to 7 minutes, rinse, and use it one to two times a week with no heat required. Choose tgin Honey Miracle when you want a honey, jojoba, and olive oil deep conditioner for dry, damaged, or color-treated hair and are willing to set aside more time, because tgin's directions call for 10 to 15 minutes under a dryer with a cap or 35 to 60 minutes without heat. Both ingredient lists include dimethicone and fragrance, so neither is a silicone-free or fragrance-free option. Neither source establishes an independent winner for softness or frizz control; the recommendation follows hair type and routine length rather than a claim of superior results.",
     "publishDate": "2026-10-19",
     "slug": "moroccanoil-intense-hydrating-mask-vs-tgin-honey-miracle-hair-mask",
     "hairTypes": [
@@ -2916,7 +2916,7 @@ export const comparisons: Comparison[] = [
     ],
     "citations": [
       {
-        "claim": "Moroccanoil describes Intense Hydrating Mask as a deep conditioning mask for medium to thick dry hair with argan oil; directions say to apply to towel-dried hair, leave on for 5-7 minutes, rinse, and use 1-2 times weekly with no heat required; the brand's 'up to 6.5x more hydrated' and 'up to 85% smoother' figures come from an independent lab study it cites; the ingredient list includes dimethicone and fragrance.",
+        "claim": "Moroccanoil describes Intense Hydrating Mask as a deep conditioning mask for medium to thick dry hair with argan oil; directions say to apply to towel-dried hair, leave on for 5-7 minutes, rinse, and use 1-2 times weekly with no heat required; the ingredient list includes dimethicone and fragrance.",
         "url": "https://www.moroccanoil.com/products/intense-hydrating-mask",
         "title": "Intense Hydrating Mask | Moroccanoil"
       },
@@ -3488,7 +3488,7 @@ export const comparisons: Comparison[] = [
     product1Id: "gisou-honey-infused-hair-oil",
     product2Id: "moroccanoil-treatment-original",
     winnerId: "moroccanoil-treatment-original",
-    winnerReason: "Moroccanoil Treatment Original wins for proven versatility and value — nearly two decades of salon use, a lighter argan-oil texture that suits more hair types, and a lower cost per ounce make it the safer premium choice. Gisou wins for scent experience, humectant-driven hydration from Mirsalehi honey, and multi-use flexibility as an overnight treatment.",
+    winnerReason: "Moroccanoil Treatment Original wins for versatility and value — nearly two decades of salon use, a lighter argan-oil texture that suits more hair types, and a lower cost per ounce make it the safer premium choice. Gisou wins for scent experience, humectant-driven hydration from Mirsalehi honey, and multi-use flexibility as an overnight treatment.",
     verdict: "Moroccanoil Treatment Original remains the benchmark premium hair oil: the argan-oil formula absorbs quickly, works on fine through coarse hair, and delivers reliable shine and frizz control at a lower cost per ounce than Gisou. Gisou Honey Infused Hair Oil is the better pick for those who prioritize a luxurious scent experience, want a single oil that doubles as an overnight treatment, or prefer honey's humectant hydration over argan's emollient smoothing. For first-time premium oil buyers and daily styling, Moroccanoil wins; for scent lovers and multi-use luxury, Gisou is worth the splurge.",
     publishDate: "2026-08-31",
     slug: "gisou-honey-infused-hair-oil-vs-moroccanoil-treatment",
@@ -3504,7 +3504,7 @@ export const comparisons: Comparison[] = [
     product1Id: "amika-perk-up-dry-shampoo",
     product2Id: "batiste-original-dry-shampoo",
     winnerId: "amika-perk-up-dry-shampoo",
-    winnerReason: "Amika Perk Up wins for invisible finish (no white residue on dark hair), sea buckthorn scalp nourishment, and premium formula quality — it's the better dry shampoo for those who use it regularly and want a clean, sophisticated result. Batiste Original wins for unbeatable value at $8, proven effectiveness, and accessibility as the world's #1 dry shampoo brand.",
+    winnerReason: "Amika Perk Up wins for invisible finish (no white residue on dark hair), sea buckthorn scalp nourishment, and premium formula quality — it's the better dry shampoo for those who use it regularly and want a clean, sophisticated result. Batiste Original wins for value at $8 and accessibility as a budget dry shampoo option.",
     verdict: "Amika Perk Up Dry Shampoo is the superior product overall — the talc-free formula, invisible finish, and sea buckthorn nourishment make it the best dry shampoo for those who use it regularly, especially those with dark hair who struggle with white residue. Batiste Original is the smarter buy for budget-conscious shoppers or those who use dry shampoo occasionally — at $8 vs. $29, the performance gap doesn't justify the price difference for casual users. For frequent use and dark hair, Amika wins; for budget and occasional use, Batiste is unbeatable.",
     publishDate: "2026-08-10",
     slug: "amika-perk-up-vs-batiste-original-dry-shampoo",
@@ -3519,8 +3519,8 @@ export const comparisons: Comparison[] = [
     product1Id: "pura-dor-anti-thinning-shampoo",
     product2Id: "amika-perk-up-dry-shampoo",
     winnerId: "pura-dor-anti-thinning-shampoo",
-    winnerReason: "PURA D'OR wins for those with hair thinning and density concerns — the clinically tested biotin and DHT-blocking formula addresses the root cause of thinning hair in a way no dry shampoo can. Amika Perk Up wins for those who want to extend wash days while nourishing the scalp — its sea buckthorn formula is the most scalp-friendly dry shampoo available.",
-    verdict: "These products serve fundamentally different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the clinically tested formula with 17 DHT-blocking botanicals addresses the underlying concern directly. Amika Perk Up is the better buy for those who want to reduce wash frequency while keeping their scalp healthy between washes — the sea buckthorn formula makes it the most nourishing dry shampoo on the market. For hair thinning, PURA D'OR is essential; for scalp-conscious wash-day extension, Amika Perk Up is unmatched.",
+    winnerReason: "PURA D'OR wins for those with hair thinning and density concerns — the biotin and DHT-blocking formula addresses hair thinning and density concerns in a way no dry shampoo can. Amika Perk Up wins for those who want to extend wash days while nourishing the scalp — its sea buckthorn formula is the most scalp-friendly dry shampoo available.",
+    verdict: "These products serve fundamentally different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the formula with 17 DHT-blocking botanicals is positioned for hair thinning and density concerns. Amika Perk Up is the better buy for those who want to reduce wash frequency while keeping their scalp healthy between washes — the sea buckthorn formula makes it the most nourishing dry shampoo on the market. For hair thinning, PURA D'OR is essential; for scalp-conscious wash-day extension, Amika Perk Up is unmatched.",
     publishDate: "2026-08-10",
     slug: "pura-dor-anti-thinning-vs-amika-perk-up-dry-shampoo",
     hairTypes: ["thinning", "fine", "oily", "all"],
@@ -3535,8 +3535,8 @@ export const comparisons: Comparison[] = [
     product1Id: "pura-dor-anti-thinning-shampoo",
     product2Id: "not-your-mothers-curl-talk-gel-cream",
     winnerId: "pura-dor-anti-thinning-shampoo",
-    winnerReason: "PURA D'OR wins for its clinically tested biotin formula targeting hair thinning and density — a specific, high-need concern with 67,000+ reviews validating its efficacy. Not Your Mother's Curl Talk wins for curly and wavy hair types needing affordable, clean curl definition and frizz control.",
-    verdict: "These products serve entirely different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the biotin and herbal blend formula is clinically tested and backed by one of the largest review counts in the category. Not Your Mother's Curl Talk Gel & Cream is the better buy for curly and wavy hair types who want affordable, sulfate-free curl definition without spending on premium salon brands. For hair thinning, PURA D'OR is unmatched; for curl styling on a budget, Not Your Mother's delivers exceptional value.",
+    winnerReason: "PURA D'OR wins for its biotin formula targeting hair thinning and density — a specific, high-need concern. Not Your Mother's Curl Talk wins for curly and wavy hair types needing affordable, clean curl definition and frizz control.",
+    verdict: "These products serve entirely different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the biotin and herbal blend formula is positioned for hair thinning and density concerns. Not Your Mother's Curl Talk Gel & Cream is the better buy for curly and wavy hair types who want affordable, sulfate-free curl definition without spending on premium salon brands. For hair thinning, PURA D'OR is unmatched; for curl styling on a budget, Not Your Mother's delivers exceptional value.",
     publishDate: "2026-08-03",
     slug: "pura-dor-anti-thinning-vs-not-your-mothers-curl-talk",
     hairTypes: ["thinning", "fine", "curly", "wavy"],
@@ -3551,7 +3551,7 @@ export const comparisons: Comparison[] = [
     product2Id: "sheamoisture-curl-enhancing-smoothie",
     winnerId: "sheamoisture-curl-enhancing-smoothie",
     winnerReason: "SheaMoisture Curl Enhancing Smoothie wins for type 3B–4C curly and coily hair that needs maximum moisture and definition — the coconut oil and silk protein formula is purpose-built for tighter curl patterns. Not Your Mother's Curl Talk wins for type 2A–3A wavy and loosely curly hair that needs lightweight frizz control and definition without the heaviness of a cream.",
-    verdict: "SheaMoisture Curl Enhancing Smoothie is the superior choice for thick, curly, and coily hair (type 3B–4C) that needs intensive moisture and curl definition — the 24,000+ reviews and coconut oil formula make it the gold standard for this hair type. Not Your Mother's Curl Talk Gel & Cream is the better option for wavy and loosely curly hair (type 2A–3A) that needs lightweight frizz control without heaviness. For tighter curl patterns, SheaMoisture wins; for wavy and fine curly hair, Not Your Mother's is the smarter, more affordable choice.",
+    verdict: "SheaMoisture Curl Enhancing Smoothie is the superior choice for thick, curly, and coily hair (type 3B–4C) that needs intensive moisture and curl definition — the coconut oil and silk protein formula makes it the gold standard for this hair type. Not Your Mother's Curl Talk Gel & Cream is the better option for wavy and loosely curly hair (type 2A–3A) that needs lightweight frizz control without heaviness. For tighter curl patterns, SheaMoisture wins; for wavy and fine curly hair, Not Your Mother's is the smarter, more affordable choice.",
     publishDate: "2026-08-03",
     slug: "not-your-mothers-curl-talk-vs-sheamoisture-curl-enhancing-smoothie",
     hairTypes: ["curly", "wavy", "coily", "type3", "type4"],
@@ -3566,8 +3566,8 @@ export const comparisons: Comparison[] = [
     product1Id: "pura-dor-anti-thinning-shampoo",
     product2Id: "paul-mitchell-tea-tree-special-shampoo",
     winnerId: "pura-dor-anti-thinning-shampoo",
-    winnerReason: "PURA D'OR wins for those specifically concerned about hair thinning, density, and volume — the clinically tested biotin and argan oil formula is purpose-built to address hair loss and thinning. Paul Mitchell Tea Tree wins for scalp refreshing, deep cleansing, oily scalp management, and the invigorating sensory experience.",
-    verdict: "PURA D'OR Anti-Thinning Shampoo is the better choice for men and women experiencing hair thinning or density concerns — the clinically tested formula with biotin, argan oil, and pumpkin seed delivers targeted results that Paul Mitchell cannot match for this specific concern. Paul Mitchell Tea Tree Special is the superior option for those with oily scalps, product buildup, or anyone who wants the most invigorating, deep-cleansing scalp experience. For hair thinning, PURA D'OR wins; for scalp health and refreshing cleansing, Paul Mitchell is unbeatable.",
+    winnerReason: "PURA D'OR wins for those specifically concerned about hair thinning, density, and volume — the biotin and argan oil formula is positioned for hair thinning and density concerns. Paul Mitchell Tea Tree wins for scalp refreshing, deep cleansing, oily scalp management, and the invigorating sensory experience.",
+    verdict: "PURA D'OR Anti-Thinning Shampoo is the better choice for men and women experiencing hair thinning or density concerns — the formula with biotin, argan oil, and pumpkin seed is positioned for hair thinning and density concerns that Paul Mitchell does not target. Paul Mitchell Tea Tree Special is the superior option for those with oily scalps, product buildup, or anyone who wants the most invigorating, deep-cleansing scalp experience. For hair thinning, PURA D'OR wins; for scalp health and refreshing cleansing, Paul Mitchell is unbeatable.",
     publishDate: "2026-07-27",
     slug: "pura-dor-anti-thinning-vs-paul-mitchell-tea-tree-special",
     hairTypes: ["thinning", "fine", "oily", "normal"],
@@ -3583,7 +3583,7 @@ export const comparisons: Comparison[] = [
     product2Id: "olaplex-no9-bond-protector",
     winnerId: "olaplex-no9-bond-protector",
     winnerReason: "Olaplex No. 9 wins for color-treated, fine, or heat-damaged hair that needs active bond repair alongside heat protection — the patented bond-building technology delivers cumulative strengthening benefits that CHI cannot replicate. CHI 44 Iron Guard wins for value, versatility across all hair types, and anyone who wants reliable heat protection at a fraction of the price.",
-    verdict: "CHI 44 Iron Guard is the smarter everyday purchase for most users — at $8 with 70,000+ reviews, it delivers reliable ceramic mineral heat protection at an unbeatable price. Olaplex Nº. 9 is worth the premium specifically for color-treated or heat-damaged hair where active bond repair is needed alongside heat protection. For budget-conscious shoppers or healthy hair, CHI wins; for damaged or chemically processed hair, Olaplex No. 9 justifies its cost.",
+    verdict: "CHI 44 Iron Guard is the smarter everyday purchase for most users — at $8, it delivers reliable ceramic mineral heat protection at an unbeatable price. Olaplex Nº. 9 is worth the premium specifically for color-treated or heat-damaged hair where active bond repair is needed alongside heat protection. For budget-conscious shoppers or healthy hair, CHI wins; for damaged or chemically processed hair, Olaplex No. 9 justifies its cost.",
     publishDate: "2026-07-20",
     slug: "chi-44-iron-guard-vs-olaplex-no9-bond-protector",
     hairTypes: ["all", "color-treated", "fine", "thick"],
@@ -3601,8 +3601,8 @@ export const comparisons: Comparison[] = [
     product1Id: "olaplex-no9-bond-protector",
     product2Id: "verb-ghost-oil",
     winnerId: "verb-ghost-oil",
-    winnerReason: "VERB Ghost Oil wins for most fine-hair users due to its unmatched weightlessness, clinically proven shine and frizz results, and superior everyday versatility. Olaplex No. 9 wins specifically for those who heat-style daily and want their styling product to actively repair bond damage over time.",
-    verdict: "VERB Ghost Oil is the better everyday choice for fine to medium hair — it's lighter, more versatile, and delivers clinically proven shine and frizz results at a lower price point. Olaplex Nº. 9 is the superior option for those with color-treated or heat-damaged hair who want their heat protectant to actively rebuild hair bonds with each use. For most users, VERB Ghost Oil wins; for dedicated Olaplex users or those with significant heat damage, No. 9 earns its premium.",
+    winnerReason: "VERB Ghost Oil wins for most fine-hair users due to its unmatched weightlessness, shine and frizz-control positioning, and superior everyday versatility. Olaplex No. 9 wins specifically for those who heat-style daily and want their styling product to actively repair bond damage over time.",
+    verdict: "VERB Ghost Oil is the better everyday choice for fine to medium hair — it's lighter, more versatile, and is positioned for shine and frizz control at a lower price point. Olaplex Nº. 9 is the superior option for those with color-treated or heat-damaged hair who want their heat protectant to actively rebuild hair bonds with each use. For most users, VERB Ghost Oil wins; for dedicated Olaplex users or those with significant heat damage, No. 9 earns its premium.",
     publishDate: "2026-07-06",
     slug: "olaplex-no9-bond-protector-vs-verb-ghost-oil",
     hairTypes: ["fine", "color-treated", "normal"],
@@ -3982,7 +3982,7 @@ export const comparisons: Comparison[] = [
     product1Id: "dyson-supersonic",
     product2Id: "shark-hyperair-hd113",
     winnerId: "dyson-supersonic",
-    winnerReason: "The Dyson Supersonic wins on drying speed, heat control technology, and overall hair health protection. However, the Shark HyperAIR offers 80% of the Dyson's performance at half the price, making it the better value proposition for most users.",
+    winnerReason: "The Dyson Supersonic wins on drying speed, heat control technology, and overall hair health protection. However, the Shark HyperAIR is positioned as a lower-priced alternative, making it the better value proposition for most users.",
     verdict: "The Dyson Supersonic is the better hair dryer in absolute terms, but the Shark HyperAIR is the smarter purchase for most people. Unless you're a daily blow-dry user who prioritizes maximum performance and hair health protection above all else, the Shark delivers exceptional results at a much more accessible price. The Dyson is worth it if you blow-dry every day and have fine or damaged hair.",
     publishDate: "2025-02-05",
     slug: "dyson-supersonic-vs-shark-hyperair",
@@ -4012,7 +4012,7 @@ export const comparisons: Comparison[] = [
     product1Id: "dyson-airwrap-complete",
     product2Id: "tymo-curlpro-plus",
     winnerId: "dyson-airwrap-complete",
-    winnerReason: "The Dyson Airwrap wins for hair health, versatility, and the quality of results. However, the TYMO CurlPro Plus delivers 70% of the Airwrap's curl quality at 8% of the price, making it the overwhelmingly better value for most users.",
+    winnerReason: "The Dyson Airwrap wins for hair health, versatility, and the quality of results. However, the TYMO CurlPro Plus is positioned as a lower-priced alternative, making it the better value for most users.",
     verdict: "The Dyson Airwrap is the superior product in every technical measure, but the TYMO CurlPro Plus is the smarter purchase for the vast majority of users. At $50 vs. $600, the TYMO delivers beautiful, consistent curls that most people will be completely satisfied with. The Dyson is worth the investment only if you style your hair daily, have medium-thickness hair, and prioritize maximum hair health protection.",
     publishDate: "2025-02-19",
     slug: "dyson-airwrap-vs-tymo-curlpro",
