@@ -40,6 +40,11 @@ const prohibited = [
   ["Clinically proven shine in one use.", "clinically proven"],
   ["Never frizzy, clinically proven.", "clinically proven"],
   ["Don't miss this clinically proven oil.", "clinically proven"],
+  ["4.6/5", "star rating"],
+  ["4.8 / 5 stars", "star rating"],
+  ["45,000 five-star reviews", "review count"],
+  ["thousands of reviews", "review count"],
+  ["thousands of 5-star reviews", "review count"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -68,6 +73,11 @@ const allowed = [
   "We do not make dermatologist tested claims.",
   "5-in-1 Shampoo Review",
   "2.0 Review",
+  "24/5 support",
+  "4/5/2026",
+  "1/5 cup",
+  "not hands-on testing",
+  "Do not claim 4.6/5, 4.8 / 5 stars, 45,000 five-star reviews, thousands of reviews, or thousands of 5-star reviews.",
   "Do not claim 118% more shine, 93% less frizz, 45,000+ Amazon customer reviews, 45K reviews, rated 4.6 out of 5, lab tested, clinically shown, Proven results, No sulfates, clinically proven shine, never frizzy, or clinically proven oil.",
 ];
 
