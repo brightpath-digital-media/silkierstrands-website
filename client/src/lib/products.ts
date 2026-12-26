@@ -759,13 +759,13 @@ The public Amazon title exactly matches the Rose Gold, one-inch ceramic rotating
     imageUrl: "https://m.media-amazon.com/images/I/51gXklsDtmL._SL1000_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/51gXklsDtmL._SL1000_.jpg",
     hairTypes: ["dry", "damaged", "color-treated", "curly"],
-    shortDescription: "15x award-winning weekly deep conditioning mask that balances protein and moisture to strengthen dry, damaged, or color-treated hair — vegan and cruelty-free.",
-    fullReview: `Briogeo Don't Despair, Repair! Deep Conditioning Mask is one of the most decorated hair masks in the clean beauty category — a 15-time award winner that has built its reputation on a simple but difficult balance: delivering meaningful protein reinforcement without tipping hair into stiffness or brittleness. The formula pairs rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a single weekly treatment.
+    shortDescription: "Weekly deep conditioning mask that balances protein and moisture to strengthen dry, damaged, or color-treated hair — vegan and cruelty-free.",
+    fullReview: `Briogeo Don't Despair, Repair! Deep Conditioning Mask is a weekly treatment built around a simple but difficult balance: delivering meaningful protein reinforcement without tipping hair into stiffness or brittleness. The formula pairs rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a single weekly treatment.
 According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin, a combination the editors assess as addressing moisture loss and structural weakness in a weekly treatment.
 At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 97% naturally derived, vegan, and cruelty-free formula makes it one of the few high-performance masks that also satisfies clean-beauty ingredient standards. For dry, damaged, or color-treated hair that needs both protein and moisture, this is a frequently recommended mask.`,
     pros: [
       "Balances protein and moisture — strengthens without stiffness",
-      "15x award-winning formula with rosehip oil and algae extract",
+      "Formula with rosehip oil and algae extract",
       "97% naturally derived, vegan, and cruelty-free",
       "Weekly treatment format with hydrolyzed keratin and rosehip oil",
     ],
@@ -793,12 +793,12 @@ At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 9
     imageUrl: "https://m.media-amazon.com/images/I/61P2orXBZgL._SL1500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/61P2orXBZgL._SL1500_.jpg",
     hairTypes: ["curly", "wavy", "frizzy"],
-    shortDescription: "Heat-activated anti-frizz spray for wavy and curly hair that smooths, defines, and humidity-proofs curls for 3–4 shampoos.",
-    fullReview: `COLOR WOW Dream Coat for Curly Hair adapts the brand's viral humidity-proofing technology specifically for wavy and curly textures. Unlike the original Dream Coat — which is designed for blow-dried smooth styles — this curl-specific formula is built to enhance natural curl patterns while sealing out the humidity that causes frizz and definition loss. The result is a lightweight, build-up-free spray that activates with heat and lasts through 3–4 shampoos.
-According to the product description, the spray is activated with heat after saturating damp hair section by section and diffusing or air-drying. The formula is described as lightweight and build-up-free, with the brand stating that the anti-humidity effect lasts through 3–4 shampoos.
+    shortDescription: "Heat-activated anti-frizz spray for wavy and curly hair that smooths and defines curls.",
+    fullReview: `COLOR WOW Dream Coat for Curly Hair adapts the brand's technology specifically for wavy and curly textures. Unlike the original Dream Coat — which is designed for blow-dried smooth styles — this curl-specific formula is built to enhance natural curl patterns while helping to manage frizz and definition loss. The result is a lightweight, build-up-free spray that activates with heat.
+According to the product description, the spray is activated with heat after saturating damp hair section by section and diffusing or air-drying. The formula is described as lightweight and build-up-free.
 At $26 for 6.7 oz, it's mid-range pricing with outsized performance. For wavy and curly hair types fighting humidity-driven frizz, this is positioned as a single-product option.`,
     pros: [
-      "Heat-activated humidity proofing lasts 3–4 shampoos",
+      "Heat-activated spray for wavy and curly hair",
       "Defines curls without crunch or build-up",
       "Described as lightweight and build-up-free",
       "Lightweight formula works on wavy through curly textures",
@@ -1515,7 +1515,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
     amazonImageUrl: "https://m.media-amazon.com/images/I/51VS8EfMnDL._SL500_.jpg",
     hairTypes: ["curly", "coily", "dry", "natural"],
     shortDescription: "popular option deep conditioner with raw honey, jojoba, and olive oils for natural, dry, curly Type 3C–4C hair — delivers intense moisture, easy detangling, and frizz control.",
-    fullReview: `tgin Honey Miracle Hair Mask is the go-to deep conditioner for natural hair enthusiasts — an popular option product that has become a staple in the natural hair community. The formula combines raw honey, jojoba oil, and olive oil to deliver intense moisture, exceptional slip for detangling, and lasting frizz control for Type 3C through 4C hair.
+    fullReview: `tgin Honey Miracle Hair Mask is a popular deep conditioner option for natural hair enthusiasts. The formula combines raw honey, jojoba oil, and olive oil to deliver intense moisture, exceptional slip for detangling, and lasting frizz control for Type 3C through 4C hair.
 
 According to the product description, the formula combines raw honey, jojoba oil, and olive oil to deliver moisture, slip for detangling, and frizz control for Type 3C through 4C hair.
 
@@ -1992,7 +1992,7 @@ At $35, it's exceptional value for a professional-grade curling iron. HOT TOOLS 
     amazonImageUrl: "https://m.media-amazon.com/images/I/217jM25WWLL._SL500_.jpg",
     hairTypes: ["all","thick","fine"],
     shortDescription: "Ultra-thin nano titanium plates for precise styling and maximum heat conductivity.",
-    fullReview: `BaBylissPRO Nano Titanium Ultra-Thin is a professional flat iron that delivers exceptional precision styling at a competitive price. The ultra-thin nano titanium plates are 40% thinner than standard plates, allowing for precise styling of even the smallest sections and creating both straight styles and curls with equal ease.
+    fullReview: `BaBylissPRO Nano Titanium Ultra-Thin is a professional flat iron that delivers exceptional precision styling at a competitive price. The ultra-thin nano titanium plates allow for precise styling of even the smallest sections and creating both straight styles and curls with equal ease.
 
 Based on the maker's specifications, the titanium plates heat up to 450°F in under 30 seconds and maintain consistent temperature, and the nano titanium technology generates far-infrared heat.
 
@@ -2238,10 +2238,9 @@ According to the product description, the product is positioned for thick, curly
 At $18 for 20 oz, the value is exceptional — this is one of the most generously sized curl creams at this price point. The sulfate-free, paraben-free formula is safe for color-treated hair, and the coconut-hibiscus scent is warm and pleasant without being overpowering. It is positioned for thick, curly, and coily hair types.`,
     pros: [
       "Defines curls and coils without crunch or stiffness",
-      "Coconut oil and silk protein for deep, lasting moisture",
+      "Coconut oil and silk protein for moisture and definition",
       "Exceptional value — 20 oz at $18",
       "Sulfate-free and paraben-free, safe for color-treated hair",
-      "Coconut oil and silk protein provide moisture and definition",
     ],
     cons: [
       "Can be too heavy for fine or wavy hair types",
@@ -2273,7 +2272,7 @@ At $18 for 20 oz, the value is exceptional — this is one of the most generousl
 
 According to the product description, the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair, and the editors assess the custard texture as thicker than most curl creams.
 
-At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. It is positioned as a staple for type 4 hair in the natural hair community.`,
+At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. It is positioned for type 4 hair.`,
     pros: [
       "Specifically formulated for type 4 (4A–4C) hair",
       "Pomegranate and honey provide genuine moisture retention",
@@ -2715,7 +2714,7 @@ The star ingredient is sea buckthorn, a nutrient-dense "superfruit" rich in omeg
 
 According to the product description, the dry shampoo is applied at the roots and massaged in to absorb oil between washes. The signature Amika scent — bright pink grapefruit, juicy apricot, and warm vanilla — is described as part of the product experience.
 
-At $29 for 5.3 oz, it's a premium price for a dry shampoo, but the clean formula, invisible finish, and sea buckthorn nourishment justify the investment for those who use dry shampoo regularly. It is positioned as a premium dry shampoo for frequent use.`,
+At $29 for 5.3 oz, it's a premium price for a dry shampoo, but the clean formula, invisible finish, and sea buckthorn nourishment justify the investment for those who use dry shampoo regularly. It is aimed at shoppers who use dry shampoo regularly.`,
     pros: [
       "Talc-free with natural rice starch — no white residue on any hair color",
       "Sea buckthorn nourishes scalp while absorbing oil",
@@ -3519,8 +3518,8 @@ export const comparisons: Comparison[] = [
     product1Id: "pura-dor-anti-thinning-shampoo",
     product2Id: "amika-perk-up-dry-shampoo",
     winnerId: "pura-dor-anti-thinning-shampoo",
-    winnerReason: "PURA D'OR wins for those with hair thinning and density concerns — the biotin and DHT-blocking formula addresses hair thinning and density concerns in a way no dry shampoo can. Amika Perk Up wins for those who want to extend wash days while nourishing the scalp — its sea buckthorn formula is the most scalp-friendly dry shampoo available.",
-    verdict: "These products serve fundamentally different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the formula with 17 DHT-blocking botanicals is positioned for hair thinning and density concerns. Amika Perk Up is the better buy for those who want to reduce wash frequency while keeping their scalp healthy between washes — the sea buckthorn formula makes it the most nourishing dry shampoo on the market. For hair thinning, PURA D'OR is essential; for scalp-conscious wash-day extension, Amika Perk Up is unmatched.",
+    winnerReason: "PURA D'OR wins for those with hair thinning and density concerns — the biotin and DHT-blocking formula addresses hair thinning and density concerns in a way no dry shampoo can. Amika Perk Up wins for those who want to extend wash days while nourishing the scalp — its sea buckthorn formula is positioned for scalp care.",
+    verdict: "These products serve fundamentally different needs. PURA D'OR Anti-Thinning Shampoo is the clear choice for anyone experiencing hair thinning or density loss — the formula with 17 DHT-blocking botanicals is positioned for hair thinning and density concerns. Amika Perk Up is the better buy for those who want to reduce wash frequency while keeping their scalp healthy between washes — the sea buckthorn formula is positioned for scalp care. For hair thinning, PURA D'OR is essential; for scalp-conscious wash-day extension, Amika Perk Up is a strong option.",
     publishDate: "2026-08-10",
     slug: "pura-dor-anti-thinning-vs-amika-perk-up-dry-shampoo",
     hairTypes: ["thinning", "fine", "oily", "all"],

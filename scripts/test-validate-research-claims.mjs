@@ -28,6 +28,18 @@ const prohibited = [
   ["Owner reports show smoother hair.", "owner reports"],
   ["Owner experiences are positive.", "owner experiences"],
   ["The product is not cheap, and it is clinically proven.", "clinically proven"],
+  ["118% more shine in one wash.", "percentage claim"],
+  ["93% less frizz after one use.", "percentage claim"],
+  ["Over 45,000+ Amazon customer reviews.", "review count"],
+  ["45K reviews agree.", "review count"],
+  ["Rated 4.6 out of 5 by shoppers.", "star rating"],
+  ["Lab tested formula.", "lab tested"],
+  ["Clinically shown to reduce breakage.", "clinically shown"],
+  ["Proven results you can see.", "proven results"],
+  ["No sulfates, no parabens.", "no sulfates"],
+  ["Clinically proven shine in one use.", "clinically proven"],
+  ["Never frizzy, clinically proven.", "clinically proven"],
+  ["Don't miss this clinically proven oil.", "clinically proven"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -54,6 +66,9 @@ const allowed = [
   "Never publish third-party lab testing, dermatologist tested, percentage-of-users results, or review counts such as 45,000+ reviews.",
   "Forbid owner reviews, owner reports, and owner experiences.",
   "We do not make dermatologist tested claims.",
+  "5-in-1 Shampoo Review",
+  "2.0 Review",
+  "Do not claim 118% more shine, 93% less frizz, 45,000+ Amazon customer reviews, 45K reviews, rated 4.6 out of 5, lab tested, clinically shown, Proven results, No sulfates, clinically proven shine, never frizzy, or clinically proven oil.",
 ];
 
 for (const text of allowed) {

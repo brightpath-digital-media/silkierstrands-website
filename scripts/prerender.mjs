@@ -229,12 +229,6 @@ function productWithReviewSchema(product) {
     brand: { "@type": "Brand", name: product.brand },
     review: {
       "@type": "Review",
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: product.rating,
-        bestRating: 5,
-        worstRating: 1,
-      },
       author: {
         "@type": "Organization",
         name: "SilkierStrands Editorial Team",

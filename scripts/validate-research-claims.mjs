@@ -12,7 +12,8 @@ import { join, resolve, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const NEGATION_WINDOW_WORDS = 4;
-const RULE_LIST_WINDOW_WORDS = 30;
+const RULE_LIST_WINDOW_WORDS = 48;
+const DIRECT_NEGATION_FILLERS = /^(?:a|an|the|any|ever|really|actually|truly|simply|just|itself)$/i;
 
 const NEGATOR_REGEX = /\b(?:not|no|never|without|isn['’]t|aren['’]t|don['’]t|doesn['’]t|nor|forbid|forbids|forbidden|prohibit|prohibits|prohibited|ban|bans|banned|avoid|avoids|disallow|disallows)\b/gi;
 const RULE_NEGATOR_REGEX = /^(?:forbid|forbids|forbidden|prohibit|prohibits|prohibited|ban|bans|banned|avoid|avoids|disallow|disallows)$/i;
@@ -32,16 +33,21 @@ const NEGATABLE_PATTERNS = [
   { label: "hands-on testing", regex: /\bhands[- ]on\s+testing\b/gi },
   { label: "clinically tested", regex: /\bclinically[\s-]+tested\b/gi },
   { label: "clinically proven", regex: /\bclinically[\s-]+proven\b/gi },
+  { label: "clinically shown", regex: /\bclinically[\s-]+shown\b/gi },
   { label: "clinically studied", regex: /\bclinically[\s-]+studied\b/gi },
   { label: "clinically validated", regex: /\bclinically[\s-]+validated\b/gi },
   { label: "scientifically proven", regex: /\bscientifically[\s-]+proven\b/gi },
   { label: "scientifically validated", regex: /\bscientifically[\s-]+validated\b/gi },
   { label: "scientifically advanced", regex: /\bscientifically[\s-]+advanced\b/gi },
   { label: "third-party lab testing", regex: /\bthird[-\s]party\s+(?:lab|laboratory)(?:[-\s]+(?:testing|tested|tests|results))?\b/gi },
+  { label: "lab tested", regex: /\blab(?:oratory)?[\s-]+tested\b/gi },
   { label: "dermatologist tested", regex: /\bdermatologist[\s-]+tested\b/gi },
+  { label: "proven results", regex: /\bproven[\s-]+results?\b/gi },
+  { label: "no sulfates", regex: /\bno[\s-]+sulfates?\b/gi },
   { label: "percentage of users", regex: /\b(?:percentages?[\s-]+of[\s-]+users(?:\s+results)?|\d+(?:\.\d+)?\s*(?:%|percent)\s+of\s+(?:users|participants|customers|respondents)|\d+\s+(?:out of|in)\s+\d+\s+(?:users|participants|customers|respondents))\b/gi },
-  { label: "review count", regex: /\b\d[\d,]*(?:\.\d+)?\s*\+?\s*(?:amazon\s+|customer\s+)?(?:reviews|ratings)\b|(?<![\w/-])\d[\d,]*\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
-  { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b/gi },
+  { label: "percentage claim", regex: /\b\d+(?:\.\d+)?\s*%\s+(?:more|less|fewer|longer|stronger|smoother|shinier|softer|thicker|fuller|healthier|brighter|faster|greater|higher|lower|increase|reduction)\b/gi },
+  { label: "review count", regex: /\b\d[\d,]*(?:\.\d+)?\s*[kKmM]?\+?\s*(?:(?:amazon\s+)?(?:customer\s+)?)(?:reviews|ratings)\b|(?<![\w/-])\d[\d,]*\s*[kKmM]?\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
+  { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b|\b(?:rated|rating)\s+\d(?:\.\d+)?(?:\s*(?:out\s+of|\/)\s*\d+(?:\.\d+)?)?\b|\b\d(?:\.\d+)?\s+out\s+of\s+(?:5|10)\b/gi },
   { label: "owner reviews", regex: /\bowner\s+reviews?\b/gi },
   { label: "owner reports", regex: /\bowner\s+reports?\b/gi },
   { label: "owner experiences", regex: /\bowner\s+experiences?\b/gi },
@@ -54,31 +60,44 @@ const NAME_PATTERNS = [
 
 function isNegated(text, index) {
   const prefix = text.slice(Math.max(0, index - 240), index);
-  let lastNegator = null;
+  const negators = [];
   let match;
   NEGATOR_REGEX.lastIndex = 0;
   while ((match = NEGATOR_REGEX.exec(prefix)) !== null) {
-    lastNegator = match;
+    negators.push({ index: match.index, length: match[0].length, word: match[0] });
   }
-  if (!lastNegator) return false;
+  if (negators.length === 0) return false;
 
-  const between = prefix.slice(lastNegator.index + lastNegator[0].length);
-  // Do not read a negation across sentence or clause boundaries or a contrast conjunction.
-  if (/[.!?;]/.test(between)) return false;
-  if (/\b(?:but|however|yet|though|although)\b/i.test(between)) return false;
-
-  const words = between.match(/[\p{L}\p{N}'’\/-]+/gu) || [];
   // A rule or prompt that lists forbidden phrases (forbid/prohibit/ban/avoid, or
   // "do not claim/use/publish ...") may bridge a longer comma-separated list.
-  const ruleList =
-    RULE_NEGATOR_REGEX.test(lastNegator[0]) ||
-    (words.length > 0 && RULE_LIST_VERB_REGEX.test(words[0]));
-  if (ruleList) return words.length <= RULE_LIST_WINDOW_WORDS;
-  if (words.length > NEGATION_WINDOW_WORDS) return false;
+  // Check earlier negators too so an item inside the list (e.g. "No sulfates")
+  // does not hide the rule that governs the list.
+  for (const negator of negators) {
+    const between = prefix.slice(negator.index + negator.length);
+    // Do not read a negation across sentence or clause boundaries or a contrast conjunction.
+    if (/[.!?;](?=\s|$)/.test(between)) continue;
+    if (/\b(?:but|however|yet|though|although)\b/i.test(between)) continue;
+    const words = between.match(/[\p{L}\p{N}'’\/-]+/gu) || [];
+    const ruleList =
+      RULE_NEGATOR_REGEX.test(negator.word) ||
+      (words.length > 0 && RULE_LIST_VERB_REGEX.test(words[0]));
+    if (ruleList && words.length <= RULE_LIST_WINDOW_WORDS) return true;
+  }
+
+  // Otherwise a negation excuses a claim only when it directly negates that
+  // claim (e.g. "not hands-on testing"). A negation elsewhere in the sentence
+  // ("Never frizzy, clinically proven", "Don't miss this clinically proven oil")
+  // must not excuse it.
+  const last = negators[negators.length - 1];
+  const between = prefix.slice(last.index + last.length);
+  if (/,/.test(between) || /[.!?;](?=\s|$)/.test(between)) return false;
+  if (/\b(?:but|however|yet|though|although)\b/i.test(between)) return false;
   // Reject an independent affirmative clause that follows the negation
   // (e.g. "not cheap, and it is clinically proven").
   if (AFFIRMATIVE_CLAUSE_REGEX.test(between)) return false;
-  return true;
+  const words = between.match(/[\p{L}\p{N}'’\/-]+/gu) || [];
+  if (words.length > NEGATION_WINDOW_WORDS) return false;
+  return words.every((word) => DIRECT_NEGATION_FILLERS.test(word));
 }
 
 function excerptAt(text, index, length) {
