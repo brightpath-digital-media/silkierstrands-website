@@ -10,6 +10,7 @@ import { updateDocumentMeta, buildReviewSchema, injectStructuredData } from "@/l
 import { FreshCatalogPrice, VerifiedAmazonCta, catalogIsFresh } from "@/components/ProductCommerce";
 import { commerceFaqSchema, commerceItemListSchema, editorialProductSchema } from "@/lib/commerceSeo";
 import { getAuthorForProduct } from "@/lib/authors";
+import { getHairTypeBySlug } from "@/lib/hairTypes";
 import UserReviewSection from "@/components/UserReviewSection";
 import { USER_REVIEWS_ENABLED, computeAggregateRating } from "@/lib/userReviews";
 import ProductCard from "@/components/ProductCard";
@@ -417,7 +418,7 @@ export default function ProductReview() {
         {(() => {
           const productComparisons = getComparisonsForProduct(product.id);
           const hairTypeLinks = product.hairTypes && product.hairTypes.length > 0
-            ? product.hairTypes.slice(0, 3)
+            ? product.hairTypes.filter(ht => getHairTypeBySlug(ht)).slice(0, 3)
             : [];
           if (productComparisons.length === 0 && hairTypeLinks.length === 0) return null;
           return (
