@@ -107,6 +107,29 @@ test("check 2: rejects a sentence starting with a bare number fragment", () => {
   assert.equal(checkBareNumberFragment("30 minutes of heat styling is enough.").pass, true);
 });
 
+test("check 2: rejects split decimals followed by units or other verbs", () => {
+  const cases = [
+    "The barrel is about S1. 25 inch wide at the tip.",
+    "The rod is S1. 25 inches long overall.",
+    "It uses a S1. 25 mm barrel for volume.",
+    "It heats in 1. 5 times faster than the older model.",
+    "The sale price is 49. 99 today only.",
+  ];
+  for (const body of cases) {
+    const result = checkBareNumberFragment(body);
+    assert.equal(result.pass, false, `expected split decimal to fail: ${JSON.stringify(body)}`);
+    assert.equal(result.issues.length, 1);
+    assert.match(result.issues[0], /sentence 2 starts with a bare number fragment/);
+  }
+
+  // A sentence beginning with a number after a normal sentence still passes.
+  assert.equal(
+    checkBareNumberFragment("This wand gives smooth volume. 360 degrees of curl is possible with it.").pass,
+    true,
+  );
+  assert.equal(checkBareNumberFragment("360 degrees of curl is possible with this wand.").pass, true);
+});
+
 test("check 3: preview text length, full word, and ellipsis rules", () => {
   const body = "Alpha beta gamma delta epsilon.";
 

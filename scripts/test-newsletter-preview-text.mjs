@@ -51,3 +51,18 @@ test("long text with no spaces falls back to a hard cut with real characters", (
   const shortLimit = previewTextFrom("b".repeat(50), 10);
   assert.equal(shortLimit, `${"b".repeat(9)}…`);
 });
+
+test("hard cut for a long token never splits a surrogate pair", () => {
+  // The hard-cut budget is limit - 1. Place an emoji (two UTF-16 code units)
+  // so that a naive slice ends on its high surrogate.
+  const cases = [
+    { limit: 10, excerpt: `${"a".repeat(8)}😀${"b".repeat(20)}` },
+    { limit: 160, excerpt: `${"a".repeat(158)}😀${"b".repeat(20)}` },
+  ];
+  for (const { limit, excerpt } of cases) {
+    const result = previewTextFrom(excerpt, limit);
+    assert.ok(result.isWellFormed(), `preview must not contain a lone surrogate: ${JSON.stringify(result)}`);
+    assert.ok(result.length <= limit, `expected <= ${limit} chars, got ${result.length}`);
+    assert.ok(result.endsWith("…"));
+  }
+});
