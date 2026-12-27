@@ -104,12 +104,21 @@ export function checkLastProseSentence(body) {
 const BARE_NUMBER_FRAGMENT =
   /^\d+(?:\.\d+)?\s+(?:is|are|was|were|has|have|had|does|do|did|can|could|will|would|should|may|might|must|offers?|features?|provides?|includes?|comes?|works?|measures?|weighs?|costs?|uses?|delivers?|gives?|makes?|keeps?|takes?|runs?)\b/i;
 
+// A sentence produced by splitting a decimal at the point ("S1. 25 inch wide",
+// "1. 5 times faster") follows a sentence ending in a digit and a period and
+// itself starts with a number. That pairing is the signal; a standalone
+// "360 degrees of curl" has no such preceding sentence and stays clean.
+const PREVIOUS_ENDS_WITH_SPLIT_POINT = /\d\.$/;
+const LEADING_NUMBER = /^\d+(?:\.\d+)?\b/;
+
 export function checkBareNumberFragment(body) {
   const sentences = splitSentences(body);
   const issues = [];
   sentences.forEach((sentence, index) => {
     const stripped = sentence.replace(/^["'“‘(\[]+/, "");
-    if (BARE_NUMBER_FRAGMENT.test(stripped)) {
+    const previous = index > 0 ? sentences[index - 1].replace(/["'”’)\]]+$/, "") : "";
+    const splitDecimal = PREVIOUS_ENDS_WITH_SPLIT_POINT.test(previous) && LEADING_NUMBER.test(stripped);
+    if (BARE_NUMBER_FRAGMENT.test(stripped) || splitDecimal) {
       issues.push(`sentence ${index + 1} starts with a bare number fragment: ${JSON.stringify(stripped.slice(0, 60))}`);
     }
   });

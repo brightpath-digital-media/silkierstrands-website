@@ -91,7 +91,15 @@ export function previewTextFrom(excerpt, maxLength = PREVIEW_TEXT_MAX_LENGTH) {
   }
   // A single token longer than the budget (e.g. unbroken text with no spaces)
   // would leave kept empty; fall back to a hard cut of its leading characters.
-  if (!kept) kept = (tokens[0] ?? "").slice(0, budget);
+  // Never split a surrogate pair: a cut that ends on a high surrogate would
+  // leave a lone surrogate, so drop that final code unit instead.
+  if (!kept) {
+    kept = (tokens[0] ?? "").slice(0, budget);
+    if (kept.length > 0) {
+      const lastCodeUnit = kept.charCodeAt(kept.length - 1);
+      if (lastCodeUnit >= 0xd800 && lastCodeUnit <= 0xdbff) kept = kept.slice(0, -1);
+    }
+  }
   return `${kept}${PREVIEW_TEXT_ELLIPSIS}`;
 }
 
