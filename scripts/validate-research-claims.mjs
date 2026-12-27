@@ -19,6 +19,8 @@ const NEGATOR_REGEX = /\b(?:not|no|never|without|isn['’]t|aren['’]t|don['’
 const RULE_NEGATOR_REGEX = /^(?:forbid|forbids|forbidden|prohibit|prohibits|prohibited|ban|bans|banned|avoid|avoids|disallow|disallows)$/i;
 const RULE_LIST_VERB_REGEX = /^(?:claim|claims|use|uses|make|makes|publish|publishes|display|displays|include|includes|repeat|repeats|state|states|say|says|write|writes|invent|invents|present|presents|feature|features|report|reports|suggest|suggests|imply|implies|mention|mentions|add|adds|accept|accepts|allow|allows|permit|permits|assert|asserts|promise|promises|guarantee|guarantees)$/i;
 const AFFIRMATIVE_CLAUSE_REGEX = /\b(?:is|are|was|were|be|been|being|has|have|had|delivers?|provides?|offers?|gives?|shows?|works?|feels?|seems?|makes?|leaves?)\b/i;
+const RATING_CONTEXT_REGEX = /\b(?:ratings?|rated|scores?|scored|stars?|reviews?)\b/i;
+const SLASH_TEN_RATING_REGEX = /\/\s*10$/i;
 
 const SIMPLE_PATTERNS = [
   { label: "we've tested", regex: /\bwe['’]ve\s+tested\b/gi },
@@ -46,8 +48,8 @@ const NEGATABLE_PATTERNS = [
   { label: "no sulfates", regex: /\bno[\s-]+sulfates?\b/gi },
   { label: "percentage of users", regex: /\b(?:percentages?[\s-]+of[\s-]+users(?:\s+results)?|\d+(?:\.\d+)?\s*(?:%|percent)\s+of\s+(?:users|participants|customers|respondents)|\d+\s+(?:out of|in)\s+\d+\s+(?:users|participants|customers|respondents))\b/gi },
   { label: "percentage claim", regex: /\b\d+(?:\.\d+)?\s*%\s+(?:more|less|fewer|longer|stronger|smoother|shinier|softer|thicker|fuller|healthier|brighter|faster|greater|higher|lower|increase|reduction)\b/gi },
-  { label: "review count", regex: /\b(?:\d[\d,]*(?:\.\d+)?\s*[kKmM]?\+?|(?:hundreds|thousands|millions|tens\s+of\s+thousands))\s*(?:of\s+)?(?:(?:amazon\s+)?(?:customer\s+)?)?(?:(?:\d(?:\.\d+)?|one|two|three|four|five|ten)[-\s]stars?\s+)?(?:reviews|ratings)\b|(?<![\w/-])\d[\d,]*\s*[kKmM]?\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
-  { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b|\b(?:rated|rating)\s+\d(?:\.\d+)?(?:\s*(?:out\s+of|\/)\s*\d+(?:\.\d+)?)?\b|\b\d(?:\.\d+)?\s+out\s+of\s+(?:5|10)\b|\b\d\.\d+\s*\/\s*(?:5|10)\b(?!\s*\/)/gi },
+  { label: "review count", regex: /\b(?:\d[\d,]*(?:\.\d+)?(?:s|[kKmM])?\+?|(?:hundreds|thousands|millions|tens\s+of\s+thousands)|(?:one|two|three|four|five|ten)[-\s]stars?)\s*(?:of\s+)?(?:(?:amazon|customer|verified|global|product|user|buyer|honest|total|overall|genuine)\s+)*(?:(?:\d(?:\.\d+)?|one|two|three|four|five|ten)[-\s]stars?\s+)?(?:reviews|ratings)\b|(?<![\w/-])\d[\d,]*\s*[kKmM]?\+?-(?:amazon\s+)?(?:reviews?|ratings?)\b/gi },
+  { label: "star rating", regex: /\b\d(?:\.\d+)?\s*-\s*stars?\b|\b\d(?:\.\d+)?\s+stars?\b|\b(?:rated|rating)\s+\d(?:\.\d+)?(?:\s*(?:out\s+of|\/)\s*\d+(?:\.\d+)?)?\b|\b\d(?:\.\d+)?\s+out\s+of\s+(?:5|10|five|ten)\b|\b\d\.\d+\s*\/\s*5\b(?!\s*\/)|\b\d\.\d+\s*\/\s*10\b(?!\s*\/)/gi },
   { label: "owner reviews", regex: /\bowner\s+reviews?\b/gi },
   { label: "owner reports", regex: /\bowner\s+reports?\b/gi },
   { label: "owner experiences", regex: /\bowner\s+experiences?\b/gi },
@@ -57,6 +59,17 @@ const NAME_PATTERNS = [
   { label: "Renata Cole", regex: /\bRenata\s+Cole\b/gi },
   { label: "Jamie Lin", regex: /\bJamie\s+Lin\b/gi },
 ];
+
+function hasRatingContext(text, index, length) {
+  const before = text.slice(Math.max(0, index - 40), index).split(/[.!?;\n]/).pop();
+  const after = text.slice(index + length, Math.min(text.length, index + length + 40)).split(/[.!?;\n]/)[0];
+  const matched = text.slice(index, index + length);
+  return (
+    RATING_CONTEXT_REGEX.test(matched) ||
+    RATING_CONTEXT_REGEX.test(before) ||
+    RATING_CONTEXT_REGEX.test(after)
+  );
+}
 
 function isNegated(text, index) {
   const prefix = text.slice(Math.max(0, index - 240), index);
@@ -121,6 +134,12 @@ export function findResearchClaimViolations(rawText) {
     let match;
     while ((match = regex.exec(text)) !== null) {
       if (isNegated(text, match.index)) continue;
+      if (
+        SLASH_TEN_RATING_REGEX.test(match[0]) &&
+        !hasRatingContext(text, match.index, match[0].length)
+      ) {
+        continue;
+      }
       violations.push({ phrase: label, index: match.index, excerpt: excerptAt(text, match.index, match[0].length) });
     }
   }

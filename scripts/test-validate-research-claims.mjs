@@ -45,6 +45,15 @@ const prohibited = [
   ["45,000 five-star reviews", "review count"],
   ["thousands of reviews", "review count"],
   ["thousands of 5-star reviews", "review count"],
+  ["45,000+ verified reviews", "review count"],
+  ["45,000 global ratings", "review count"],
+  ["1000s of reviews", "review count"],
+  ["five-star reviews", "review count"],
+  ["4.6 out of five", "star rating"],
+  ["Rated 4.6/10 by shoppers.", "star rating"],
+  ["4.6/10 rating", "star rating"],
+  ["1.5/10 stars", "star rating"],
+  ["Customer score: 1.5/10", "star rating"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -76,8 +85,13 @@ const allowed = [
   "24/5 support",
   "4/5/2026",
   "1/5 cup",
+  "1.5/10 dilution",
+  "Mixed at a 1.5/10 ratio.",
+  "Use 1.5/10 in the test batch.",
+  "1.5/10",
   "not hands-on testing",
   "Do not claim 4.6/5, 4.8 / 5 stars, 45,000 five-star reviews, thousands of reviews, or thousands of 5-star reviews.",
+  "Do not claim 4.6/5, 1.5/10 stars, 45,000+ verified reviews, 45,000 global ratings, 1000s of reviews, five-star reviews, or 4.6 out of five.",
   "Do not claim 118% more shine, 93% less frizz, 45,000+ Amazon customer reviews, 45K reviews, rated 4.6 out of 5, lab tested, clinically shown, Proven results, No sulfates, clinically proven shine, never frizzy, or clinically proven oil.",
 ];
 
