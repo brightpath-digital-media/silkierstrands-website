@@ -96,13 +96,20 @@ export function checkLastProseSentence(body) {
   };
 }
 
-/** Check 2: no sentence starts with a bare number-dot fragment (e.g. "25 is ...") */
+/**
+ * Check 2: no sentence starts with a bare number-dot fragment (e.g. "25 is ...").
+ * Only a leading number followed by a predicate word is treated as a split
+ * decimal artifact; ordinary phrases such as "360 degrees of curl" are fine.
+ */
+const BARE_NUMBER_FRAGMENT =
+  /^\d+(?:\.\d+)?\s+(?:is|are|was|were|has|have|had|does|do|did|can|could|will|would|should|may|might|must|offers?|features?|provides?|includes?|comes?|works?|measures?|weighs?|costs?|uses?|delivers?|gives?|makes?|keeps?|takes?|runs?)\b/i;
+
 export function checkBareNumberFragment(body) {
   const sentences = splitSentences(body);
   const issues = [];
   sentences.forEach((sentence, index) => {
     const stripped = sentence.replace(/^["'“‘(\[]+/, "");
-    if (/^\d+(?=\s)/.test(stripped)) {
+    if (BARE_NUMBER_FRAGMENT.test(stripped)) {
       issues.push(`sentence ${index + 1} starts with a bare number fragment: ${JSON.stringify(stripped.slice(0, 60))}`);
     }
   });

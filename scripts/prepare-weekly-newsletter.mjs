@@ -82,12 +82,16 @@ export function previewTextFrom(excerpt, maxLength = PREVIEW_TEXT_MAX_LENGTH) {
   if (maxLength <= PREVIEW_TEXT_ELLIPSIS.length) return PREVIEW_TEXT_ELLIPSIS.slice(0, maxLength);
 
   const budget = maxLength - PREVIEW_TEXT_ELLIPSIS.length;
+  const tokens = text.split(/\s+/).filter(Boolean);
   let kept = "";
-  for (const token of text.split(/\s+/).filter(Boolean)) {
+  for (const token of tokens) {
     const candidate = kept ? `${kept} ${token}` : token;
     if (candidate.length > budget) break;
     kept = candidate;
   }
+  // A single token longer than the budget (e.g. unbroken text with no spaces)
+  // would leave kept empty; fall back to a hard cut of its leading characters.
+  if (!kept) kept = (tokens[0] ?? "").slice(0, budget);
   return `${kept}${PREVIEW_TEXT_ELLIPSIS}`;
 }
 
