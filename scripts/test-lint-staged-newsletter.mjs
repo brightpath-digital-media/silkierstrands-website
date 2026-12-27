@@ -103,6 +103,8 @@ test("check 2: rejects a sentence starting with a bare number fragment", () => {
   assert.equal(checkBareNumberFragment("The model is S1.25 and it rotates itself.").pass, true);
   assert.equal(checkBareNumberFragment("Model 25 is cataloged as a self-rotating iron.").pass, true);
   assert.equal(checkBareNumberFragment("It costs 25 dollars in stores.").pass, true);
+  assert.equal(checkBareNumberFragment("360 degrees of curl is possible with this wand.").pass, true);
+  assert.equal(checkBareNumberFragment("30 minutes of heat styling is enough.").pass, true);
 });
 
 test("check 3: preview text length, full word, and ellipsis rules", () => {

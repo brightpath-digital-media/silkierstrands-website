@@ -41,3 +41,13 @@ test("model number S1.25 is dropped whole when it does not fit", () => {
   assert.doesNotMatch(preview, /S1/);
   assert.doesNotMatch(preview, /\.25/);
 });
+
+test("long text with no spaces falls back to a hard cut with real characters", () => {
+  const excerpt = "a".repeat(300);
+  const preview = previewTextFrom(excerpt);
+  assert.equal(preview.length, 160);
+  assert.equal(preview, `${"a".repeat(159)}…`);
+
+  const shortLimit = previewTextFrom("b".repeat(50), 10);
+  assert.equal(shortLimit, `${"b".repeat(9)}…`);
+});
