@@ -305,7 +305,7 @@ At $50, it's a luxury purchase, but the professional-grade formula justifies the
     shortDescription: "Drugstore argan oil treatment that delivers salon-quality shine at an accessible price.",
     fullReview: `OGX Argan Oil of Morocco is the drugstore answer to Moroccanoil, and while it doesn't quite match the original's performance, it comes remarkably close at a fraction of the price. The formula combines argan oil with silk proteins and vitamin E to deliver shine, smoothness, and frizz control.
 
-According to the product description, the formula combines argan oil with silk proteins and vitamin E for shine, smoothness, and frizz control, and is described as absorbing quickly without a greasy residue. The scent is described as warm and pleasant; the editors assess it as lighter than Moroccanoil's signature fragrance.
+According to the product description, the formula combines argan oil with silk proteins and vitamin E for shine, smoothness, and frizz control, and is described as absorbing quickly without a greasy residue. The scent is described as warm and pleasant.
 
 At $13 for a pack of two, the value is exceptional. This is a top budget pick for hair oils and a recommendation for anyone who wants to try an argan oil treatment without committing to a luxury price point.`,
     pros: ["Exceptional value - two bottles for $13", "Absorbs quickly without greasiness", "Genuine shine improvement", "Widely available"],
@@ -534,7 +534,7 @@ At $50, it offers better value than the T3 or ghd while delivering a unique bene
     shortDescription: "Affordable ceramic flat iron with argan oil and keratin-infused plates for shinier, smoother straightening on medium to long hair.",
     fullReview: `Remington Shine Therapy 2 inch Hair Straightener is the kind of value tool that deserves more attention in the flat-iron category. It pairs wide ceramic plates with argan oil, keratin, and micro-conditioner infusion to create smoother glide and a shinier finish than a basic low-cost straightener.
 
-The 2-inch version fills a practical gap for shoppers with medium, long, thick, or wavy hair who want faster passes through larger sections. Based on the maker's specifications, the broader plates are designed to be more efficient for smoothing length and reducing styling time, though the editors assess them as less precise at roots than a 1-inch iron.
+The 2-inch version fills a practical gap for shoppers with medium, long, thick, or wavy hair who want faster passes through larger sections. Based on the maker's specifications, the broader plates are designed to be more efficient for smoothing length and reducing styling time.
 
 The strongest argument for Remington Shine Therapy is the balance of affordability and real performance. Independent editorial testing from Wirecutter praised the Shine Therapy platform for speedy straightening across multiple hair textures. The 450°F maximum temperature gives enough power for coarse or resistant hair, while lower settings make it usable on normal and color-treated strands.
 
@@ -761,7 +761,7 @@ The public Amazon title exactly matches the Rose Gold, one-inch ceramic rotating
     hairTypes: ["dry", "damaged", "color-treated", "curly"],
     shortDescription: "Weekly deep conditioning mask that balances protein and moisture to strengthen dry, damaged, or color-treated hair — vegan and cruelty-free.",
     fullReview: `Briogeo Don't Despair, Repair! Deep Conditioning Mask is a weekly treatment built around a simple but difficult balance: delivering meaningful protein reinforcement without tipping hair into stiffness or brittleness. The formula pairs rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin to address both moisture loss and structural weakness in a single weekly treatment.
-According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin, a combination the editors assess as addressing moisture loss and structural weakness in a weekly treatment.
+According to the product description, the mask has a rich, creamy texture and a light, clean floral scent. The published formula details pair rosehip oil, algae extract, and B-vitamins with hydrolyzed keratin.
 At $39 for 8 oz, it sits in the premium tier but below luxury salon masks. The 97% naturally derived, vegan, and cruelty-free formula makes it one of the few high-performance masks that also satisfies clean-beauty ingredient standards. For dry, damaged, or color-treated hair that needs both protein and moisture, this is a frequently recommended mask.`,
     pros: [
       "Balances protein and moisture — strengthens without stiffness",
@@ -1172,7 +1172,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       imageUrl: "https://m.media-amazon.com/images/I/31AsQn8q0hL._SL500_.jpg",
       amazonImageUrl: "https://m.media-amazon.com/images/I/31AsQn8q0hL._SL500_.jpg",
       hairTypes: ["oily", "normal", "all"],
-      shortDescription: "popular option scalp-refreshing shampoo with Australian tea tree oil, peppermint, and lavender for a deep, invigorating cleanse.",
+      shortDescription: "Scalp-refreshing shampoo with Australian tea tree oil, peppermint, and lavender for a deep, invigorating cleanse.",
       fullReview: `Paul Mitchell Tea Tree Special Shampoo is one of the most iconic scalp-care shampoos on the market — a formula that has been invigorating scalps for decades. The combination of Australian tea tree oil, peppermint, and lavender creates a signature tingle that signals a genuinely deep, refreshing cleanse.
   
   According to the product description, the formula combines Australian tea tree oil, peppermint, and lavender, and is positioned for oily scalps and product buildup.
@@ -1210,7 +1210,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
       imageUrl: "https://m.media-amazon.com/images/I/31+Y7rEXSrL._SL500_.jpg",
       amazonImageUrl: "https://m.media-amazon.com/images/I/31+Y7rEXSrL._SL500_.jpg",
       hairTypes: ["all", "fine", "thick", "color-treated"],
-      shortDescription: "popular option heat protectant spray with ceramic minerals that shields hair from heat damage up to 450°F while adding frizz control and shine.",
+      shortDescription: "Heat protectant spray with ceramic minerals that shields hair from heat damage up to 450°F while adding frizz control and shine.",
       fullReview: `CHI 44 Iron Guard Thermal Protection Spray is a heat protectant spray for all hair types. The ceramic mineral formula creates a protective barrier that shields hair from flat irons, curling irons, and blow dryers up to 450°F.
   
   Based on the maker's specifications, the ceramic mineral formula is described as creating a protective barrier that shields hair from heat styling up to 450°F. The product description states the lightweight spray distributes evenly without residue or heaviness.
@@ -1514,7 +1514,7 @@ At $54.40 for a one-month supply, the cost is the main consideration; VEGAMOUR's
     imageUrl: "https://m.media-amazon.com/images/I/51VS8EfMnDL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/51VS8EfMnDL._SL500_.jpg",
     hairTypes: ["curly", "coily", "dry", "natural"],
-    shortDescription: "popular option deep conditioner with raw honey, jojoba, and olive oils for natural, dry, curly Type 3C–4C hair — delivers intense moisture, easy detangling, and frizz control.",
+    shortDescription: "Deep conditioner with raw honey, jojoba, and olive oils for natural, dry, curly Type 3C–4C hair — delivers intense moisture, easy detangling, and frizz control.",
     fullReview: `tgin Honey Miracle Hair Mask is a popular deep conditioner option for natural hair enthusiasts. The formula combines raw honey, jojoba oil, and olive oil to deliver intense moisture, exceptional slip for detangling, and lasting frizz control for Type 3C through 4C hair.
 
 According to the product description, the formula combines raw honey, jojoba oil, and olive oil to deliver moisture, slip for detangling, and frizz control for Type 3C through 4C hair.
@@ -1584,7 +1584,7 @@ At $279, it's a significant investment, but for those who style their hair daily
     shortDescription: "Budget-friendly spiral wand for tight, defined curls with ceramic coating.",
     fullReview: `The Remington Pro Spiral Curling Wand is the best budget option for those who want tight, defined curls rather than loose waves. The spiral barrel creates uniform, bouncy curls that hold exceptionally well throughout the day — a feat that many more expensive wands struggle to match.
 
-Based on the maker's specifications, the ceramic coating provides even heat distribution, the multiple heat settings from 290°F to 410°F accommodate different hair types, and the heat-up time is 30 seconds; the editors assess that heat-up time as fast for a budget tool.
+Based on the maker's specifications, the ceramic coating provides even heat distribution, the multiple heat settings from 290°F to 410°F accommodate different hair types, and the heat-up time is 30 seconds.
 
 At $25, it's exceptional value. The build quality is adequate rather than premium, but for occasional use or as a travel tool, it's hard to beat.`,
     pros: ["Creates tight, defined curls that hold well","Excellent value at $25","30-second heat-up time","Multiple heat settings"],
@@ -2270,7 +2270,7 @@ At $18 for 20 oz, the value is exceptional — this is one of the most generousl
     shortDescription: "Pomegranate and honey coil sculpting custard specifically formulated for type 4 hair — hydrates, controls frizz, and adds brilliant shine.",
     fullReview: `Mielle Organics Pomegranate & Honey Curl Cream is a coil-sculpting custard designed specifically for type 4 hair — the tightest, most shrinkage-prone curl pattern that many mainstream products fail to address adequately. The formula combines pomegranate extract, honey, and sweet almond oil to hydrate coils, control frizz, and add a brilliant shine that makes tightly coiled hair look its best.
 
-According to the product description, the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair, and the editors assess the custard texture as thicker than most curl creams.
+According to the product description, the formula combines pomegranate extract, honey, and sweet almond oil for type 4 hair.
 
 At $12.45 for 12 oz, it's one of the most affordable dedicated type 4 curl products available. The honey and pomegranate formula provides genuine moisture retention. It is positioned for type 4 hair.`,
     pros: [
@@ -2566,7 +2566,7 @@ At $32 for 3 oz, it's a premium price for a heat protectant, but the dual functi
     imageUrl: "https://m.media-amazon.com/images/I/21dQiVwm6tL._SL500_.jpg",
     amazonImageUrl: "https://m.media-amazon.com/images/I/21dQiVwm6tL._SL500_.jpg",
     hairTypes: ["fine", "normal", "all"],
-    shortDescription: "popular option weightless hair oil for fine to medium hair — positioned for shine and frizz control without weighing hair down.",
+    shortDescription: "Weightless hair oil for fine to medium hair — positioned for shine and frizz control without weighing hair down.",
     fullReview: `VERB Ghost Oil is presented as a weightless fine-hair oil that delivers the shine and frizz-control benefits of a traditional hair oil without the heaviness that makes most oils unsuitable for fine or thin hair.
 
 The product description presents the oil as suitable for fine to medium hair and weightless, with no greasiness or heaviness.
