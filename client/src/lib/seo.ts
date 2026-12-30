@@ -139,27 +139,6 @@ export function buildReviewSchema(review: {
   };
 }
 
-export function buildPersonSchema(author: {
-  name: string;
-  jobTitle: string;
-  url: string;
-  description: string;
-}): object {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: author.name,
-    jobTitle: author.jobTitle,
-    url: author.url,
-    description: author.description,
-    worksFor: {
-      "@type": "Organization",
-      name: "SilkierStrands",
-      url: "https://silkierstrands.com",
-    },
-  };
-}
-
 export function injectStructuredData(data: object, id: string): void {
   const existingScript = document.getElementById(id);
   if (existingScript) existingScript.remove();

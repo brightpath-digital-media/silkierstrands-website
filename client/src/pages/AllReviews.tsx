@@ -214,7 +214,7 @@ export default function AllReviews() {
             className="font-label font-semibold text-xs mb-2"
             style={{ color: "#D4822A", letterSpacing: "0.12em", textTransform: "uppercase" }}
           >
-            Expert Tested
+            Research-Based
           </p>
           <h1
             className="font-display font-bold"

@@ -26,7 +26,7 @@ const config = {
   fromName: "SilkierStrands",
   fromAddress: "hello@silkierstrands.com",
   eyebrow: {
-    review: "New from the lab",
+    review: "New review",
     comparison: "Head to head",
   },
   listName: "SilkierStrands newsletter list",

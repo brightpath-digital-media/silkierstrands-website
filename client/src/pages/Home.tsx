@@ -217,7 +217,7 @@ export default function Home() {
             <hr className="editorial-rule w-16 mb-6 animate-fade-in-up-delay-2" />
             <p className="font-body text-lg leading-relaxed mb-8 animate-fade-in-up-delay-2"
               style={{ color: "#6C6C6C", maxWidth: "420px" }}>
-              We test every product so you don't have to. Expert reviews, honest comparisons, and curated recommendations for every hair type.
+              Research-based reviews built from published specifications and ingredient information — not hands-on testing. Honest comparisons and recommendations for every hair type.
             </p>
             <div className="flex flex-wrap gap-3 animate-fade-in-up-delay-3">
               <Link href="/reviews">
@@ -289,7 +289,7 @@ export default function Home() {
         <div className="container">
           <div className="flex items-end justify-between mb-8">
             <div>
-              <p className="section-label mb-1">Tested & Approved</p>
+              <p className="section-label mb-1">Researched & Selected</p>
               <h2 className="font-display font-bold" style={{ fontSize: "2.2rem", color: "#2C2C2C" }}>
                 Editor's Picks
               </h2>
@@ -356,7 +356,7 @@ export default function Home() {
         <div className="container">
           <div className="flex items-end justify-between mb-8">
             <div>
-              <p className="section-label mb-1">Latest from the Lab</p>
+              <p className="section-label mb-1">Latest Reviews</p>
               <h2 className="font-display font-bold" style={{ fontSize: "2.2rem", color: "#2C2C2C" }}>
                 Recent Reviews
               </h2>

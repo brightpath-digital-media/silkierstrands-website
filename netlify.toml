@@ -56,6 +56,13 @@ to = "/comparison/chi-air-expert-vs-ghd-platinum-plus"
 status = 301
 force = true
 
+# Retired author persona pages: permanently redirect to /about.
+[[redirects]]
+  from = "/author/*"
+  to = "/about"
+  status = 301
+  force = true
+
 # Unknown routes return the static 404 document. Existing prerendered route
 # files and static assets win because this fallback is intentionally not forced.
 [[redirects]]

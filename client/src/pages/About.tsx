@@ -7,8 +7,8 @@ import { updateDocumentMeta } from "@/lib/seo";
 export default function About() {
   useEffect(() => {
     updateDocumentMeta({
-      title: "About SilkierStrands | Expert Hair Product Reviews",
-      description: "SilkierStrands is your trusted source for expert, unbiased hair product reviews and recommendations for women. Learn about our review methodology.",
+      title: "About SilkierStrands | Research-Based Hair Product Reviews",
+      description: "SilkierStrands publishes research-based, unbiased hair product reviews and recommendations for women. Learn about our research methodology.",
       canonical: "https://silkierstrands.com/about",
     });
   }, []);
@@ -24,11 +24,11 @@ export default function About() {
 
         <div className="space-y-6">
           <p className="font-body text-lg leading-relaxed" style={{ color: "#2C2C2C" }}>
-            SilkierStrands was built on a simple belief: every woman deserves honest, expert guidance on the hair products she spends her money on. With thousands of options on the market and marketing claims that often overpromise and underdeliver, finding the right product for your hair type can feel overwhelming.
+            SilkierStrands was built on a simple belief: every woman deserves honest guidance on the hair products she spends her money on. With thousands of options on the market and marketing claims that often overpromise and underdeliver, finding the right product for your hair type can feel overwhelming.
           </p>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            We test every product we review - from drugstore staples to salon-grade formulas - and give you our honest assessment based on real-world results. Our reviews cover shampoos and conditioners, deep conditioning masks, hair serums and oils, and styling tools including hair dryers, flat irons, and curling irons.
+            Our reviews are research-based, not hands-on testing. We work from published specifications and ingredient information to give you a clear, honest assessment of products from drugstore staples to salon-grade formulas. Our reviews cover shampoos and conditioners, deep conditioning masks, hair serums and oils, and styling tools including hair dryers, flat irons, and curling irons.
           </p>
 
           <blockquote className="pull-quote my-8">
@@ -40,11 +40,11 @@ export default function About() {
           </h2>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            Every product we review is tested over a minimum of two weeks of consistent use. We evaluate products across multiple criteria including performance, ingredient quality, value for money, scent, texture, and ease of use. Our ratings reflect the aggregate of these factors weighted by their importance to the target user.
+            Every review compares published specifications and ingredient information. We weigh criteria including formulation, stated performance, value for money, and suitability for the target hair type. Our ratings are editorial judgments drawn from that research, not from first-hand use.
           </p>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            For head-to-head comparisons, we test both products simultaneously on the same hair type to ensure a fair comparison. Our winner recommendations are based on overall performance, value, and suitability for the target hair type - not on price alone.
+            For head-to-head comparisons, we weigh both products' published specs and ingredient information against the same criteria. Our winner recommendations are based on suitability for the target hair type and overall value - not on price alone.
           </p>
 
           <h2 className="font-display font-bold mt-8 mb-4" style={{ fontSize: "1.6rem", color: "#2C2C2C" }}>
@@ -56,7 +56,7 @@ export default function About() {
               SilkierStrands is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. When you click an Amazon link on our site and make a purchase, we may earn a small commission at no additional cost to you.
             </p>
             <p className="font-body leading-relaxed mt-3" style={{ color: "#2C2C2C" }}>
-              Our affiliate relationship with Amazon does not influence our reviews or recommendations. We only recommend products we have tested and genuinely believe are worth your money. Product prices and availability are accurate as of the date of review and are subject to change.
+              Our affiliate relationship with Amazon does not influence our reviews or recommendations. We only recommend products that stand up to our research and appear to be worth your money. Product prices and availability are accurate as of the date of review and are subject to change.
             </p>
           </div>
 

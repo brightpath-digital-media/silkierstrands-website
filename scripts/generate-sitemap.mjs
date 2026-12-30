@@ -17,7 +17,6 @@ const comparisonSlugs = routeData.comparisons.map((comparison) => comparison.slu
 
 const hairTypesSource = readFileSync(resolve(ROOT, "client/src/lib/hairTypes.ts"), "utf-8");
 const hairTypeSlugs = [...hairTypesSource.matchAll(/slug:\s*['"]([^'"]+)['"]/g)].map((match) => match[1]);
-const authorSlugs = ["renata-cole", "jamie-lin"];
 
 const staticPages = [
   { url: "/", priority: "1.0", changefreq: "weekly" },
@@ -45,7 +44,6 @@ function buildSitemapEntry({ url, priority, changefreq, lastmod }) {
 
 const entries = [
   ...staticPages.map((page) => buildSitemapEntry({ ...page, lastmod: TODAY })),
-  ...authorSlugs.map((slug) => buildSitemapEntry({ url: `/author/${slug}`, priority: "0.5", changefreq: "monthly", lastmod: TODAY })),
   ...hairTypeSlugs.map((slug) => buildSitemapEntry({ url: `/hair-type/${slug}`, priority: "0.7", changefreq: "monthly", lastmod: TODAY })),
   ...productSlugs.map((slug) => buildSitemapEntry({ url: `/review/${slug}`, priority: "0.7", changefreq: "monthly", lastmod: TODAY })),
   ...comparisonSlugs.map((slug) => buildSitemapEntry({ url: `/comparison/${slug}`, priority: "0.8", changefreq: "monthly", lastmod: TODAY })),
@@ -59,4 +57,4 @@ ${entries.join("\n")}
 const outputPath = resolve(__dirname, "../client/public/sitemap.xml");
 writeFileSync(outputPath, sitemap, "utf-8");
 console.log(`Sitemap generated: ${outputPath}`);
-console.log(`Static: ${staticPages.length}, Authors: ${authorSlugs.length}, Hair types: ${hairTypeSlugs.length}, Reviews: ${productSlugs.length}, Comparisons: ${comparisonSlugs.length}`);
+console.log(`Static: ${staticPages.length}, Hair types: ${hairTypeSlugs.length}, Reviews: ${productSlugs.length}, Comparisons: ${comparisonSlugs.length}`);
