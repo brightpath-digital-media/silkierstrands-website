@@ -19,17 +19,12 @@ import {
 } from "@/lib/hairTypes";
 import { updateDocumentMeta } from "@/lib/seo";
 import { ArrowRight, CheckCircle, Lightbulb, ChevronRight, SlidersHorizontal, X, Star, Award } from "lucide-react";
-import { categories } from "@/lib/products";
+import { categories, comparisons } from "@/lib/products";
 import { FreshCatalogPrice, VerifiedAmazonCta } from "@/components/ProductCommerce";
 import { getRenderableProductImage } from "@/lib/productImageFreshness";
 
 // Map each hair type to its most relevant head-to-head comparison
 const HAIR_TYPE_FEATURED_COMPARISON: Record<string, { slug: string; title: string; subtitle: string }> = {
-  coarse: {
-    slug: "olaplex-no8-vs-moroccanoil-mask",
-    title: "Olaplex No. 8 vs. Moroccanoil Intense Hydrating Mask",
-    subtitle: "Which deep conditioning mask wins for coarse, resistant hair?",
-  },
   dry: {
     slug: "pureology-hydrate-vs-redken-all-soft",
     title: "Pureology Hydrate vs. Redken All Soft",
@@ -51,7 +46,7 @@ const HAIR_TYPE_FEATURED_COMPARISON: Record<string, { slug: string; title: strin
     subtitle: "Pre-shampoo treatment vs. luxury mask for curly hair.",
   },
   normal: {
-    slug: "moroccanoil-vs-olaplex-no7-oil",
+    slug: "moroccanoil-treatment-vs-olaplex-no7-bonding-oil",
     title: "Moroccanoil Treatment vs. Olaplex No. 7 Bonding Oil",
     subtitle: "Two iconic finishing oils — which is worth it for normal hair?",
   },
@@ -66,6 +61,12 @@ export default function HairTypePage() {
   const { slug } = useParams<{ slug: string }>();
   const hairType = getHairTypeBySlug(slug || "");
   const allMatchingProducts = getProductsForHairType(slug || "");
+  const featuredComparisonEntry = HAIR_TYPE_FEATURED_COMPARISON[slug || ""];
+  // Only link a featured comparison that resolves to a real comparison route.
+  const featuredComparison = featuredComparisonEntry &&
+    comparisons.find((c) => c.slug === featuredComparisonEntry.slug)
+    ? featuredComparisonEntry
+    : undefined;
 
   const [filters, setFilters] = useState<FilterState>(getDefaultFilters());
   const [showMobileFilters, setShowMobileFilters] = useState(false);
@@ -347,8 +348,8 @@ export default function HairTypePage() {
             </div>
 
             {/* Compare These Two CTA */}
-            {HAIR_TYPE_FEATURED_COMPARISON[slug || ""] && (() => {
-              const fc = HAIR_TYPE_FEATURED_COMPARISON[slug || ""];
+            {featuredComparison && (() => {
+              const fc = featuredComparison;
               return (
                 <Link href={`/comparison/${fc.slug}`}>
                   <div

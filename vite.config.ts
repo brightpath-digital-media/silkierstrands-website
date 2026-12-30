@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { defineConfig, type Plugin, type ViteDevServer } from "vite";
 import { vitePluginManusRuntime } from "vite-plugin-manus-runtime";
+import { transformAnalyticsScriptTag } from "./scripts/analytics-script-tag.mjs";
 
 // =============================================================================
 // Manus Debug Collector - Vite Plugin
@@ -203,7 +204,31 @@ function vitePluginStorageProxy(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy()];
+function vitePluginOptionalAnalytics(): Plugin {
+  let env: Record<string, unknown> = { ...process.env };
+  return {
+    name: "optional-analytics-script",
+    configResolved(config) {
+      env = { ...config.env, ...process.env };
+    },
+    transformIndexHtml: {
+      order: "pre",
+      handler(html) {
+        return transformAnalyticsScriptTag(html, env);
+      },
+    },
+  };
+}
+
+const plugins = [
+  react(),
+  tailwindcss(),
+  jsxLocPlugin(),
+  vitePluginManusRuntime(),
+  vitePluginOptionalAnalytics(),
+  vitePluginManusDebugCollector(),
+  vitePluginStorageProxy(),
+];
 
 export default defineConfig({
   plugins,
