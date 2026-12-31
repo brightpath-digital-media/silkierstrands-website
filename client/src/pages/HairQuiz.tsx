@@ -102,7 +102,7 @@ function QuizEmailCapture({ hairTypeLabel, accentColor, hairTypeId }: { hairType
         </div>
         <h3 className="font-display text-2xl font-bold mb-2" style={{ color: "#2C2C2C" }}>You're in!</h3>
         <p className="font-body text-sm mb-5 leading-relaxed" style={{ color: "#6B5B6E", maxWidth: "380px", margin: "0 auto 1.25rem" }}>
-          Your personalised {hairTypeLabel} routine guide is downloading now. Check your inbox for expert tips and product picks curated for your hair type.
+          Your personalised {hairTypeLabel} routine guide is downloading now. Check your inbox for hair care tips and product picks matched to your hair type.
         </p>
         <a
           href={guideUrl}
@@ -134,7 +134,7 @@ function QuizEmailCapture({ hairTypeLabel, accentColor, hairTypeId }: { hairType
         Get Your {hairTypeLabel} Routine Guide
       </h3>
       <p className="font-body text-sm mb-5 leading-relaxed" style={{ color: "#6B5B6E", maxWidth: "420px", margin: "0 auto 1.25rem" }}>
-        Enter your email and we'll send your personalised step-by-step hair routine, ingredient guide, and expert product picks — curated specifically for {hairTypeLabel}.
+        Enter your email and we'll send your personalised step-by-step hair routine, ingredient guide, and product picks — selected for {hairTypeLabel}.
       </p>
       <form onSubmit={handleSubmit} className="max-w-sm mx-auto">
         <div className="flex gap-2">

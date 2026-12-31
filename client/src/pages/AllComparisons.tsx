@@ -141,7 +141,7 @@ export default function AllComparisons() {
   useEffect(() => {
     updateDocumentMeta({
       title: "Hair Product Head-to-Head Comparisons | SilkierStrands",
-      description: "Expert head-to-head comparisons of the best hair products and styling tools. Find out which product wins in each category.",
+      description: "Research-based head-to-head comparisons of hair products and styling tools, built from published specs and ingredient information.",
       canonical: "https://silkierstrands.com/comparisons",
     });
     // Pre-select hair type from saved quiz result

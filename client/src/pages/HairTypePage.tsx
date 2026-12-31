@@ -446,7 +446,7 @@ export default function HairTypePage() {
                   className="font-label font-semibold text-xs"
                   style={{ color: "#D4822A", letterSpacing: "0.12em", textTransform: "uppercase" }}
                 >
-                  Expert Tips for {hairType.name}
+                  Hair Care Tips for {hairType.name}
                 </p>
               </div>
               <ul className="space-y-4">

@@ -161,7 +161,7 @@ const categories = [
   {
     slug: "serums-oils",
     name: "Serums & Oils",
-    description: "Finishing serums, treatment oils, and anti-frizz elixirs reviewed and ranked. Expert picks for shine, smoothness, and frizz control.",
+    description: "Research-based reviews of finishing serums, treatment oils, and anti-frizz elixirs, compared using published specs and ingredient information.",
   },
   {
     slug: "hair-dryers",
@@ -171,12 +171,12 @@ const categories = [
   {
     slug: "flat-irons",
     name: "Flat Irons & Straighteners",
-    description: "Expert reviews of flat irons and hair straighteners across every price point. Find the best flat iron for your hair type.",
+    description: "Research-based reviews of flat irons and hair straighteners across every price point, built from published specs and product details.",
   },
   {
     slug: "curling-irons",
     name: "Curling Irons & Wands",
-    description: "Curling irons, wands, and rotating barrels reviewed and compared. Expert picks for every curl type and hair texture.",
+    description: "Curling irons, wands, and rotating barrels reviewed and compared using published specs and product details for curl types and hair textures.",
   },
 ];
 
@@ -198,7 +198,7 @@ function websiteSchema() {
     "@type": "WebSite",
     name: SITE_NAME,
     url: BASE_URL,
-    description: "Expert hair product reviews and recommendations for women",
+    description: "Research-based hair product reviews and comparisons for women",
     potentialAction: {
       "@type": "SearchAction",
       target: `${BASE_URL}/reviews?q={search_term_string}`,
@@ -443,8 +443,8 @@ let count = 0;
 
 // ─── 1. Homepage ─────────────────────────────────────────────────────────────
 {
-  const title = "SilkierStrands — Expert Hair Product Reviews & Recommendations";
-  const description = "SilkierStrands is your trusted source for expert hair product reviews, head-to-head comparisons, and recommendations for the best shampoos, conditioners, hair masks, serums, and styling tools for women.";
+  const title = "SilkierStrands — Research-Based Hair Product Reviews";
+  const description = "Research-based hair product reviews and head-to-head comparisons of shampoos, conditioners, hair masks, serums, and styling tools for women.";
   writeRoute("/", buildHtml({
     title,
     description,
@@ -460,7 +460,7 @@ let count = 0;
 // ─── 2. /reviews ─────────────────────────────────────────────────────────────
 {
   const title = "All Hair Product Reviews | SilkierStrands";
-  const description = "Browse all expert hair product reviews across shampoos, conditioners, hair masks, serums, hair dryers, flat irons, and curling irons. Filter by price and hair type.";
+  const description = "Browse all research-based hair product reviews across shampoos, conditioners, hair masks, serums, hair dryers, flat irons, and curling irons. Filter by price and hair type.";
   writeRoute("/reviews", buildHtml({
     title,
     description,
@@ -480,7 +480,7 @@ let count = 0;
 // ─── 3. /comparisons ─────────────────────────────────────────────────────────
 {
   const title = "Hair Product Comparisons | SilkierStrands";
-  const description = "Expert head-to-head comparisons of the best hair products and styling tools. Find out which shampoo, conditioner, hair mask, serum, or styling tool wins.";
+  const description = "Research-based head-to-head comparisons of hair products and styling tools, built from published specs and ingredient information.";
   writeRoute("/comparisons", buildHtml({
     title,
     description,
@@ -499,7 +499,7 @@ let count = 0;
 
 // ─── 4. /about ───────────────────────────────────────────────────────────────
 {
-  const title = "About SilkierStrands | Expert Hair Reviews";
+  const title = "About SilkierStrands | Research-Based Hair Reviews";
   const description = "SilkierStrands publishes research-based, unbiased hair product reviews for women. Learn about our research methodology using published specs and ingredient information.";
   writeRoute("/about", buildHtml({
     title,

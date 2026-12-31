@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // SilkierStrands.com — Research Claims Validator
-// Scans built visible HTML text for unsupported first-hand testing claims and
-// retired pen-name reviewers. NON-ENFORCED: intentionally not part of the build
-// command; run manually with `node scripts/validate-research-claims.mjs`.
+// Scans built visible HTML text for unsupported first-hand testing claims,
+// expert-review/testing claims, and retired pen-name reviewers. ENFORCED: run
+// by the Netlify build command after prerendering; run manually with
+// `node scripts/validate-research-claims.mjs`.
 //
 // The honest negation "not hands-on testing" is allowed and must pass.
 // Usage: node scripts/validate-research-claims.mjs [dist-dir]
@@ -53,6 +54,9 @@ const NEGATABLE_PATTERNS = [
   { label: "owner reviews", regex: /\bowner\s+reviews?\b/gi },
   { label: "owner reports", regex: /\bowner\s+reports?\b/gi },
   { label: "owner experiences", regex: /\bowner\s+experiences?\b/gi },
+  { label: "expert-tested", regex: /\bexpert[-\s]+tested\b/gi },
+  { label: "expert reviews", regex: /\bexpert[-\s]+reviews\b/gi },
+  { label: "expert picks", regex: /\bexpert[-\s]+picks\b/gi },
 ];
 
 const NAME_PATTERNS = [
@@ -154,13 +158,8 @@ export function findResearchClaimViolations(rawText) {
   return violations;
 }
 
-export function htmlToVisibleText(html) {
-  return String(html ?? "")
-    .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
-    .replace(/<template\b[\s\S]*?<\/template>/gi, " ")
-    .replace(/<!--[\s\S]*?-->/g, " ")
-    .replace(/<[^>]+>/g, " ")
+function decodeEntities(text) {
+  return String(text ?? "")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
     .replace(/&lt;/gi, "<")
@@ -168,9 +167,32 @@ export function htmlToVisibleText(html) {
     .replace(/&quot;/gi, '"')
     .replace(/&#39;|&apos;/gi, "'")
     .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
-    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)))
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)));
+}
+
+export function htmlToVisibleText(html) {
+  return decodeEntities(
+    String(html ?? "")
+      .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
+      .replace(/<style\b[\s\S]*?<\/style>/gi, " ")
+      .replace(/<template\b[\s\S]*?<\/template>/gi, " ")
+      .replace(/<!--[\s\S]*?-->/g, " ")
+      .replace(/<[^>]+>/g, " ")
+  )
     .replace(/\s+/g, " ")
     .trim();
+}
+
+export function htmlToMetaText(html) {
+  const source = String(html ?? "");
+  const parts = [];
+  for (const match of source.matchAll(/<title\b[^>]*>([\s\S]*?)<\/title>/gi)) {
+    parts.push(match[1]);
+  }
+  for (const match of source.matchAll(/<meta\b[^>]*\bcontent\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) {
+    parts.push(match[1] ?? match[2] ?? "");
+  }
+  return decodeEntities(parts.join(" ")).replace(/\s+/g, " ").trim();
 }
 
 function collectHtmlFiles(dir) {
@@ -189,9 +211,12 @@ export function scanDirectory(dir) {
   if (!existsSync(dir)) return { findings, filesScanned: 0 };
   const files = collectHtmlFiles(dir);
   for (const file of files) {
-    const visible = htmlToVisibleText(readFileSync(file, "utf8"));
-    for (const violation of findResearchClaimViolations(visible)) {
-      findings.push({ file, ...violation });
+    const html = readFileSync(file, "utf8");
+    const texts = [htmlToVisibleText(html), htmlToMetaText(html)];
+    for (const text of texts) {
+      for (const violation of findResearchClaimViolations(text)) {
+        findings.push({ file, ...violation });
+      }
     }
   }
   return { findings, filesScanned: files.length };
@@ -214,7 +239,7 @@ function main() {
     process.exitCode = 1;
     return;
   }
-  console.log(`Research claims gate passed: ${filesScanned} HTML file(s) contain no unsupported testing claims or retired reviewer names.`);
+  console.log(`Research claims gate passed: ${filesScanned} HTML file(s) contain no unsupported testing or expert claims or retired reviewer names.`);
 }
 
 const isMain = process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));

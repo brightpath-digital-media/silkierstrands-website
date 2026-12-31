@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
-import { findResearchClaimViolations, htmlToVisibleText } from "./validate-research-claims.mjs";
+import { findResearchClaimViolations, htmlToMetaText, htmlToVisibleText } from "./validate-research-claims.mjs";
 
 // Case 1: prohibited phrases must fail.
 const prohibited = [
@@ -54,6 +54,12 @@ const prohibited = [
   ["4.6/10 rating", "star rating"],
   ["1.5/10 stars", "star rating"],
   ["Customer score: 1.5/10", "star rating"],
+  ["Expert-tested formula for every hair type.", "expert-tested"],
+  ["Expert tested on all hair types.", "expert-tested"],
+  ["Our expert reviews cover every shampoo.", "expert reviews"],
+  ["Expert reviews of flat irons.", "expert reviews"],
+  ["Expert picks for curly hair.", "expert picks"],
+  ["Expert picks for every hair texture.", "expert picks"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -68,6 +74,15 @@ for (const [text, expectedPhrase] of prohibited) {
 const visible = htmlToVisibleText('<html><head><style>.we test{}</style><script>var x = "We tested it";</script></head><body><p>We test every product.</p></body></html>');
 assert.ok(!visible.includes("We tested it"), "script text should not be treated as visible");
 assert.ok(findResearchClaimViolations(visible).some((v) => v.phrase === "we test"), "visible HTML text should fail");
+
+// Metadata (title and meta content) is scanned too, since meta descriptions are
+// not part of the visible text.
+const metaHtml = '<html><head><title>Expert reviews of flat irons</title><meta name="description" content="Expert picks for every hair type." /></head><body><p>Clean research-based copy.</p></body></html>';
+const metaText = htmlToMetaText(metaHtml);
+assert.ok(metaText.includes("Expert reviews of flat irons"), "title text should be scanned");
+assert.ok(findResearchClaimViolations(metaText).some((v) => v.phrase === "expert reviews"), "meta title should fail");
+assert.ok(findResearchClaimViolations(metaText).some((v) => v.phrase === "expert picks"), "meta description should fail");
+assert.ok(!htmlToVisibleText(metaHtml).includes("Expert picks"), "meta description content is not visible text");
 
 // Case 2: the honest negation must pass.
 const allowed = [
@@ -93,6 +108,9 @@ const allowed = [
   "Do not claim 4.6/5, 4.8 / 5 stars, 45,000 five-star reviews, thousands of reviews, or thousands of 5-star reviews.",
   "Do not claim 4.6/5, 1.5/10 stars, 45,000+ verified reviews, 45,000 global ratings, 1000s of reviews, five-star reviews, or 4.6 out of five.",
   "Do not claim 118% more shine, 93% less frizz, 45,000+ Amazon customer reviews, 45K reviews, rated 4.6 out of 5, lab tested, clinically shown, Proven results, No sulfates, clinically proven shine, never frizzy, or clinically proven oil.",
+  "Our reviews are research-based, not expert-tested.",
+  "We do not publish expert reviews, expert picks, or expert-tested claims.",
+  "CHI Air Expert Classic Tourmaline Ceramic Flat Iron",
 ];
 
 for (const text of allowed) {
