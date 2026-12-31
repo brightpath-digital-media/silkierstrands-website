@@ -113,7 +113,7 @@ export default function AllReviews() {
     updateDocumentMeta({
       title: "All Hair Product Reviews | SilkierStrands",
       description:
-        "Browse all expert hair product reviews across shampoos, conditioners, hair masks, serums, hair dryers, flat irons, and curling irons. Filter by price and hair type.",
+        "Browse all research-based hair product reviews across shampoos, conditioners, hair masks, serums, hair dryers, flat irons, and curling irons. Filter by price and hair type.",
       canonical: "https://silkierstrands.com/reviews",
     });
   }, []);

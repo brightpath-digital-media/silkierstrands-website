@@ -165,7 +165,7 @@ export default function NewsletterSignup({
               color: "#FDF6EE",
             }}
           >
-            Get Expert Hair Tips
+            Get Hair Care Tips
             <br />
             <span style={{ color: "#F2C4CE" }}>Delivered Weekly</span>
           </h2>
@@ -174,7 +174,7 @@ export default function NewsletterSignup({
             style={{ color: "rgba(253,246,238,0.8)" }}
           >
             Join thousands of women who receive our curated product reviews,
-            exclusive deals, and expert styling advice every week.
+            exclusive deals, and hair care tips every week.
           </p>
           <div className="max-w-md mx-auto">{form}</div>
         </div>

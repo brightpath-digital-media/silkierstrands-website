@@ -16,6 +16,7 @@
     "validate-crawlability": "node scripts/validate-crawlability.mjs",
     "validate-forms": "node scripts/validate-forms.mjs",
     "validate-affiliate-disclosure": "node scripts/validate-affiliate-disclosure.mjs",
+    "validate-research-claims": "node scripts/validate-research-claims.mjs",
     "format": "prettier --write ."
   },
   "dependencies": {

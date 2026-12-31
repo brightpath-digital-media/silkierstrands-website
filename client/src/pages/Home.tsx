@@ -187,8 +187,8 @@ function QuizCtaSection() {
 export default function Home() {
   useEffect(() => {
     updateDocumentMeta({
-      title: "SilkierStrands - Expert Hair Product Reviews & Recommendations",
-      description: "Expert hair product reviews, head-to-head comparisons, and recommendations for the best shampoos, conditioners, hair masks, serums, and styling tools for women.",
+      title: "SilkierStrands - Research-Based Hair Product Reviews",
+      description: "Research-based hair product reviews and head-to-head comparisons of shampoos, conditioners, hair masks, serums, and styling tools for women.",
       keywords: "hair product reviews, best shampoo, best conditioner, hair mask, hair serum, hair dryer reviews, flat iron, curling iron, hair care women",
       canonical: "https://silkierstrands.com/",
       ogImage: HERO_IMAGE,
