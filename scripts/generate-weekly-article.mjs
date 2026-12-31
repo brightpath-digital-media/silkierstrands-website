@@ -10,9 +10,9 @@ import { promisify } from "node:util";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import Anthropic from "@anthropic-ai/sdk";
 import { stripJsonFence } from "./strip-json-fence.mjs";
 import { CONTENT_BATCH_SCHEMA, validateContentBatch } from "./content-record-schema.mjs";
+import { findResearchClaimViolations } from "./validate-research-claims.mjs";
 
 const execFile = promisify(execFileCallback);
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -184,7 +184,7 @@ async function latestShadowTelemetry() {
   return null;
 }
 
-function requestObject({ houseStyle, siteProfile, notebook, topic, index }) {
+export function requestObject({ houseStyle, siteProfile, notebook, topic, index }) {
   return {
     model: "claude-sonnet-5",
     system: [
@@ -203,6 +203,7 @@ function requestObject({ houseStyle, siteProfile, notebook, topic, index }) {
         "Never cite a marketplace or retailer product listing (amazon.*, walmart.com, target.com, ebay.*, sleekshop.com and similar) as a source; cite the brand, an ingredient database, a publication, or a study instead. Marketplace links are affiliate destinations, not references.",
         "Forbid any first-hand testing claim: never say or imply that we test, tested, tried, used, bought, or reviewed a product in person, and never invent testing periods, measurements, or results. Reviews are research-based only.",
         "Forbid any named reviewer or byline: never attribute content to an individual person, pen name, or persona. Attribute all content to the SilkierStrands Editorial Team (an organization), or omit personal attribution.",
+        "Forbid any popularity or social-proof claim: never write 'trusted by' followed by a number or quantity (for example 'Trusted by 12,400+ women' or 'Trusted by thousands of shoppers'), never write 'join thousands' or 'join millions' (for example 'Join thousands of women'), and never invent audience, subscriber, customer, or member counts.",
         "Return exactly this JSON schema:",
         JSON.stringify(CONTENT_BATCH_SCHEMA),
         "Published article index and internal-link targets:",
@@ -243,10 +244,13 @@ function preflightFederatedIdentity() {
 
 async function generateWithClaudeSdk(request) {
   preflightFederatedIdentity();
-  // With no apiKey or authToken supplied, the official SDK resolves WIF from
-  // ANTHROPIC_* federation environment variables and the OIDC token file.
-  // Retries are disabled: expired identity, exchange, API, rate-limit, and
-  // timeout failures remain visible rather than becoming a second article run.
+  // Loaded lazily so the prompt and claim-gate helpers can be imported offline
+  // without the SDK installed. With no apiKey or authToken supplied, the
+  // official SDK resolves WIF from ANTHROPIC_* federation environment variables
+  // and the OIDC token file. Retries are disabled: expired identity, exchange,
+  // API, rate-limit, and timeout failures remain visible rather than becoming a
+  // second article run.
+  const { default: Anthropic } = await import("@anthropic-ai/sdk");
   const client = new Anthropic({ maxRetries: 0, timeout: MAX_TIMEOUT_MS });
   try {
     // 8 web searches spend output budget inside the tool loop (run 35168959833: 24,204
@@ -278,6 +282,21 @@ function extractOutput(response) {
   const text = (response.content || []).filter((block) => block.type === "text").map((block) => block.text).join("\n").trim();
   if (!text) fail("Claude response contained no text JSON payload");
   return text;
+}
+
+function collectStringValues(value, out = []) {
+  if (typeof value === "string") out.push(value);
+  else if (Array.isArray(value)) for (const item of value) collectStringValues(item, out);
+  else if (value && typeof value === "object") for (const item of Object.values(value)) collectStringValues(item, out);
+  return out;
+}
+
+export function assertGeneratedTextClean(generatedText) {
+  const violations = findResearchClaimViolations(generatedText);
+  if (violations.length > 0) {
+    const details = violations.map((violation) => `"${violation.phrase}" — ${violation.excerpt}`).join("; ");
+    fail(`Generated content claim gate failed: ${violations.length} prohibited claim(s) in generated text: ${details}`);
+  }
 }
 
 function apiUsage(response) {
@@ -369,10 +388,14 @@ async function main() {
       fail(`Claude stopped early: stop_reason=${response.stop_reason} (output_tokens=${response?.usage?.output_tokens}); a truncated response is not a schema failure`);
     }
     const rawOutput = extractOutput(response);
+    // Claim gate runs on the generated text before anything is written, so a
+    // failed generation leaves no raw or canonical output behind.
+    assertGeneratedTextClean(rawOutput);
     mkdirSync(dirname(RAW_OUTPUT_PATH), { recursive: true });
     writeFileSync(RAW_OUTPUT_PATH, `${rawOutput}\n`, "utf8");
     let batch;
     try { batch = JSON.parse(stripJsonFence(rawOutput)); } catch (error) { fail(`Schema gate: Claude output is not valid JSON: ${error.message}`); }
+    assertGeneratedTextClean(collectStringValues(batch).join("\n"));
     // An untagged marketplace URL compiled into the bundle fails the rendered-anchor gate
     // (run 35168694541: an Amazon listing was cited as a source). Citations are references,
     // never affiliate destinations, so marketplace hosts are dropped here regardless of the prompt.
@@ -451,4 +474,5 @@ async function main() {
   }
 }
 
-main();
+const isMain = process.argv[1] && resolve(process.argv[1]) === resolve(fileURLToPath(import.meta.url));
+if (isMain) main();
