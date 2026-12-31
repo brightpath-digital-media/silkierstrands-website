@@ -57,6 +57,8 @@ const NEGATABLE_PATTERNS = [
   { label: "expert-tested", regex: /\bexpert[-\s]+tested\b/gi },
   { label: "expert reviews", regex: /\bexpert[-\s]+reviews\b/gi },
   { label: "expert picks", regex: /\bexpert[-\s]+picks\b/gi },
+  { label: "trusted by count", regex: /\btrusted\s+by\s+(?:over\s+|more\s+than\s+|nearly\s+)?(?:\d[\d,]*(?:\.\d+)?\s*[kKmM]?\+?(?![a-zA-Z])|(?:hundreds|thousands|millions|tens\s+of\s+thousands)\b)/gi },
+  { label: "join thousands/millions", regex: /\bjoin\s+(?:over\s+|more\s+than\s+|nearly\s+)?(?:\d[\d,]*(?:\.\d+)?\s*[kKmM]?\+?(?![a-zA-Z])|(?:hundreds|thousands|millions|tens\s+of\s+thousands)\b)/gi },
 ];
 
 const NAME_PATTERNS = [

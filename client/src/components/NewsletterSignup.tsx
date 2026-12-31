@@ -173,8 +173,8 @@ export default function NewsletterSignup({
             className="text-lg mb-8 max-w-xl mx-auto"
             style={{ color: "rgba(253,246,238,0.8)" }}
           >
-            Join thousands of women who receive our curated product reviews,
-            exclusive deals, and hair care tips every week.
+            Receive our curated product reviews, deal roundups, and styling
+            guidance every week.
           </p>
           <div className="max-w-md mx-auto">{form}</div>
         </div>

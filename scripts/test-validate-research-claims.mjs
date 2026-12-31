@@ -60,6 +60,15 @@ const prohibited = [
   ["Expert reviews of flat irons.", "expert reviews"],
   ["Expert picks for curly hair.", "expert picks"],
   ["Expert picks for every hair texture.", "expert picks"],
+  ["Trusted by 12,400+ women who found their perfect hair routine", "trusted by count"],
+  ["Trusted by 500 customers.", "trusted by count"],
+  ["Trusted by 2.5k readers.", "trusted by count"],
+  ["Trusted by thousands of shoppers.", "trusted by count"],
+  ["Trusted by millions.", "trusted by count"],
+  ["Join thousands of women who receive our newsletter.", "join thousands/millions"],
+  ["Join millions of readers.", "join thousands/millions"],
+  ["Join 12,400+ women today.", "join thousands/millions"],
+  ["Join over 50,000 subscribers.", "join thousands/millions"],
 ];
 
 for (const [text, expectedPhrase] of prohibited) {
@@ -111,6 +120,12 @@ const allowed = [
   "Our reviews are research-based, not expert-tested.",
   "We do not publish expert reviews, expert picks, or expert-tested claims.",
   "CHI Air Expert Classic Tourmaline Ceramic Flat Iron",
+  "Trusted by stylists worldwide for decades.",
+  "Trusted by salon professionals.",
+  "Join the Community",
+  "Join us for weekly hair tips.",
+  "Receive our curated product reviews every week.",
+  "Do not claim 'trusted by 12,400+ women' or 'join thousands of women'.",
 ];
 
 for (const text of allowed) {
