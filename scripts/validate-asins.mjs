@@ -103,13 +103,16 @@ function titleMatches(expected, amazonTitle) {
   return { matches: overlap >= MATCH_THRESHOLD && shared.length >= requiredShared, score: overlap };
 }
 
+// The one module that may build a search URL; it does so only while content-policy amazonSearchLinks is on.
+const SEARCH_LINK_BUILDER = join(REPO_ROOT, "client", "src", "lib", "linkChoice.ts");
+
 function findAmazonSearchUrls(root) {
   const hits = [];
   for (const entry of readdirSync(root)) {
     const path = join(root, entry);
     const stat = statSync(path);
     if (stat.isDirectory()) hits.push(...findAmazonSearchUrls(path));
-    else if (/\.(?:ts|tsx|js|jsx|html)$/i.test(entry) && /amazon\.com\/s\?/i.test(readFileSync(path, "utf-8"))) hits.push(path);
+    else if (path !== SEARCH_LINK_BUILDER && /\.(?:ts|tsx|js|jsx|html)$/i.test(entry) && /amazon\.com\/s\?/i.test(readFileSync(path, "utf-8"))) hits.push(path);
   }
   return hits;
 }

@@ -2,6 +2,8 @@
 // Amazon Affiliate Tag: silkierstrands-20
 // All Amazon links use format: https://www.amazon.com/dp/{ASIN}?tag=silkierstrands-20
 
+import type { SourceRecord } from "./linkChoice";
+
 export const AFFILIATE_TAG = "silkierstrands-20";
 
 export function amazonLink(asin: string): string {
@@ -15,6 +17,8 @@ export interface ContentCitation {
 }
 
 export interface Product {
+  /** Set only on maker-sourced records (asin stays ""). See lib/linkChoice.ts. */
+  sourceRecord?: SourceRecord;
   id: string;
   name: string;
   brand: string;

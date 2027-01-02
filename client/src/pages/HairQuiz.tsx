@@ -503,7 +503,7 @@ function QuizProductCard({ product }: { product: typeof allProducts[0] }) {
         <p className="font-body text-sm mb-3 flex-1 leading-relaxed" style={{ color: "#6B5B6E" }}>
           {product.shortDescription}
         </p>
-        <div className="flex items-center gap-1 mb-3">
+        {!product.sourceRecord && <div className="flex items-center gap-1 mb-3">
           {[1,2,3,4,5].map((s) => (
             <Star
               key={s}
@@ -515,7 +515,7 @@ function QuizProductCard({ product }: { product: typeof allProducts[0] }) {
           <span className="font-body text-xs ml-1" style={{ color: "#9A7A8A" }}>
             {product.rating || "4.5"}
           </span>
-        </div>
+        </div>}
         <div className="flex gap-2">
           <VerifiedAmazonCta product={product} label="Check Price on Amazon" compact className="flex-1" />
           <Link

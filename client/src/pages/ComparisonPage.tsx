@@ -7,7 +7,7 @@ import SiteLayout from "@/components/SiteLayout";
 import { comparisons, getProductById, amazonLink } from "@/lib/products";
 import { updateDocumentMeta, injectStructuredData } from "@/lib/seo";
 import { QUIZ_RESULT_KEY } from "@/pages/HairQuiz";
-import { ProductComparisonTable, VerifiedAmazonCta, FreshCatalogPrice, catalogIsFresh } from "@/components/ProductCommerce";
+import { ProductComparisonTable, VerifiedAmazonCta, FreshCatalogPrice, catalogIsFresh, noneEarns } from "@/components/ProductCommerce";
 import { commerceComparisonFaqSchema, commerceItemListSchema } from "@/lib/commerceSeo";
 import { getRenderableProductImage } from "@/lib/productImageFreshness";
 
@@ -273,7 +273,7 @@ export default function ComparisonPage() {
           </span>
           <span style={{ color: "#E8DDD0" }}>|</span>
           <time dateTime={comparison.publishDate} className="font-body text-xs" style={{ color: "#6C6C6C" }}>
-            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
           </time>
           <span style={{ color: "#E8DDD0" }}>|</span>
           <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
@@ -311,7 +311,7 @@ export default function ComparisonPage() {
                   <h3 className="font-display font-bold mb-2 leading-snug" style={{ fontSize: "1.1rem", color: "#2C2C2C" }}>
                     {product.name}
                   </h3>
-                  <div className="mt-3 mb-4"><FreshCatalogPrice product={product} className="text-xl" />{(!catalogIsFresh(product) || Number(product.price) <= 0) && <p className="font-body text-xs" style={{ color: "#8C8C8C" }}>See price on Amazon</p>}</div>
+                  <div className="mt-3 mb-4"><FreshCatalogPrice product={product} className="text-xl" />{!product.sourceRecord && (!catalogIsFresh(product) || Number(product.price) <= 0) && <p className="font-body text-xs" style={{ color: "#8C8C8C" }}>See price on Amazon</p>}</div>
                   <div className="space-y-1 mb-4">
                     {product.pros.slice(0, 3).map((pro, i) => (
                       <div key={i} className="flex items-start gap-2">
@@ -356,7 +356,7 @@ export default function ComparisonPage() {
             <div key={product.id} className="p-4 rounded-sm border" style={{ borderColor: "#E8DDD0" }}>
               <p className="section-label text-xs mb-1">{i === 0 ? "🏆 Winner" : "Runner-Up"}</p>
               <p className="font-body font-semibold text-sm mb-2" style={{ color: "#2C2C2C" }}>{product.name}</p>
-              <div className="mb-3"><FreshCatalogPrice product={product} />{(!catalogIsFresh(product) || Number(product.price) <= 0) && <span className="font-body text-xs" style={{ color: "#8C8C8C" }}>See price on Amazon</span>}</div>
+              <div className="mb-3"><FreshCatalogPrice product={product} />{!product.sourceRecord && (!catalogIsFresh(product) || Number(product.price) <= 0) && <span className="font-body text-xs" style={{ color: "#8C8C8C" }}>See price on Amazon</span>}</div>
               <div className="flex gap-2">
                 <Link href={`/review/${product.slug}`}>
                   <button className="btn-primary text-xs py-2 px-3 rounded-sm">Review</button>
@@ -370,9 +370,9 @@ export default function ComparisonPage() {
         <p className="font-body text-xs mt-6" style={{ color: "#B8A99A" }}>
           Reviewed by the SilkierStrands Editorial Team ·{" "}
           <time dateTime={comparison.publishDate}>
-            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
           </time>{" "}
-          · Prices subject to change. Amazon affiliate links - we earn a commission at no extra cost to you. ·{" "}
+          · {noneEarns([product1, product2]) ? "Product details come from each maker's website. The links go to the makers and earn us nothing." : "Prices subject to change. Amazon affiliate links - we earn a commission at no extra cost to you."} ·{" "}
           <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
         </p>
         <div className="fixed inset-x-0 bottom-0 z-40 p-3 md:hidden" style={{ background: "rgba(255,252,248,0.97)", borderTop: "1px solid #E8DDD0" }}>

@@ -84,8 +84,8 @@ function extractProducts(src) {
       categorySlug: lastMatch(lookback, /categorySlug:\s*"([^"]+)"/g),
       publishDate: lastMatch(lookback, /publishDate:\s*"([^"]+)"/g),
       rating: parseFloat(lastMatch(lookback, /rating:\s*([\d.]+)/g) || "0"),
-      imageUrl: lastMatch(lookback, /imageUrl:\s*"([^"]+)"/g),
-      asin: lastMatch(lookback, /asin:\s*"([^"]+)"/g),
+      imageUrl: lastMatch(lookback, /imageUrl:\s*"([^"]*)"/g),
+      asin: lastMatch(lookback, /asin:\s*"([^"]*)"/g),
     });
   }
   return products;
