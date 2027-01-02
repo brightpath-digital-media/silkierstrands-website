@@ -202,7 +202,7 @@ The conditioner is particularly noteworthy - it's lightweight enough for fine ha
 // ============================================================
 const hairMaskProducts: Product[] = [
       {
-    id: "itsa10-miracle-leave-in-product",
+    id: "itsa10-miracle-hair-mask",
     name: "It's a 10 Miracle Hair Mask 8oz",
     brand: "It's a 10",
     asin: "B005IEK634",
@@ -2328,7 +2328,7 @@ At $17 for 4 oz, it's a mid-range investment, but its multi-tasking nature means
     slug: "itsa10-miracle-leave-in-product-review",
   },
   {
-    id: "moroccanoil-treatment-original",
+    id: "moroccanoil-treatment-original-1-7oz",
     name: "Moroccanoil Treatment, 1.7 Fl. Oz.",
     brand: "Moroccanoil",
     asin: "B003L3OQ76",
