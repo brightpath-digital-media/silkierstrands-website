@@ -167,14 +167,13 @@ export default function NewsletterSignup({
           >
             Get Hair Care Tips
             <br />
-            <span style={{ color: "#F2C4CE" }}>Delivered Weekly</span>
+            <span style={{ color: "#F2C4CE" }}>In Your Inbox</span>
           </h2>
           <p
             className="text-lg mb-8 max-w-xl mx-auto"
             style={{ color: "rgba(253,246,238,0.8)" }}
           >
-            Receive our curated product reviews, deal roundups, and styling
-            guidance every week.
+            Get product reviews and styling guidance by email.
           </p>
           <div className="max-w-md mx-auto">{form}</div>
         </div>
@@ -195,7 +194,7 @@ export default function NewsletterSignup({
           className="text-sm mb-4 leading-relaxed"
           style={{ color: "rgba(253,246,238,0.7)" }}
         >
-          New reviews every Monday. No spam, ever.
+          New reviews by email. No spam, ever.
         </p>
         {form}
       </div>
@@ -214,7 +213,7 @@ export default function NewsletterSignup({
         Stay Updated
       </p>
       <p className="text-sm mb-4 leading-relaxed" style={{ color: "#4A4A4A" }}>
-        Get new reviews and comparisons in your inbox every Monday.
+        Get new reviews and comparisons in your inbox.
       </p>
       {form}
     </div>
