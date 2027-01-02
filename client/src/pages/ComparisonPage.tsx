@@ -273,7 +273,7 @@ export default function ComparisonPage() {
           </span>
           <span style={{ color: "#E8DDD0" }}>|</span>
           <time dateTime={comparison.publishDate} className="font-body text-xs" style={{ color: "#6C6C6C" }}>
-            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
           </time>
           <span style={{ color: "#E8DDD0" }}>|</span>
           <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
@@ -370,7 +370,7 @@ export default function ComparisonPage() {
         <p className="font-body text-xs mt-6" style={{ color: "#B8A99A" }}>
           Reviewed by the SilkierStrands Editorial Team ·{" "}
           <time dateTime={comparison.publishDate}>
-            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+            Last updated {new Date(comparison.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
           </time>{" "}
           · {noneEarns([product1, product2]) ? "Product details come from each maker's website. The links go to the makers and earn us nothing." : "Prices subject to change. Amazon affiliate links - we earn a commission at no extra cost to you."} ·{" "}
           <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
