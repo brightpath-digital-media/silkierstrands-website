@@ -616,8 +616,7 @@ export const allProducts: Product[] = [
     "imageUrl": "",
     "amazonImageUrl": "",
     "hairTypes": [
-      "fine",
-      "normal"
+      "fine"
     ],
     "shortDescription": "A mist that Verb describes as a weightless heat protectant for fine hair, applied to dry hair.",
     "fullReview": "Verb describes Ghost Heat Defense Spray as a weightless heat protectant for fine hair and lists it for fine to medium hair. It goes on dry hair before heat styling, sprayed from 6 to 8 inches away.\n\nVerb states protection up to 450°F (232°C) and highlights moringa oil, green tea extract and vegan proteins. The size listed on Verb's page is 5.5 oz.\n\nThis summary is based on Verb's own product page. We have not used the product.",
@@ -717,9 +716,7 @@ export const allProducts: Product[] = [
     "categorySlug": "serums-oils",
     "imageUrl": "",
     "amazonImageUrl": "",
-    "hairTypes": [
-      "all"
-    ],
+    "hairTypes": [],
     "shortDescription": "A spray that Kenra directs you to apply to damp hair before blow-drying.",
     "fullReview": "Kenra Blow-Dry Spray is applied to damp hair in sections, combed through and then blow-dried. Kenra states heat protection up to 450°F (232°C) and says the lightweight formula detangles, smooths and softens.\n\nKenra lists 1.7, 3.4 and 6.8 fl oz sizes.\n\nThis summary is based on Kenra's own product page. We have not used the product.",
     "pros": [
@@ -3001,8 +2998,7 @@ export const comparisons: Comparison[] = [
     "publishDate": "2027-01-02",
     "slug": "verb-ghost-heat-defense-spray-vs-kenra-blow-dry-spray",
     "hairTypes": [
-      "fine",
-      "normal"
+      "fine"
     ],
     "citations": [
       {
