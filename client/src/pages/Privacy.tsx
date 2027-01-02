@@ -17,7 +17,6 @@ const SECTIONS: { title: string; paragraphs: string[] }[] = [
     paragraphs: [
       "The site uses Google Analytics. It records page views and these actions: clicking a product buy link (the product name and link address), finishing the hair quiz (the hair type result), and signing up from the quiz result (the hair type). Google Analytics uses cookies.",
       "Google Analytics also records some actions automatically: scrolling, clicks on links to other sites, file downloads, interactions with forms, video activity, and searches on the site.",
-      "Google Analytics is also set to automatically collect contact details it finds on a page, including what you type into a form, such as an email address, phone number or street address. This means information you type into forms on this site may also reach Google, usually in hashed (scrambled) form.",
       "The site also loads the Ahrefs Web Analytics script, which sends information about your visit to Ahrefs.",
     ],
   },
