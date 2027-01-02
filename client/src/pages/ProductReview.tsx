@@ -7,7 +7,7 @@ import { QUIZ_RESULT_KEY } from "./HairQuiz";
 import SiteLayout from "@/components/SiteLayout";
 import { allProducts, amazonLink, getProductsByCategory, getComparisonsForProduct } from "@/lib/products";
 import { updateDocumentMeta, buildReviewSchema, injectStructuredData } from "@/lib/seo";
-import { FreshCatalogPrice, VerifiedAmazonCta, catalogIsFresh } from "@/components/ProductCommerce";
+import { FreshCatalogPrice, VerifiedAmazonCta, catalogIsFresh, noneEarns } from "@/components/ProductCommerce";
 import { commerceFaqSchema, commerceItemListSchema, editorialProductSchema } from "@/lib/commerceSeo";
 import { getHairTypeBySlug } from "@/lib/hairTypes";
 import UserReviewSection from "@/components/UserReviewSection";
@@ -241,7 +241,7 @@ export default function ProductReview() {
               )}
               <div className="mb-3"><FreshCatalogPrice product={product} className="text-2xl" />{!product.sourceRecord && (!catalogIsFresh(product) || Number(product.price) <= 0 || product.successorAsin || product.affiliateAvailable === false) && <p className="font-body text-xs" style={{ color: "#B8A99A" }}>{product.affiliateAvailable === false ? "Not linked" : product.successorAsin ? "Current successor available on Amazon" : "See price on Amazon"}</p>}</div>
               <VerifiedAmazonCta product={product} label="Check Price on Amazon" className="w-full mt-4" />
-              {product.affiliateAvailable !== false && <p className="font-body text-xs text-center mt-2" style={{ color: "#B8A99A" }}>
+              {product.affiliateAvailable !== false && !noneEarns([product]) && <p className="font-body text-xs text-center mt-2" style={{ color: "#B8A99A" }}>
                 Affiliate link - we earn a commission at no extra cost to you
               </p>}
             </div>
@@ -287,7 +287,7 @@ export default function ProductReview() {
               </span>
               <span style={{ color: "#E8DDD0" }}>|</span>
               <time dateTime={product.publishDate} className="font-body text-xs" style={{ color: "#6C6C6C" }}>
-                Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+                Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
               </time>
               <span style={{ color: "#E8DDD0" }}>|</span>
               <Link href="/how-we-test"><span className="font-body text-xs underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
@@ -359,9 +359,9 @@ export default function ProductReview() {
               Reviewed by SilkierStrands Editorial Team
               {" "}·{" "}
               <time dateTime={product.publishDate}>
-                Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
+                Last updated {new Date(product.publishDate).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}
               </time>{" "}
-              · Prices and availability subject to change. ·{" "}
+              · {product.sourceRecord ? `Product details come from ${product.brand}'s website, read ${new Date(product.sourceRecord.lastCheckedOn).toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}.` : "Prices and availability subject to change."} ·{" "}
               <Link href="/how-we-test"><span className="underline cursor-pointer" style={{ color: "#D4822A" }}>How we research</span></Link>
             </p>
           </div>
