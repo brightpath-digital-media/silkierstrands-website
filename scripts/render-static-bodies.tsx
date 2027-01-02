@@ -21,6 +21,7 @@ const routes = [
   "/about",
   "/hair-quiz",
   "/how-we-test",
+  "/privacy",
   ...categories.map((category) => `/category/${category.slug}`),
   ...allProducts.map((product) => `/review/${product.slug}`),
   ...comparisons.map((comparison) => `/comparison/${comparison.slug}`),

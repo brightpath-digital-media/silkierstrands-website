@@ -16,6 +16,7 @@ import About from "./pages/About";
 import HairTypePage from "./pages/HairTypePage";
 import HairQuiz from "./pages/HairQuiz";
 import HowWeTest from "./pages/HowWeTest";
+import Privacy from "./pages/Privacy";
 
 function Router() {
   const [location] = useLocation();
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/hair-type/:slug" component={HairTypePage} />
       <Route path="/hair-quiz" component={HairQuiz} />
       <Route path="/how-we-test" component={HowWeTest} />
+      <Route path="/privacy" component={Privacy} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>
