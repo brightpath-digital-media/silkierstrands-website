@@ -13,6 +13,7 @@
  * Idempotent: an ASIN that already has a file is skipped. One request per image, no retries — a failure is
  * printed and left for the next run. Run:  node scripts/build-product-image-library.mjs
  */
+import { isAmazonWebUrl } from "./amazon-hold.mjs";
 import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -42,10 +43,13 @@ let manifest = { version: 1, purpose: "Local, manifest-backed product imagery (P
 if (await exists(MANIFEST)) manifest = JSON.parse(await readFile(MANIFEST, "utf8"));
 const generated = {};
 const failed = [];
+const held = [];
 for (const p of products) {
   const file = path.join(OUT_DIR, `${p.asin}.jpg`);
   const webPath = `/images/products/${p.asin}.jpg`;
   if (await exists(file)) { generated[p.asin] = webPath; continue; }
+  // Never download from Amazon. A product without a committed copy stays imageless.
+  if (isAmazonWebUrl(p.url)) { held.push(p.asin); continue; }
   try {
     const r = await fetch(p.url, { headers: { Accept: "image/*" }, signal: AbortSignal.timeout(30000) });
     const type = r.headers.get("content-type") || "";
@@ -65,5 +69,6 @@ for (const p of products) {
 await writeFile(GENERATED, JSON.stringify(generated, null, 0) + "\n");
 await writeFile(MANIFEST, JSON.stringify(manifest, null, 2) + "\n");
 console.log(`library: ${Object.keys(generated).length}/${products.length} products have a local image`);
+if (held.length) console.log(`Amazon image downloads are on hold; not requested: ${held.join(", ")}`);
 if (failed.length) { console.log("failed (left for the next run):"); for (const f of failed) console.log("  " + f); }
 process.exit(failed.length ? 1 : 0);

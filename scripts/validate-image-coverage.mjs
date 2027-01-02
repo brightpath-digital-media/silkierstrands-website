@@ -28,6 +28,7 @@
  *   node image-coverage.mjs --sites sites.json --out results.json [--shard 1/4] [--concurrency 6]
  *   Any mode: --json <file> writes the full report; exit code 1 on any FAIL.
  */
+import { isAmazonWebUrl } from "./amazon-hold.mjs";
 import { access, open, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -156,6 +157,8 @@ function checkPage(html, page) {
 async function exists(f) { return access(f).then(() => true).catch(() => false); }
 const remoteCache = new Map();
 async function fetchImageStatus(url) {
+  // Amazon-hosted images are never requested (the owner's hold of 2026-12-14: no build, workflow or tool may request Amazon pages or Amazon image hosts).
+  if (isAmazonWebUrl(url)) return { ok: true, held: true };
   if (remoteCache.has(url)) return remoteCache.get(url);
   const p = (async () => {
     for (const method of ["HEAD", "GET"]) {

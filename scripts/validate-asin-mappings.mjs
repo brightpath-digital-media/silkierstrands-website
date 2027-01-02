@@ -289,30 +289,9 @@ async function creatorsLookup(asin, config) {
   }
 }
 
-async function scrapeLookup(asin) {
-  try {
-    const response = await fetch(`https://www.amazon.com/dp/${asin}`, {
-      headers: {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0.0.0 Safari/537.36",
-        "Accept-Language": "en-US,en;q=0.9",
-        Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-      },
-      redirect: "follow",
-    });
-    if (response.status === 404) return { verdict: "DEAD", title: null, source: "scrape", detail: "Amazon product page returned HTTP 404" };
-    if (response.status === 403 || response.status === 429) return { verdict: "INCONCLUSIVE", title: null, source: "scrape", detail: `Amazon returned HTTP ${response.status} (bot/rate block)` };
-    const page = await response.text();
-    const lowered = page.toLowerCase();
-    if (lowered.includes("captcha") || lowered.includes("robot check") || lowered.includes("sorry, we just need to make sure")) {
-      return { verdict: "INCONCLUSIVE", title: null, source: "scrape", detail: "Amazon returned a bot-check or rate-limit page" };
-    }
-    const titleMatch = /id=["']productTitle["'][^>]*>\s*([^<]{3,500})/i.exec(page)
-      || /<meta[^>]+(?:property|name)=["']og:title["'][^>]+content=["']([^"']{3,500})/i.exec(page);
-    if (titleMatch) return { verdict: "LIVE", title: cleanText(titleMatch[1]), source: "scrape", detail: "" };
-    return { verdict: "INCONCLUSIVE", title: null, source: "scrape", detail: "Amazon page did not expose a product title" };
-  } catch (error) {
-    return { verdict: "INCONCLUSIVE", title: null, source: "scrape", detail: `Amazon request failed: ${error.message}` };
-  }
+// Public-page lookup removed under the owner's hold of 2026-12-14.
+async function scrapeLookup() {
+  return { verdict: "INCONCLUSIVE", title: null, source: "hold", detail: "public Amazon page lookups are on hold; not requested" };
 }
 
 async function lookupTitle(asin, config, offline) {
@@ -336,7 +315,7 @@ async function main() {
   console.log("ASIN Mapping Validation — SilkierStrands (blocking gate)");
   console.log("=".repeat(72));
   console.log(`Catalog entries found: ${products.length} | entries inspected: ${inspected.length}`);
-  console.log(`Lookup source: ${config ? "Amazon Creators API with scrape fallback" : "public Amazon scrape fallback"}`);
+  console.log(`Lookup source: ${config ? "Amazon Creators API" : "none (public page lookups are on hold)"}`);
 
   const cache = new Map();
   const findings = [];
@@ -387,7 +366,7 @@ async function main() {
     catalog_entries_found: products.length,
     entries_inspected: inspected.length,
     unique_asins: cache.size,
-    lookup_mode: config ? "creators_api_with_scrape_fallback" : "scrape_fallback_only",
+    lookup_mode: config ? "creators_api" : "on_hold",
     summary,
     findings,
   };

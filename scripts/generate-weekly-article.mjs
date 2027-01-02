@@ -191,7 +191,8 @@ export function requestObject({ houseStyle, siteProfile, notebook, topic, index 
       { type: "text", text: houseStyle, cache_control: { type: "ephemeral", ttl: "1h" } },
       { type: "text", text: `${siteProfile}\n\n${notebook}`, cache_control: { type: "ephemeral", ttl: "1h" } },
     ],
-    tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 8 }],
+    // The search tool may not open Amazon either (owner's hold of 2026-12-14).
+    tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 8, blocked_domains: ["amazon.com", "media-amazon.com", "amzn.to"] }],
     messages: [{
       role: "user",
       content: [
