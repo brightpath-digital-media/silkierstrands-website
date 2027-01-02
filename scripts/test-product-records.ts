@@ -45,6 +45,8 @@ rejects(product({ asin: "B000000001" }), /keeps asin empty/);
 const NONZERO = 1; // fixture value, not a claim
 rejects(product({ price: NONZERO }), /no price/);
 rejects(product({ rating: NONZERO }), /no rating/);
+rejects(product({ score: NONZERO }), /no score/);
+rejects(product({ affiliateUrl: "https://example.com/x" }), /affiliateUrl empty/);
 rejects(product({ amazonImageUrl: "https://m.media-amazon.com/x.jpg" }), /no Amazon image/);
 rejects(product({ imageUrl: "/images/products/B000000001.jpg" }), /shows no image/);
 rejects(product({ sourceRecord: record({ makerUrl: "https://www.amazon.com/dp/B000000001" }) }), /maker's own site/);

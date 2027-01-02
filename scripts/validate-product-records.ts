@@ -18,6 +18,8 @@ export interface RecordProduct {
   imageUrl?: string;
   amazonImageUrl?: string;
   heroImage?: string;
+  score?: number;
+  affiliateUrl?: string;
   sourceRecord?: SourceRecord;
 }
 
@@ -55,6 +57,8 @@ export function findRecordProblems(products: RecordProduct[], policy: ContentPol
     if (product.asin !== "") fail("a record keeps asin empty; a confirmed ASIN goes in sourceRecord.confirmedAsin");
     if (Number(product.price || 0) !== 0 || product.priceDisplay) fail("a record carries no price");
     if (product.rating || product.reviewCount) fail("a record carries no rating or review count");
+    if (product.score) fail("a record carries no score");
+    if (product.affiliateUrl) fail("a record leaves affiliateUrl empty; the link comes from sourceRecord");
     if (product.amazonImageUrl) fail("a record carries no Amazon image");
 
     const makerHost = httpsHost(record.makerUrl);
