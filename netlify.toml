@@ -63,6 +63,12 @@ force = true
   status = 301
   force = true
 
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy"
+  status = 301
+  force = true
+
 # Unknown routes return the static 404 document. Existing prerendered route
 # files and static assets win because this fallback is intentionally not forced.
 [[redirects]]
