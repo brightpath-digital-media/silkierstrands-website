@@ -137,7 +137,7 @@ export default function ProductReview() {
       updateDocumentMeta({
         title,
         description: desc,
-        keywords: `${product.name} review, ${product.brand}, ${product.category}${product.hairTypes ? ', ' + product.hairTypes.join(', ') + ' hair' : ''}`,
+        keywords: `${product.name} review, ${product.brand}, ${product.category}${product.hairTypes?.length ? ', ' + product.hairTypes.join(', ') + ' hair' : ''}`,
         canonical: `https://silkierstrands.com/review/${product.slug}`,
         ogImage: getRenderableProductImage(product) || "https://silkierstrands.com/og-image.jpg",
         ogType: "article",
