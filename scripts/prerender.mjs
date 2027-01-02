@@ -553,6 +553,23 @@ let count = 0;
   }));
   count++;
 }
+// --- /privacy ----------------------------------------------------------------
+{
+  writeRoute("/privacy", buildHtml({
+    title: "Privacy Policy | SilkierStrands",
+    description: "What SilkierStrands.com does with information: email signup, analytics, browser storage and affiliate links.",
+    canonical: `${BASE_URL}/privacy`,
+    ogType: "website",
+    ogImage: OG_IMAGE,
+    schemas: [
+      organizationSchema(),
+      breadcrumbSchema([{ name: "Home", url: "/" }, { name: "Privacy Policy", url: "/privacy" }]),
+    ],
+    bodyStub: true,
+  }));
+  count++;
+}
+
 // ─── 7. Category pages ───────────────────────────────────────────────────────
 for (const cat of categories) {
   const title = trunc(`Best ${cat.name} Reviews 2026 | SilkierStrands`, 60);
@@ -661,4 +678,4 @@ console.log(`   Products: ${products.length}`);
 console.log(`   Comparisons: ${comparisons.length}`);
 console.log(`   Hair types: ${hairTypes.length}`);
 console.log(`   Categories: ${categories.length}`);
-console.log(`   Static pages: 6 (incl. /how-we-test)`);
+console.log(`   Static pages: 7 (incl. /how-we-test, /privacy)`);

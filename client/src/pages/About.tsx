@@ -65,7 +65,7 @@ export default function About() {
           </h2>
 
           <p className="font-body leading-relaxed" style={{ color: "#2C2C2C" }}>
-            We publish new content every Monday, including one new head-to-head comparison from each of our six product categories and two new reviews from each category. Our SEO and content quality are reviewed weekly to ensure we're providing the most accurate, helpful information possible.
+            We add and revise content as our research and the product catalog change. There is no fixed publishing or review schedule, so check current product details with the seller.
           </p>
 
           <h2 className="font-display font-bold mt-8 mb-4" style={{ fontSize: "1.6rem", color: "#2C2C2C" }}>

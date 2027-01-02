@@ -227,7 +227,7 @@ export default function AllReviews() {
             style={{ color: "#6C6C6C", maxWidth: "600px" }}
           >
             {allProducts.length} products reviewed across {categories.length} categories.
-            Updated every Monday with new reviews.
+            New reviews are added over time.
           </p>
         </div>
       </section>

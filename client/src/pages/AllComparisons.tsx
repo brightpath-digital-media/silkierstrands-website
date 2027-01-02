@@ -175,7 +175,7 @@ export default function AllComparisons() {
             Product Comparisons
           </h1>
           <p className="font-body text-lg mt-3" style={{ color: "#6C6C6C", maxWidth: "600px" }}>
-            We put the top products head-to-head so you know exactly which one to buy. New comparisons added every Monday.
+            We put the top products head-to-head so you know exactly which one to buy.
           </p>
         </div>
       </section>

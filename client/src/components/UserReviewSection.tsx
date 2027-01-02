@@ -226,7 +226,7 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
       {/* Section header */}
       <div className="flex items-center justify-between mb-6">
         <div>
-          <p className="section-label mb-1">Community</p>
+          <p className="section-label mb-1">Saved on this device</p>
           <h2 className="font-display font-bold" style={{ fontSize: "1.6rem", color: "#2C2C2C" }}>
             Reader Reviews
             {approvedReviews.length > 0 && (
@@ -256,10 +256,10 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
           <CheckCircle size={18} style={{ color: "#4CAF50", flexShrink: 0, marginTop: "2px" }} />
           <div>
             <p className="font-body font-semibold text-sm" style={{ color: "#2C6B2F" }}>
-              Thank you — your review has been submitted.
+              Your review is saved in this browser.
             </p>
             <p className="font-body text-xs mt-0.5" style={{ color: "#4A3A3A" }}>
-              It will appear here once our team has reviewed it, usually within 24–48 hours.
+              It is not sent to SilkierStrands, so other visitors will not see it.
             </p>
           </div>
         </div>
@@ -354,7 +354,7 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
           </div>
 
           <p className="font-body text-xs mb-4" style={{ color: "#B8A99A" }}>
-            Reviews are moderated before publication. We do not accept sponsored or incentivised reviews.
+            Your review is saved in this browser only. It is not sent to SilkierStrands or shown to other visitors.
           </p>
 
           <button
@@ -363,7 +363,7 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
             className="px-6 py-3 rounded-sm font-body font-semibold text-sm transition-opacity hover:opacity-90 disabled:opacity-50"
             style={{ backgroundColor: "#8B1A2F", color: "#FDF6EE", border: "none", cursor: submitting ? "not-allowed" : "pointer" }}
           >
-            {submitting ? "Submitting…" : "Submit Review"}
+            {submitting ? "Saving…" : "Save Review"}
           </button>
         </form>
       )}
@@ -371,7 +371,7 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
       {/* Already reviewed notice */}
       {alreadyReviewed && !submitted && (
         <p className="font-body text-sm mb-6" style={{ color: "#6C6C6C" }}>
-          You have already submitted a review for this product. Thank you!
+          You have already saved a review for this product in this browser.
         </p>
       )}
 
@@ -386,7 +386,7 @@ function UserReviewSectionInner({ productSlug }: UserReviewSectionProps) {
           style={{ backgroundColor: "#FDF6EE", border: "1px dashed #E8DDD0" }}
         >
           <p className="font-body text-sm" style={{ color: "#6C6C6C" }}>
-            No reader reviews yet — be the first to share your experience.
+            No approved reviews are saved in this browser for this product.
           </p>
         </div>
       )}
