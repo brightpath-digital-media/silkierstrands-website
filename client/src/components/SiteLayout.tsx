@@ -66,7 +66,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
       {/* Affiliate Disclosure Banner */}
       <div style={{ backgroundColor: "#2C2C2C", color: "#FDF6EE" }} className="text-center py-2 px-4">
         <p className="font-body text-xs" style={{ letterSpacing: "0.03em" }}>
-          As an Amazon Associate, SilkierStrands earns from qualifying purchases. 
+          This site contains affiliate links, and we may earn a commission on purchases made through them. As an Amazon Associate, SilkierStrands earns from qualifying purchases. 
           <span className="opacity-70 ml-1">Product prices and availability are accurate as of the date reviewed.</span>
         </p>
       </div>
@@ -240,7 +240,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
                 Research-based hair product reviews and recommendations for women, drawn from published specifications and ingredient information.
               </p>
               <p className="font-body text-xs mt-4" style={{ color: "#8C8C8C" }}>
-                SilkierStrands is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.
+                SilkierStrands uses affiliate links and may earn a commission when you buy through them. SilkierStrands is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com.
               </p>
             </div>
 
@@ -297,6 +297,9 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
               </Link>
               <Link href="/about">
                 <span className="font-body text-xs cursor-pointer" style={{ color: "#8C8C8C" }}>About</span>
+              </Link>
+              <Link href="/privacy">
+                <span className="font-body text-xs cursor-pointer" style={{ color: "#8C8C8C" }}>Privacy</span>
               </Link>
               <a href="mailto:hello@silkierstrands.com" className="font-body text-xs" style={{ color: "#8C8C8C" }}>Contact</a>
               {savedHairType && (
