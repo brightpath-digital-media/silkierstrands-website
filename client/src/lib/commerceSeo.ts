@@ -6,7 +6,7 @@ const SITE = "SilkierStrands";
 const ORIGIN = "https://silkierstrands.com";
 const TAG = "silkierstrands-20";
 
-type ProductLike = Pick<Product, "name" | "brand" | "shortDescription" | "imageUrl" | "asin" | "price" | "priceDisplay" | "publishDate" | "bestFor"> & { availability?: string };
+type ProductLike = Pick<Product, "name" | "brand" | "shortDescription" | "imageUrl" | "asin" | "price" | "priceDisplay" | "publishDate" | "bestFor" | "sourceRecord"> & { availability?: string };
 
 export function editorialProductSchema(product: ProductLike) {
   const image = getRenderableProductImage(product);
@@ -45,7 +45,7 @@ export function commerceFaqSchema(product: ProductLike, pageUrl: string) {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: `Who is ${product.name} best for?`, acceptedAnswer: { "@type": "Answer", text: product.bestFor } },
-      { "@type": "Question", name: `Where can I find the current price for ${product.name}?`, acceptedAnswer: { "@type": "Answer", text: hasVerifiedAsin(product.asin) ? `Use the verified Amazon link on this review for the current listing and price. ${pageUrl}` : "A verified retailer destination is not currently available." } },
+      { "@type": "Question", name: `Where can I find the current price for ${product.name}?`, acceptedAnswer: { "@type": "Answer", text: product.sourceRecord ? `We do not list prices. The maker's page is ${product.sourceRecord.makerUrl}` : hasVerifiedAsin(product.asin) ? `Use the verified Amazon link on this review for the current listing and price. ${pageUrl}` : "A verified retailer destination is not currently available." } },
     ],
   };
 }

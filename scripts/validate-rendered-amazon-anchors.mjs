@@ -19,6 +19,12 @@ const HREF_URL = /href\s*=\s*["'](https?:\/\/(?:www\.)?amazon\.[^"'\s<>]+)["']/g
 const LITERAL_DP = /^https:\/\/(?:www\.)?amazon\.com\/dp\/[A-Z0-9]{10}(?:[/?#]|$)/i;
 const DYNAMIC_DP = /^https:\/\/(?:www\.)?amazon\.com\/dp\/\$\{[^}]+\}\?tag=(?:\$\{[^}]+\}|[A-Za-z0-9-]+)$/;
 
+const POLICY = JSON.parse(readFileSync(join(REPO_ROOT, "content-policy.json"), "utf8"));
+const SEARCH_LINK = /^https:\/\/www\.amazon\.com\/s\?k=[^&#]+&tag=[A-Za-z0-9-]+$/;
+// Compiled form of the template in client/src/lib/linkChoice.ts, removed before the scan. It is unused while the
+// switch is off (scripts/test-product-records.ts); any other search destination still fails.
+const COMPILED_SEARCH_TEMPLATE = /https:\/\/www\.amazon\.com\/s\?k=\$\{encodeURIComponent\([\w$]+\)\}&tag=\$\{[\w$]+\}/g;
+
 function walk(dir) {
   const files = [];
   for (const entry of readdirSync(dir)) {
@@ -47,11 +53,12 @@ for (const file of files) {
       htmlAnchors++;
       const href = match[1].replace(/&amp;/g, "&");
       if (LITERAL_DP.test(href) && hasAffiliateTag(href)) directAnchors++;
+      else if (POLICY.amazonSearchLinks === true && SEARCH_LINK.test(href) && hasAffiliateTag(href)) continue;
       else failures.push(`${file}: malformed rendered Amazon anchor ${href}`);
     }
   }
   if (/\.(?:js|mjs)$/i.test(file)) {
-    for (const match of text.matchAll(PUBLIC_AMAZON_URL)) {
+    for (const match of text.replace(COMPILED_SEARCH_TEMPLATE, "").matchAll(PUBLIC_AMAZON_URL)) {
       const url = match[0];
       bundleAmazonDestinations++;
       if (DYNAMIC_DP.test(url) && (url.endsWith(`?tag=${PARTNER_TAG}`) || /\?tag=\$\{[^}]+\}$/.test(url))) continue;

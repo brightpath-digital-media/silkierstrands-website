@@ -33,6 +33,7 @@ function PriceDisplay({
   fontSize?: string;
   color?: string;
 }) {
+  if (product.sourceRecord) return null;
   if (!product.successorAsin && product.affiliateAvailable !== false && isProductPriceFresh(product.asin) && product.price > 0) {
     return (
       <span className="font-label font-bold block" style={{ color, fontSize }}>

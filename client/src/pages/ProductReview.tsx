@@ -238,7 +238,7 @@ export default function ProductReview() {
                   <span className="editor-pick-badge text-xs px-3 py-1">Editor's Pick</span>
                 </div>
               )}
-              <div className="mb-3"><FreshCatalogPrice product={product} className="text-2xl" />{(!catalogIsFresh(product) || Number(product.price) <= 0 || product.successorAsin || product.affiliateAvailable === false) && <p className="font-body text-xs" style={{ color: "#B8A99A" }}>{product.affiliateAvailable === false ? "Not linked" : product.successorAsin ? "Current successor available on Amazon" : "See price on Amazon"}</p>}</div>
+              <div className="mb-3"><FreshCatalogPrice product={product} className="text-2xl" />{!product.sourceRecord && (!catalogIsFresh(product) || Number(product.price) <= 0 || product.successorAsin || product.affiliateAvailable === false) && <p className="font-body text-xs" style={{ color: "#B8A99A" }}>{product.affiliateAvailable === false ? "Not linked" : product.successorAsin ? "Current successor available on Amazon" : "See price on Amazon"}</p>}</div>
               <VerifiedAmazonCta product={product} label="Check Price on Amazon" className="w-full mt-4" />
               {product.affiliateAvailable !== false && <p className="font-body text-xs text-center mt-2" style={{ color: "#B8A99A" }}>
                 Affiliate link - we earn a commission at no extra cost to you
