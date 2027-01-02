@@ -601,6 +601,198 @@ At $50, this is exceptional value. It won't match the Dyson Airwrap's innovation
 // ALL PRODUCTS
 // ============================================================
 export const allProducts: Product[] = [
+  // ── Maker-sourced records, 2027-01-02 ──
+  {
+    "id": "verb-ghost-heat-defense-spray",
+    "name": "Verb Ghost Heat Defense Spray",
+    "brand": "Verb",
+    "asin": "",
+    "price": 0,
+    "priceDisplay": "",
+    "rating": 0,
+    "reviewCount": 0,
+    "category": "Serums & Oils",
+    "categorySlug": "serums-oils",
+    "imageUrl": "",
+    "amazonImageUrl": "",
+    "hairTypes": [
+      "fine",
+      "normal"
+    ],
+    "shortDescription": "A mist that Verb describes as a weightless heat protectant for fine hair, applied to dry hair.",
+    "fullReview": "Verb describes Ghost Heat Defense Spray as a weightless heat protectant for fine hair and lists it for fine to medium hair. It goes on dry hair before heat styling, sprayed from 6 to 8 inches away.\n\nVerb states protection up to 450°F (232°C) and highlights moringa oil, green tea extract and vegan proteins. The size listed on Verb's page is 5.5 oz.\n\nThis summary is based on Verb's own product page. We have not used the product.",
+    "pros": [
+      "Made for dry hair, so it fits right before a flat iron or curling iron",
+      "Verb states heat protection up to 450°F",
+      "Aimed at fine to medium hair"
+    ],
+    "cons": [
+      "Verb's page does not present it for thick or coarse hair",
+      "One size is listed on Verb's page"
+    ],
+    "bestFor": "Fine to medium hair that is heat-styled when already dry",
+    "publishDate": "2027-01-02",
+    "slug": "verb-ghost-heat-defense-spray-review",
+    "citations": [
+      {
+        "claim": "Heat protection: up to 450°F / 232°C",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      },
+      {
+        "claim": "Hair type named by Verb: fine to medium",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      },
+      {
+        "claim": "How it goes on: on dry hair, before heat styling, from 6 to 8 inches away",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      },
+      {
+        "claim": "Size: 5.5 oz",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      },
+      {
+        "claim": "Ingredients Verb highlights: moringa oil, green tea extract, vegan proteins",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      }
+    ],
+    "sourceRecord": {
+      "makerUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+      "model": "Ghost Heat Defense Spray",
+      "facts": [
+        {
+          "key": "Heat protection",
+          "value": "up to 450°F / 232°C",
+          "sourceUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Hair type named by Verb",
+          "value": "fine to medium",
+          "sourceUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "How it goes on",
+          "value": "on dry hair, before heat styling, from 6 to 8 inches away",
+          "sourceUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Size",
+          "value": "5.5 oz",
+          "sourceUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Ingredients Verb highlights",
+          "value": "moringa oil, green tea extract, vegan proteins",
+          "sourceUrl": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "confirmedAsin": null,
+      "confirmedOn": null,
+      "confirmedHow": null,
+      "lastCheckedOn": "2027-01-02"
+    }
+  },
+  {
+    "id": "kenra-blow-dry-spray",
+    "name": "Kenra Blow-Dry Spray",
+    "brand": "Kenra",
+    "asin": "",
+    "price": 0,
+    "priceDisplay": "",
+    "rating": 0,
+    "reviewCount": 0,
+    "category": "Serums & Oils",
+    "categorySlug": "serums-oils",
+    "imageUrl": "",
+    "amazonImageUrl": "",
+    "hairTypes": [
+      "all"
+    ],
+    "shortDescription": "A spray that Kenra directs you to apply to damp hair before blow-drying.",
+    "fullReview": "Kenra Blow-Dry Spray is applied to damp hair in sections, combed through and then blow-dried. Kenra states heat protection up to 450°F (232°C) and says the lightweight formula detangles, smooths and softens.\n\nKenra lists 1.7, 3.4 and 6.8 fl oz sizes.\n\nThis summary is based on Kenra's own product page. We have not used the product.",
+    "pros": [
+      "Made to go on damp hair as part of a blow-dry",
+      "Kenra states heat protection up to 450°F",
+      "Three sizes listed by Kenra"
+    ],
+    "cons": [
+      "Kenra's directions are for damp hair, not for a touch-up on dry hair"
+    ],
+    "bestFor": "A blow-dry routine that starts with damp hair",
+    "publishDate": "2027-01-02",
+    "slug": "kenra-blow-dry-spray-review",
+    "citations": [
+      {
+        "claim": "Heat protection: up to 450°F (232°C)",
+        "url": "https://www.kenraprofessional.com/products/blow-dry-spray",
+        "title": "Kenra Blow-Dry Spray"
+      },
+      {
+        "claim": "How it goes on: on damp hair in sections, then comb through and blow-dry",
+        "url": "https://www.kenraprofessional.com/products/blow-dry-spray",
+        "title": "Kenra Blow-Dry Spray"
+      },
+      {
+        "claim": "Sizes: 1.7, 3.4 and 6.8 fl oz",
+        "url": "https://www.kenraprofessional.com/products/blow-dry-spray",
+        "title": "Kenra Blow-Dry Spray"
+      },
+      {
+        "claim": "What Kenra says it does: detangles, smooths and softens",
+        "url": "https://www.kenraprofessional.com/products/blow-dry-spray",
+        "title": "Kenra Blow-Dry Spray"
+      }
+    ],
+    "sourceRecord": {
+      "makerUrl": "https://www.kenraprofessional.com/products/blow-dry-spray",
+      "model": "Blow-Dry Spray",
+      "facts": [
+        {
+          "key": "Heat protection",
+          "value": "up to 450°F (232°C)",
+          "sourceUrl": "https://www.kenraprofessional.com/products/blow-dry-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "How it goes on",
+          "value": "on damp hair in sections, then comb through and blow-dry",
+          "sourceUrl": "https://www.kenraprofessional.com/products/blow-dry-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "Sizes",
+          "value": "1.7, 3.4 and 6.8 fl oz",
+          "sourceUrl": "https://www.kenraprofessional.com/products/blow-dry-spray",
+          "checkedOn": "2027-01-02"
+        },
+        {
+          "key": "What Kenra says it does",
+          "value": "detangles, smooths and softens",
+          "sourceUrl": "https://www.kenraprofessional.com/products/blow-dry-spray",
+          "checkedOn": "2027-01-02"
+        }
+      ],
+      "image": {
+        "policy": "none"
+      },
+      "confirmedAsin": null,
+      "confirmedOn": null,
+      "confirmedHow": null,
+      "lastCheckedOn": "2027-01-02"
+    }
+  },
   // ── Weekly additions 2026-09-07 ──
   {
     id: "olaplex-no4-bond-maintenance-shampoo",
@@ -2794,6 +2986,37 @@ export function getEditorPicks(): Product[] {
 // COMPARISONS (6 - one per category)
 // ============================================================
 export const comparisons: Comparison[] = [
+  // ── Maker-sourced records, 2027-01-02 ──
+  {
+    "id": "verb-ghost-heat-defense-spray-vs-kenra-blow-dry-spray",
+    "title": "Verb Ghost Heat Defense Spray vs. Kenra Blow-Dry Spray",
+    "subtitle": "Both makers state protection up to 450°F. The difference is whether your hair is dry or damp when you apply it.",
+    "category": "Serums & Oils",
+    "categorySlug": "serums-oils",
+    "product1Id": "verb-ghost-heat-defense-spray",
+    "product2Id": "kenra-blow-dry-spray",
+    "winnerId": "verb-ghost-heat-defense-spray",
+    "winnerReason": "Our pick for fine hair is Verb Ghost Heat Defense Spray, because Verb names fine to medium hair and directs you to use it on dry hair right before heat styling. This is a choice based on the makers' published directions, not on using either spray. If you apply protection to damp hair and then blow-dry, Kenra's directions match that routine.",
+    "verdict": "Choose by routine. Verb's spray is for dry hair before a hot tool; Kenra's is for damp hair before a blow-dryer. Each maker states protection up to 450°F, so that figure does not separate them.",
+    "publishDate": "2027-01-02",
+    "slug": "verb-ghost-heat-defense-spray-vs-kenra-blow-dry-spray",
+    "hairTypes": [
+      "fine",
+      "normal"
+    ],
+    "citations": [
+      {
+        "claim": "Verb states heat protection up to 450°F and application to dry hair",
+        "url": "https://www.verbproducts.com/products/ghost-heat-defense-spray",
+        "title": "Verb Ghost Heat Defense Spray"
+      },
+      {
+        "claim": "Kenra states heat protection up to 450°F and application to damp hair before blow-drying",
+        "url": "https://www.kenraprofessional.com/products/blow-dry-spray",
+        "title": "Kenra Blow-Dry Spray"
+      }
+    ]
+  },
   // ── Weekly additions 2026-12-14 ──
   {
     id: "bio-ionic-powerlight-pro-vs-parlux-385-power-light-hair-dryer",
