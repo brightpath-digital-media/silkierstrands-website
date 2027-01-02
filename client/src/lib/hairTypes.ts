@@ -257,6 +257,9 @@ export function getProductsForHairType(hairTypeId: string): Product[] {
       }
     }
 
+    // Maker-sourced records list only the hair types the maker names; no guessing from words.
+    if (product.sourceRecord) return false;
+
     // Fall back to keyword matching in bestFor and shortDescription
     const searchText = `${product.bestFor} ${product.shortDescription}`.toLowerCase();
     return keywords.some((kw) => searchText.includes(kw.toLowerCase()));
