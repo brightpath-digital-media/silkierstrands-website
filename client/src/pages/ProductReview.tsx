@@ -99,7 +99,8 @@ export default function ProductReview() {
   // Build related products: prioritize those matching the user's saved hair type
   const relatedProducts = (() => {
     if (!product) return [];
-    const sameCategory = getProductsByCategory(product.categorySlug).filter(p => p.id !== product.id);
+    // A maker-sourced review stays free of the older catalog photos: relate it to other records only.
+    const sameCategory = getProductsByCategory(product.categorySlug).filter(p => p.id !== product.id && (!product.sourceRecord || p.sourceRecord));
     if (savedHairType) {
       const hairTypeMatches = sameCategory.filter(p =>
         Array.isArray(p.hairTypes) && p.hairTypes.includes(savedHairType)
